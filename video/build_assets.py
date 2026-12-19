@@ -15,7 +15,7 @@ VID = ROOT / "video"
 
 
 def metric(report: str, label: str) -> tuple[str, str]:
-    m = re.search(rf"{label} was \*\*(\d+)/(\d+) \(([\d.]+)%\)\*\*", report)
+    m = re.search(rf"{label}(?: was)? \*\*(\d+)/(\d+) \(([\d.]+)%\)\*\*", report)
     if not m:
         raise SystemExit(f"metric not found: {label}")
     return f"{float(m.group(3)):.0f}%", f"{m.group(1)}/{m.group(2)}"
@@ -33,20 +33,16 @@ def main() -> None:
     h_rec, h_rec_frac = metric(hold, "Receipt verification passed for")
     h_abs, h_abs_frac = metric(hold, "The abstain rate")
 
-    misses = []
-    for a in answers:
-        g = gold[a["id"]]
+    held = json.loads((ROOT / "arena/holdout_answers.json").read_text())["answers"]
+    hgold = {g["id"]: g for g in map(json.loads, (ROOT / "data/holdout_gold.jsonl").read_text().splitlines())}
+    rows = []
+    for a in held:
+        g = hgold[a["id"]]
         expected = "needs_human" if g["should_abstain"] else g["category"]
         if a["category"] != expected:
-            misses.append((expected, a["category"]))
-    from collections import Counter
-    rows = []
-    for (exp, got), n in Counter(misses).most_common(3):
-        why = {
-            ("scam", "needs_human"): "Rules and model disagreed, so it went to a human instead of being blocked.",
-            ("needs_human", "paid_deal"): "A hidden conflict (two budgets, unsigned versions) was not caught.",
-        }.get((exp, got), "See the per-email list in the evaluation report.")
-        rows.append(f"<tr><td>{n} × expected {exp}, got {got}</td><td>{why}</td></tr>")
+            why = (a.get("abstain_reason") or a.get("reason") or "").replace("Check first: ", "")
+            why = why[:110].rsplit(" ", 1)[0] + "…" if len(why) > 110 else why
+            rows.append(f"<tr><td>{expected} → sent to a human</td><td>{why}</td></tr>")
 
     html = (VID / "slides.template.html").read_text()
     fill = {

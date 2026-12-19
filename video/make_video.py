@@ -36,7 +36,7 @@ def tts(text: str, out: Path) -> float:
 def run_step(page, step: dict) -> None:
     kind = step["do"]
     if kind == "goto":
-        page.goto(step["url"])
+        page.goto(step["url"].replace("SLIDES", (Path(__file__).parent / "slides.html").as_uri()))
     elif kind == "click":
         page.locator(step["sel"]).first.click()
     elif kind == "hover":

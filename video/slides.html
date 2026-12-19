@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Receipts Inbox</title>
+<style>
+:root { --ink:#13231b; --muted:#4c5d54; --accent:#1f4d36; --line:#d6dfd8; --fee:#f6d76b; --del:#a8e0c4; --tim:#c4d4f5; --use:#e3c8f2; --exc:#f7c9a6; --pay:#f4c2d0; }
+* { box-sizing:border-box; margin:0; }
+body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; background:#ffffff; color:var(--ink); width:1280px; height:800px; overflow:hidden; }
+section { display:none; width:1280px; height:800px; padding:80px 96px; flex-direction:column; justify-content:center; gap:28px; }
+section:target { display:flex; }
+h1 { font-size:64px; letter-spacing:-1.5px; line-height:1.05; }
+h2 { font-size:44px; letter-spacing:-0.8px; }
+p.lead { font-size:28px; color:var(--muted); max-width:980px; line-height:1.35; }
+.kicker { font-size:18px; font-weight:700; color:var(--accent); text-transform:uppercase; letter-spacing:2px; }
+.grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+.card { border:2px solid var(--line); border-radius:14px; padding:26px; }
+.card b { display:block; font-size:28px; margin-bottom:10px; }
+.card span { font-size:21px; color:var(--muted); line-height:1.4; }
+.n { font-size:76px; font-weight:800; color:var(--accent); letter-spacing:-2px; }
+.stats { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
+.stat { border-left:6px solid var(--accent); padding:6px 0 6px 18px; }
+.stat small { display:block; font-size:19px; color:var(--muted); margin-top:4px; }
+table { border-collapse:collapse; font-size:19px; width:100%; }
+td, th { border-bottom:1px solid var(--line); padding:9px 10px; text-align:left; vertical-align:top; }
+th { color:var(--muted); font-weight:600; }
+.chip { display:inline-block; padding:3px 10px; border-radius:999px; font-size:18px; font-weight:600; }
+.q { background:var(--fee); padding:0 4px; border-radius:3px; }
+ul.big { font-size:26px; line-height:1.6; padding-left:30px; color:var(--ink); }
+</style></head><body>
+
+<section id="title">
+  <div class="kicker">OVO Hack 48 · Track 1 · Reply in 5 minutes</div>
+  <h1>Receipts Inbox</h1>
+  <p class="lead">A creator gets hundreds of brand emails. Real deals go cold while a manager sorts gifts, spam and scams. Receipts Inbox sorts them, pulls out the deal terms, and drafts the reply.</p>
+</section>
+
+<section id="diff">
+  <div class="kicker">Three things that are different</div>
+  <div class="grid">
+    <div class="card"><b>1 · Receipts</b><span>Every deal term carries the exact quote it came from. If the quote is not in the email word for word, the term is dropped. No quote, no term.</span></div>
+    <div class="card"><b>2 · Abstain</b><span>When the model is unsure, or rules and model disagree, it does not guess. The email goes to a human with the reason.</span></div>
+    <div class="card"><b>3 · Ask only for the blanks</b><span>The reply asks the brand only for the terms that are still missing, so it is short and can go out in under five minutes.</span></div>
+  </div>
+</section>
+
+<section id="eval">
+  <div class="kicker">Honest evaluation · 64 synthetic emails + 24 held-out emails written by a different model family</div>
+  <div class="stats">
+    <div class="stat"><div class="n">83%</div><small>category accuracy, held-out emails (measured once)</small></div>
+    <div class="stat"><div class="n">100%</div><small>receipts verified word for word (held-out)</small></div>
+    <div class="stat"><div class="n">29%</div><small>sent to a human (held-out)</small></div>
+    <div class="stat"><div class="n">97%</div><small>dev-set accuracy (used for tuning)</small></div>
+  </div>
+  <table>
+    <tr><th>Where it still misses</th><th>Why</th></tr>
+    <tr><td>affiliate → sent to a human</td><td>sender address priya@loomfit-affiliates.example uses a lookalike domain instead of the main brand domain</td></tr>
+    <tr><td>paid_deal → sent to a human</td><td>Unresolved reuse rights and category exclusivity terms</td></tr>
+    <tr><td>paid_deal → sent to a human</td><td>Sender name Rafael Ibsen in 'from_email' conflicts with forwarded sender Sunny Park</td></tr>
+    <tr><td>paid_deal → sent to a human</td><td>fee not stated; rates requested</td></tr>
+  </table>
+</section>
+
+<section id="ai">
+  <div class="kicker">How AI is used</div>
+  <ul class="big">
+    <li><b>In the product:</b> Gemini (free tier, flash-lite) classifies and extracts with verbatim quotes. Python rules catch scam markers and check every quote.</li>
+    <li><b>Runs with no key:</b> model answers are cached in the repo, so judges can replay the exact run.</li>
+    <li><b>Building it:</b> made with AI agents. Claude Code wrote the spec, ran the tests and fixed the misses; OpenAI Codex wrote most of the code and the dev-set labels.</li>
+    <li><b>Grading:</b> the labels come from different model families than Gemini, which answers. The held-out set was written by Claude, separately from the code.</li>
+  </ul>
+</section>
+
+<section id="next">
+  <div class="kicker">What's next</div>
+  <h2>Plug it into a real inbox, keep the receipts.</h2>
+  <ul class="big">
+    <li>Gmail / Outlook connector, with the abstain queue as the manager's to-do list</li>
+    <li>Rate cards per creator, so the reply can counter-offer</li>
+    <li>MCP tools already exposed: triage_email · extract_terms · draft_reply</li>
+  </ul>
+  <p class="lead">github.com/Driedsandwich/receipts-inbox</p>
+</section>
+</body></html>

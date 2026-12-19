@@ -1,0 +1,35 @@
+{
+  "category": "paid_deal",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 1200,
+      "quote": "$1,200",
+      "start": 126,
+      "end": 132
+    },
+    "deliverables": {
+      "value": "two Instagram reels for our spring launch",
+      "quote": "two Instagram reels for our spring launch",
+      "start": 41,
+      "end": 81
+    },
+    "timeline": {
+      "value": "live by March 14",
+      "quote": "live by March 14",
+      "start": 96,
+      "end": 112
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "Net 30 after both reels are live",
+      "quote": "Net 30 after both reels are live",
+      "start": 129,
+      "end": 161
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email clearly offers a fixed cash fee for specific deliverables and timeline."
+}

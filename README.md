@@ -1,6 +1,6 @@
 # Receipts Inbox
 
-**Track 1 · Reply in 5 minutes**
+**Track 1 · Reply in 5 minutes** · [Demo video (2:28)](https://youtu.be/RHkmmStGWbk)
 
 Receipts Inbox helps a talent manager triage creator outreach and copy a short reply. Each deal term links to a verbatim quote in the original email. The inbox routes uncertain or conflicting offers to a human. For paid and affiliate offers, the draft asks only about blank deal terms. Gifts receive a polite paid-rate reply. Scams, spam, and messages awaiting review show no draft.
 
@@ -101,3 +101,12 @@ python -m pytest -q
 ```
 
 Use an environment with pytest available. The suite clears ambient model configuration and mocks HTTP. It exercises cache-only runs, JSON repair, pacing, the 429 wait and cutoff, receipt offsets, abstention, reply questions, the API handlers, MCP, and the sample evaluation. Runtime uses only the Python standard library.
+
+## Demo video
+
+`video/make_video.py` records the video from a live run: `video/build_assets.py` fills the slides with the numbers from the evaluation reports, Playwright drives the local inbox at 1280×800, macOS `say` reads `video/scenes.json`, and ffmpeg lays each narration clip at the start of its scene. The model answers come from the shipped cache; only the pasted email in the demo is a live Gemini call.
+
+## How this was built
+
+Built during OVO Hack 48 with AI agents. Claude Code wrote the spec, ran the tests and the evaluation, and fixed the misses. OpenAI Codex wrote most of the code and the dev set. Claude Sonnet wrote the held-out set separately. Gemini is the in-app model. No code from before the hackathon was reused.
+
