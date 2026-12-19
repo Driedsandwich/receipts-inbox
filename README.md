@@ -2,7 +2,7 @@
 
 **Track 1 · Reply in 5 minutes** · [Demo video (2:28)](https://youtu.be/RHkmmStGWbk)
 
-Receipts Inbox helps a talent manager triage creator outreach and copy a short reply. Each deal term links to a verbatim quote in the original email. The inbox routes uncertain or conflicting offers to a human. For paid and affiliate offers, the draft asks only about blank deal terms. Gifts receive a polite paid-rate reply. Scams, spam, and messages awaiting review show no draft.
+Receipts Inbox helps a talent manager triage creator outreach and copy a short reply. Each deal term links to a verbatim quote in the original email. The inbox routes uncertain or conflicting offers to a human. For paid and affiliate offers, the draft asks only about blank deal terms. Gifts get a polite reply that states the creator's paid starting rate (a demo default of $500). Scams, spam, and messages awaiting review show no draft.
 
 ## Run it in 3 commands (no API key needed)
 
@@ -14,7 +14,7 @@ python -m receipts eval --offline
 python -m receipts serve --offline --answers arena/answers.json
 ```
 
-Open [the local inbox](http://127.0.0.1:8000). Select an email to start its stopwatch. Hover over a highlight to see the term, or select a term to jump to its quote. Edit the reply before copying it. Copying stops that email's stopwatch. Use **Paste an email** to add a message to the running inbox (offline, a pasted email falls back to the rules; set the three `RECEIPTS_LLM_*` variables below to use the model).
+Open [the local inbox](http://127.0.0.1:8000). Select an email to start its stopwatch. Hover over a highlight to see the term, or select a term to jump to its quote. Edit the reply before copying it. Copying stops that email's stopwatch. Use **Paste an email** to add a message to the running inbox (offline, a pasted email falls back to the rules; set `RECEIPTS_LLM_BASE_URL`, `RECEIPTS_LLM_MODEL` and `RECEIPTS_LLM_API_KEY` below to use the model).
 
 ## Results
 
@@ -27,22 +27,22 @@ The in-app model is Gemini (`gemini-flash-lite-latest`, free tier) through its O
 
 | | Rules only (dev) | Rules + Gemini (dev) | Rules + Gemini (held-out) |
 | --- | ---: | ---: | ---: |
-| Category accuracy | 31/64 (48.4%) | 62/64 (96.9%) | **20/24 (83.3%)** |
+| Category accuracy ("send to a human" counts as correct where the label says so) | 31/64 (48.4%) | 62/64 (96.9%) | **20/24 (83.3%)** |
 | Sent to a human | 23/64 (35.9%) | 7/64 (10.9%) | 7/24 (29.2%) |
 | Of those, correctly sent | 3/23 (13.0%) | 6/7 (85.7%) | 3/7 (42.9%) |
-| Receipts verified word for word | 102/102 (100%) | 184/184 (100%) | 53/53 (100%) |
+| Output deal terms whose quote is in the email word for word | 102/102 (100%) | 184/184 (100%) | 53/53 (100%) |
 
-What the held-out set shows: no email was answered with the wrong category. All four misses went to a human when they did not need to (a lookalike-looking affiliate domain, unresolved reuse rights, a forwarded thread, and a request for rates). The model's `check_first` list is too eager. That costs the manager a look, not a wrong reply. Exact term matching is lower on the held-out set (21–50% per term) because the two label writers phrase terms differently. Category and receipt numbers do not depend on phrasing.
+What the held-out set shows: no email got a wrong category label. All four misses were sent to the human queue when they did not need to be (an affiliate domain that looked like a lookalike, unresolved reuse rights, a forwarded thread, and a request for rates). The model's `check_first` list is too eager. That costs the manager a look, not a wrong reply. Exact matching of deal-term text against the labels is lower on the held-out set (21–50% per term, see the report). The two label writers phrase terms differently, and we have not separated phrasing differences from extraction errors. Category and receipt numbers do not depend on phrasing.
 
 Reports: [dev](arena/eval_report.md) · [held-out](arena/holdout_eval_report.md) · [rules-only baseline](arena/baseline_rules_only/eval_report.md). Answers: [dev](arena/answers.json) · [held-out](arena/holdout_answers.json).
 
 ## Pipeline
 
 - Rules classify clear messages and extract terms. The optional model can resolve softer signals and add terms with exact evidence.
-- The verifier checks the original body at each reported span. If offsets are wrong, it finds the verbatim quote and repairs them. If the quote is absent, it drops the candidate and records why. A separately verified candidate can still fill that term. Brand and contact labels are optional metadata.
+- The verifier checks the original body at each reported span. If offsets are wrong, it finds the verbatim quote and repairs them. If the quote is absent, it drops the candidate and records why. If another source (rules or model) found the same term with a verified quote, that one is kept instead. Brand and contact names are optional fields.
 - Deterministic scam markers take priority, and a confident model verdict of scam is also kept: calling a scam a scam sends no reply, which is the safe side. Other conflicts between paid, gift and scam go to review, as do model confidence below 0.6, a non-empty `check_first` list from the model (two budgets, a fee promised but not stated, a sender that does not match the brand, an unclear payer), and inconclusive rules without a model verdict.
 - Templates ask about blank deal terms and keep the draft local and copy-only. The gifted template uses the demo starting rate of **$500**, configurable with `RECEIPTS_PAID_RATE`. Affiliate outreach asks about a flat fee or guaranteed minimum when one is absent.
-- Evaluation uses the separate gold file to measure accuracy, abstention, category precision and recall, term matches, and exact receipt alignment. The report includes the confusion matrix and details every disagreement. The offline sample abstains on a cash offer written as “nine hundred dollars,” which the gold labels as paid.
+- Evaluation uses the separate gold file to measure accuracy, abstention, category precision and recall, term matches, and exact receipt alignment. The report includes the confusion matrix and details every disagreement.
 
 ## Your data
 
@@ -104,7 +104,7 @@ Use an environment with pytest available. The suite clears ambient model configu
 
 ## Demo video
 
-`video/make_video.py` records the video from a live run: `video/build_assets.py` fills the slides with the numbers from the evaluation reports, Playwright drives the local inbox at 1280×800, macOS `say` reads `video/scenes.json`, and ffmpeg lays each narration clip at the start of its scene. The model answers come from the shipped cache; only the pasted email in the demo is a live Gemini call.
+`video/make_video.py` records the video by driving the running app: `video/build_assets.py` fills the slides with the numbers from the evaluation reports, Playwright drives the local inbox at 1280×800, macOS `say` reads `video/scenes.json`, and ffmpeg lays each narration clip at the start of its scene. The model answers come from the shipped cache; only the pasted email in the demo is a live Gemini call.
 
 ## How this was built
 
