@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "receipts-inbox"
+version = "1.0.0"
+description = "Creator email triage with verifiable quotes and abstention"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+receipts = "receipts.__main__:main"
+
+[tool.setuptools]
+packages = ["receipts"]
+
+[tool.setuptools.data-files]
+"share/receipts-inbox/ui" = ["ui/index.html"]
+"share/receipts-inbox/data" = ["data/sample_emails.jsonl", "data/sample_gold.jsonl"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"

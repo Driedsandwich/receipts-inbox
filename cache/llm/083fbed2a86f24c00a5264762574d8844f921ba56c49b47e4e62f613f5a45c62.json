@@ -1,0 +1,27 @@
+{
+  "category": "affiliate",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": "$12 per new member",
+      "quote": "$12 for each new member who signs up through your link and keeps the first delivery",
+      "start": 62,
+      "end": 141
+    },
+    "deliverables": null,
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "monthly payouts after the 30-day retention check",
+      "quote": "monthly payouts after the 30-day retention check",
+      "start": 182,
+      "end": 230
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email explicitly offers a commission-only payment of $12 per signup.",
+  "brand_name": "Cairnparcel",
+  "contact_name": "Orin Nethwick"
+}

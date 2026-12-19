@@ -1,0 +1,47 @@
+{
+  "category": "paid_deal",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 3100,
+      "quote": "$2,750 flat? We'd need a first cut by January 26. We’d like 60 days of organic reposting and 14 days of Spark Ads, with $350 extra for the Spark Ads window.",
+      "start": 44,
+      "end": 204
+    },
+    "deliverables": {
+      "value": "1 studio tour video",
+      "quote": "1 studio tour video",
+      "start": 23,
+      "end": 42
+    },
+    "timeline": {
+      "value": "First cut by January 26",
+      "quote": "first cut by January 26",
+      "start": 98,
+      "end": 122
+    },
+    "usage_rights": {
+      "value": "60 days of organic reposting and 14 days of Spark Ads",
+      "quote": "60 days of organic reposting and 14 days of Spark Ads",
+      "start": 133,
+      "end": 185
+    },
+    "exclusivity": {
+      "value": "None",
+      "quote": "no exclusivity",
+      "start": 213,
+      "end": 227
+    },
+    "payment_terms": {
+      "value": "Net 15 from invoice",
+      "quote": "Net 15 from invoice",
+      "start": 235,
+      "end": 254
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "Clear paid deal offering a cash fee for a studio tour video with specified terms.",
+  "brand_name": "Veilstep",
+  "contact_name": "Arlen Velwick"
+}

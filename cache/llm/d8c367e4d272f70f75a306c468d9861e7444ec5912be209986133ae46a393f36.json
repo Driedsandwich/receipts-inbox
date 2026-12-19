@@ -1,0 +1,22 @@
+{
+  "category": "gifted",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": {
+      "value": "2 posts a month tagging @fuelhouse and using #FuelhouseSquad",
+      "quote": "2 posts a month tagging @fuelhouse and using #FuelhouseSquad",
+      "start": 218,
+      "end": 277
+    },
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email offers free products and a discount code in exchange for content, explicitly stating it is not a paid role.",
+  "brand_name": "Fuelhouse",
+  "contact_name": null
+}

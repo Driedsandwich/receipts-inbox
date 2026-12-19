@@ -1,0 +1,32 @@
+{
+  "category": "scam",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 1500,
+      "quote": "$1,500",
+      "start": 139,
+      "end": 145
+    },
+    "deliverables": {
+      "value": "a single vertical video",
+      "quote": "a single vertical video",
+      "start": 105,
+      "end": 128
+    },
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [
+    "off_platform_move",
+    "credential_request",
+    "urgency_pressure",
+    "lookalike_domain"
+  ],
+  "check_first": [
+    "Sender address uses a lookalike domain (ridgepetaI.example with a capital i instead of l)"
+  ],
+  "reason": "The email demands account credentials and off-platform communication under urgent pressure, which indicates a scam."
+}

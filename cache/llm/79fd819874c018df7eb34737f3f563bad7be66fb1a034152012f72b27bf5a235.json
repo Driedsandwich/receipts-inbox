@@ -1,0 +1,29 @@
+{
+  "category": "scam",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 1250.0,
+      "quote": "$1,250",
+      "start": 39,
+      "end": 45
+    },
+    "deliverables": null,
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [
+    "upfront_fee",
+    "credential_request",
+    "urgency_pressure",
+    "lookalike_domain"
+  ],
+  "check_first": [
+    "Sender address no-reply@vaultpay-secure.example does not match the official site domain vaultpay.example"
+  ],
+  "reason": "The email demands credential entry and account verification within 12 hours to release funds, indicating a phishing scam.",
+  "brand_name": "VaultPay",
+  "contact_name": null
+}

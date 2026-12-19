@@ -1,0 +1,39 @@
+{
+  "category": "gifted",
+  "confidence": 0.95,
+  "terms": {
+    "fee": null,
+    "deliverables": {
+      "value": "2 story frames",
+      "quote": "2 story frames",
+      "start": 160,
+      "end": 174
+    },
+    "timeline": {
+      "value": "March",
+      "quote": "March",
+      "start": 178,
+      "end": 183
+    },
+    "usage_rights": {
+      "value": "30 days of whitelisting",
+      "quote": "30 days of whitelisting",
+      "start": 196,
+      "end": 219
+    },
+    "exclusivity": {
+      "value": "No category lockout",
+      "quote": "No category lockout",
+      "start": 269,
+      "end": 289
+    },
+    "payment_terms": null
+  },
+  "flags": [
+    "unpaid_whitelisting"
+  ],
+  "check_first": [],
+  "reason": "The email offers product and content collaboration in exchange for product without a cash fee.",
+  "brand_name": "Laceverge",
+  "contact_name": "Iria Coalwick"
+}

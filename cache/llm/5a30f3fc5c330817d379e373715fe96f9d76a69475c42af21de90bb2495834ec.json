@@ -1,0 +1,37 @@
+{
+  "category": "affiliate",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": {
+      "value": "2 story frames that show a real entry",
+      "quote": "2 story frames that show a real entry",
+      "start": 235,
+      "end": 272
+    },
+    "timeline": {
+      "value": "due by January 30",
+      "quote": "due by January 30",
+      "start": 277,
+      "end": 294
+    },
+    "usage_rights": {
+      "value": "permission to share the public post in our story for 24 hours",
+      "quote": "permission to share the public post in our story for 24 hours",
+      "start": 328,
+      "end": 387
+    },
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "15% commission on attributed orders, paid monthly once returns clear",
+      "quote": "15% commission on attributed orders. No fixed payment. We’d ask for 2 story frames that show a real entry, due by January 30. We pay commissions monthly once returns clear",
+      "start": 169,
+      "end": 319
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email clearly offers a 15% commission on attributed orders with no fixed payment in exchange for specific deliverables.",
+  "brand_name": "Treadfable",
+  "contact_name": "Kiva Orrell"
+}

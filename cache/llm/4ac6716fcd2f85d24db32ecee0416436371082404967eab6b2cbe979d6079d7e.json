@@ -1,0 +1,20 @@
+{
+  "category": "gifted",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": {
+      "value": "1 story set",
+      "quote": "1 story set",
+      "start": 160,
+      "end": 171
+    },
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email offers product only in exchange for a story set with no cash fee."
+}

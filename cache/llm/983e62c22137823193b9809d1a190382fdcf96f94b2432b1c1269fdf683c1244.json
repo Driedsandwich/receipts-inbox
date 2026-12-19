@@ -1,0 +1,34 @@
+{
+  "category": "affiliate",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": "25% of the first three monthly payments",
+      "quote": "25% of the first three monthly payments from members you refer, commission only",
+      "start": 62,
+      "end": 139
+    },
+    "deliverables": {
+      "value": "one newsletter mention during February",
+      "quote": "one newsletter mention during February",
+      "start": 149,
+      "end": 186
+    },
+    "timeline": {
+      "value": "February",
+      "quote": "during February",
+      "start": 172,
+      "end": 186
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [
+    "off_platform_move"
+  ],
+  "check_first": [],
+  "reason": "The email offers a commission-only revenue share in exchange for a newsletter mention.",
+  "brand_name": "Porchnook",
+  "contact_name": "Ello Gravick"
+}

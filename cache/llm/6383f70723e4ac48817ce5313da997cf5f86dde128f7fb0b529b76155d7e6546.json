@@ -1,0 +1,22 @@
+{
+  "category": "gifted",
+  "confidence": 0.95,
+  "terms": {
+    "fee": null,
+    "deliverables": null,
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [
+    "disguised_gift",
+    "lookalike_domain"
+  ],
+  "check_first": [
+    "Sender address uses mailnest.example instead of the brand domain Talewick"
+  ],
+  "reason": "The email offers a free product sample with no obligation to post, classifying it as a gifted outreach.",
+  "brand_name": "Talewick",
+  "contact_name": "Vero Rindell"
+}

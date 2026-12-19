@@ -1,0 +1,39 @@
+{
+  "category": "scam",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 2750,
+      "quote": "$2,750 flat",
+      "start": 57,
+      "end": 68
+    },
+    "deliverables": {
+      "value": "one studio tour video",
+      "quote": "one studio tour video",
+      "start": 92,
+      "end": 113
+    },
+    "timeline": {
+      "value": "delivery by January 26",
+      "quote": "delivery by January 26",
+      "start": 118,
+      "end": 140
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [
+    "credential_request",
+    "urgency_pressure",
+    "lookalike_domain"
+  ],
+  "check_first": [
+    "sender domain veilstepp.example does not match the brand Veilstep",
+    "verification process requires account password and sign-in code"
+  ],
+  "reason": "The email requests account credentials and a one-time sign-in code under severe time pressure, indicating a credential-harvesting scam.",
+  "brand_name": "Veilstep",
+  "contact_name": "Mara"
+}

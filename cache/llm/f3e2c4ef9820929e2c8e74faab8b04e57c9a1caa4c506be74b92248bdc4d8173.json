@@ -1,0 +1,29 @@
+{
+  "category": "paid_deal",
+  "confidence": 0.95,
+  "terms": {
+    "fee": null,
+    "deliverables": {
+      "value": "one dedicated video",
+      "quote": "one dedicated video",
+      "start": 169,
+      "end": 188
+    },
+    "timeline": {
+      "value": "Q1",
+      "quote": "Q1",
+      "start": 105,
+      "end": 107
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [
+    "fee not stated; rates requested"
+  ],
+  "reason": "Email explicitly states they pay all creators for content and asks for creator's rates.",
+  "brand_name": "Glowfuel",
+  "contact_name": "Bettina Roque"
+}

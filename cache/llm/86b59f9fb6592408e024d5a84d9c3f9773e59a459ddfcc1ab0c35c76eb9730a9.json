@@ -1,0 +1,39 @@
+{
+  "category": "scam",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 1650,
+      "quote": "$1,650 flat",
+      "start": 25,
+      "end": 36
+    },
+    "deliverables": {
+      "value": "1 kitchen demo",
+      "quote": "1 kitchen demo",
+      "start": 44,
+      "end": 58
+    },
+    "timeline": {
+      "value": "due by February 10",
+      "quote": "due by February 10",
+      "start": 64,
+      "end": 82
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [
+    "upfront_fee",
+    "urgency_pressure",
+    "lookalike_domain"
+  ],
+  "check_first": [
+    "sender address domain uses a capital 'I' instead of 'l' (brineIoop.example)",
+    "vendor activation fee required before agreement is sent"
+  ],
+  "reason": "The email requests an upfront vendor activation fee to receive payment, which is a classic scam indicator.",
+  "brand_name": "Brineloop",
+  "contact_name": "Mara"
+}

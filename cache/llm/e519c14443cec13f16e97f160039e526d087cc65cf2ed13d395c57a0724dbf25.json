@@ -1,0 +1,32 @@
+{
+  "category": "gifted",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": {
+      "value": "1 recipe reel",
+      "quote": "1 recipe reel up by February 18",
+      "start": 139,
+      "end": 169
+    },
+    "timeline": {
+      "value": "February 18",
+      "quote": "February 18",
+      "start": 158,
+      "end": 169
+    },
+    "usage_rights": {
+      "value": "30 days of organic reposting",
+      "quote": "30 days of organic reposting",
+      "start": 218,
+      "end": 246
+    },
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email explicitly states there is no cash budget and offers free meals in exchange for a recipe reel.",
+  "brand_name": "Driftmeal",
+  "contact_name": "Suri Ostrand"
+}

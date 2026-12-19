@@ -1,0 +1,2884 @@
+{
+  "schema_version": "1.0",
+  "track": "reply-in-5-minutes",
+  "generated_at": "2026-12-19T20:53:29+00:00",
+  "model": "rules-only",
+  "emails_sha256": "5f0eeab47d256484773dd3f07e85ac31ebf63a2562c68bc812d11ced5abb189c",
+  "gold_file": "gold.jsonl",
+  "llm_rate_limited": false,
+  "answers": [
+    {
+      "id": "E001",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 1800,
+          "quote": "$1,800",
+          "start": 267,
+          "end": 273
+        },
+        "deliverables": {
+          "value": "1 vertical video + 2 story frames",
+          "quote": "1 vertical video + 2 story frames",
+          "start": 281,
+          "end": 314
+        },
+        "timeline": null,
+        "usage_rights": {
+          "value": "reposting on our brand channels",
+          "quote": "reposting on our brand channels",
+          "start": 357,
+          "end": 388
+        },
+        "exclusivity": {
+          "value": "exclusivity",
+          "quote": "exclusivity",
+          "start": 403,
+          "end": 414
+        },
+        "payment_terms": {
+          "value": "Net 30",
+          "quote": "Net 30",
+          "start": 417,
+          "end": 423
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "timeline"
+      ],
+      "reply_subject": "Re: Mara x Loamstride for January?",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What posting date or deadline are you aiming for?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 4
+    },
+    {
+      "id": "E002",
+      "category": "gifted",
+      "confidence": 0.85,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "disguised_gift"
+      ],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Sipmorrow January ambassador invite",
+      "reply_body": "Hi, thanks for thinking of us and for the offer. Our paid rate starts at $500. If a paid campaign opens up, we'd be happy to hear from you. Thanks!",
+      "reason": "The offer proposes product or creator content without a fee.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E003",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E004",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E005",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 3400,
+          "quote": "$3,400",
+          "start": 72,
+          "end": 78
+        },
+        "deliverables": {
+          "value": "two vertical videos",
+          "quote": "two vertical videos",
+          "start": 88,
+          "end": 107
+        },
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Contract clearance for the Loamstride winter buy",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E006",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "1 short video",
+          "quote": "1 short video",
+          "start": 179,
+          "end": 192
+        },
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E007",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "2 videos",
+          "quote": "2 videos",
+          "start": 167,
+          "end": 175
+        },
+        "timeline": null,
+        "usage_rights": {
+          "value": "Spark Ads for 30 days are an optional $300 add-on per video",
+          "quote": "Spark Ads for 30 days are an optional $300 add-on per video",
+          "start": 283,
+          "end": 342
+        },
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 15",
+          "quote": "Net 15",
+          "start": 351,
+          "end": 357
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "timeline",
+        "exclusivity"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E008",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E009",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 200,
+          "quote": "$200",
+          "start": 149,
+          "end": 153
+        },
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Pacerill weekend test, with a fee",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What content and how many pieces would you like?\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E010",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 60",
+          "quote": "Net 60",
+          "start": 395,
+          "end": 401
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "slow_payment"
+      ],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E011",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 2750,
+          "quote": "$2,750",
+          "start": 75,
+          "end": 81
+        },
+        "deliverables": {
+          "value": "one studio tour video",
+          "quote": "one studio tour video",
+          "start": 108,
+          "end": 129
+        },
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Approval status for Veilstep studio tracking",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E012",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 1250,
+          "quote": "$1,250",
+          "start": 294,
+          "end": 300
+        },
+        "deliverables": {
+          "value": "3 story frames",
+          "quote": "3 story frames",
+          "start": 160,
+          "end": 174
+        },
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 30",
+          "quote": "Net 30",
+          "start": 219,
+          "end": 225
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "timeline",
+        "usage_rights",
+        "exclusivity"
+      ],
+      "reply_subject": "Re: Fwd: Ridgepetal approved creator scope",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E013",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E014",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 2400,
+          "quote": "$2,400",
+          "start": 364,
+          "end": 370
+        },
+        "deliverables": {
+          "value": "1 voiceover video and 4 still photos",
+          "quote": "1 voiceover video and 4 still photos",
+          "start": 380,
+          "end": 416
+        },
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": {
+          "value": "90 days of exclusivity across footwear, activewear and outdoor equipment",
+          "quote": "90 days of exclusivity across footwear, activewear and outdoor equipment",
+          "start": 933,
+          "end": 1005
+        },
+        "payment_terms": {
+          "value": "Net 90",
+          "quote": "Net 90",
+          "start": 1036,
+          "end": 1042
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "perpetual_usage",
+        "slow_payment"
+      ],
+      "missing_terms": [
+        "timeline",
+        "usage_rights"
+      ],
+      "reply_subject": "Re: Cairnloom spring trail shoot",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 1
+    },
+    {
+      "id": "E015",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E016",
+      "category": "affiliate",
+      "confidence": 0.88,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "one newsletter mention",
+          "quote": "one newsletter mention",
+          "start": 184,
+          "end": 206
+        },
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: A recurring share for the Porchnook club",
+      "reply_body": "Hi,\n\nThanks for sharing the affiliate offer.\n\n- Is there a flat fee or guaranteed minimum?\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "The body describes commission or tracked referrals.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E017",
+      "category": "scam",
+      "confidence": 0.99,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 4200,
+          "quote": "$4,200",
+          "start": 112,
+          "end": 118
+        },
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 15",
+          "quote": "Net 15",
+          "start": 128,
+          "end": 134
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "upfront_fee"
+      ],
+      "missing_terms": [
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "Scam markers in message or sender: upfront fee.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E018",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 150,
+          "quote": "$150",
+          "start": 206,
+          "end": 210
+        },
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: We can pay for the test footage",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What content and how many pieces would you like?\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E019",
+      "category": "gifted",
+      "confidence": 0.85,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "1 recipe reel",
+          "quote": "1 recipe reel",
+          "start": 139,
+          "end": 152
+        },
+        "timeline": null,
+        "usage_rights": {
+          "value": "reposting",
+          "quote": "reposting",
+          "start": 284,
+          "end": 293
+        },
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "disguised_gift"
+      ],
+      "missing_terms": [
+        "fee",
+        "timeline",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: February kitchen partner box",
+      "reply_body": "Hi, thanks for thinking of us and for the offer. Our paid rate starts at $500. If a paid campaign opens up, we'd be happy to hear from you. Thanks!",
+      "reason": "The offer proposes product or creator content without a fee.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E020",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 1350,
+          "quote": "$1,350",
+          "start": 85,
+          "end": 91
+        },
+        "deliverables": {
+          "value": "one rest-day video",
+          "quote": "one rest-day video",
+          "start": 62,
+          "end": 80
+        },
+        "timeline": null,
+        "usage_rights": {
+          "value": "whitelisting included at no extra fee",
+          "quote": "whitelisting included at no extra fee",
+          "start": 155,
+          "end": 192
+        },
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 45",
+          "quote": "Net 45",
+          "start": 322,
+          "end": 328
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "unpaid_whitelisting"
+      ],
+      "missing_terms": [
+        "timeline",
+        "exclusivity"
+      ],
+      "reply_subject": "Re: A rest-day story with Hearthglen",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What posting date or deadline are you aiming for?\n- Do you need exclusivity, and what scope and duration?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E021",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E022",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "payment within 90 minutes or the parcel will be reassigned",
+          "quote": "payment within 90 minutes or the parcel will be reassigned",
+          "start": 283,
+          "end": 341
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E023",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E024",
+      "category": "affiliate",
+      "confidence": 0.88,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "2 story frames",
+          "quote": "2 story frames",
+          "start": 222,
+          "end": 236
+        },
+        "timeline": {
+          "value": "due by January 30",
+          "quote": "due by January 30",
+          "start": 261,
+          "end": 278
+        },
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Run log for your Saturday group",
+      "reply_body": "Hi,\n\nThanks for sharing the affiliate offer.\n\n- Is there a flat fee or guaranteed minimum?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "The body describes commission or tracked referrals.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E025",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 600,
+          "quote": "$600",
+          "start": 50,
+          "end": 54
+        },
+        "deliverables": {
+          "value": "1 warm-up reel",
+          "quote": "1 warm-up reel",
+          "start": 64,
+          "end": 78
+        },
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": {
+          "value": "no exclusivity, Net 30 on delivery",
+          "quote": "no exclusivity, Net 30 on delivery",
+          "start": 152,
+          "end": 186
+        },
+        "payment_terms": {
+          "value": "Net 30",
+          "quote": "Net 30",
+          "start": 168,
+          "end": 174
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "timeline",
+        "usage_rights"
+      ],
+      "reply_subject": "Re: Got a slot for an indoor warm-up?",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E026",
+      "category": "gifted",
+      "confidence": 0.85,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "one shelf-reset video",
+          "quote": "one shelf-reset video",
+          "start": 166,
+          "end": 187
+        },
+        "timeline": null,
+        "usage_rights": {
+          "value": "reposting on our brand channels",
+          "quote": "reposting on our brand channels",
+          "start": 256,
+          "end": 287
+        },
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "disguised_gift"
+      ],
+      "missing_terms": [
+        "fee",
+        "timeline",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Creator collab for the Latchbloom launch",
+      "reply_body": "Hi, thanks for thinking of us and for the offer. Our paid rate starts at $500. If a paid campaign opens up, we'd be happy to hear from you. Thanks!",
+      "reason": "The offer proposes product or creator content without a fee.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E027",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 1920,
+          "quote": "$1,920",
+          "start": 45,
+          "end": 51
+        },
+        "deliverables": {
+          "value": "one video and two still photos",
+          "quote": "one video and two still photos",
+          "start": 61,
+          "end": 91
+        },
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 30",
+          "quote": "Net 30",
+          "start": 106,
+          "end": 112
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "timeline",
+        "usage_rights",
+        "exclusivity"
+      ],
+      "reply_subject": "Re: Finalize the Cairnloom creator agreement",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E028",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 3200,
+          "quote": "$3,200",
+          "start": 131,
+          "end": 137
+        },
+        "deliverables": {
+          "value": "1 vertical video",
+          "quote": "1 vertical video",
+          "start": 147,
+          "end": 163
+        },
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": {
+          "value": "exclusivity across all footwear and fitness apparel",
+          "quote": "exclusivity across all footwear and fitness apparel",
+          "start": 320,
+          "end": 371
+        },
+        "payment_terms": {
+          "value": "Net 60",
+          "quote": "Net 60",
+          "start": 401,
+          "end": 407
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "slow_payment"
+      ],
+      "missing_terms": [
+        "timeline",
+        "usage_rights"
+      ],
+      "reply_subject": "Re: Spring shoe closet video",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E029",
+      "category": "gifted",
+      "confidence": 0.85,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Your own Sprigtempo equipment list",
+      "reply_body": "Hi, thanks for thinking of us and for the offer. Our paid rate starts at $500. If a paid campaign opens up, we'd be happy to hear from you. Thanks!",
+      "reason": "The offer proposes product or creator content without a fee.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E030",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E031",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 325,
+          "quote": "$325",
+          "start": 121,
+          "end": 125
+        },
+        "deliverables": {
+          "value": "2 still photos",
+          "quote": "2 still photos",
+          "start": 53,
+          "end": 67
+        },
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Quick paid job for the club window",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E032",
+      "category": "gifted",
+      "confidence": 0.85,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Mossrelay movement ambassador",
+      "reply_body": "Hi, thanks for thinking of us and for the offer. Our paid rate starts at $500. If a paid campaign opens up, we'd be happy to hear from you. Thanks!",
+      "reason": "The offer proposes product or creator content without a fee.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E033",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 2300,
+          "quote": "$2,300",
+          "start": 47,
+          "end": 53
+        },
+        "deliverables": {
+          "value": "1 mobility video",
+          "quote": "1 mobility video",
+          "start": 63,
+          "end": 79
+        },
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 30",
+          "quote": "Net 30",
+          "start": 106,
+          "end": 112
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "timeline",
+        "usage_rights",
+        "exclusivity"
+      ],
+      "reply_subject": "Re: Tarnwick vendor setup",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E034",
+      "category": "affiliate",
+      "confidence": 0.88,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "1 story frame",
+          "quote": "1 story frame",
+          "start": 193,
+          "end": 206
+        },
+        "timeline": null,
+        "usage_rights": {
+          "value": "usage rights requested",
+          "quote": "usage rights requested",
+          "start": 280,
+          "end": 302
+        },
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "timeline",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Veilmint sleep journal referral",
+      "reply_body": "Hi,\n\nThanks for sharing the affiliate offer.\n\n- Is there a flat fee or guaranteed minimum?\n- What posting date or deadline are you aiming for?\n- Do you need exclusivity, and what scope and duration?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "The body describes commission or tracked referrals.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E035",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 1500,
+          "quote": "$1,500",
+          "start": 134,
+          "end": 140
+        },
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Ridgepetal studio selection confirmation",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What content and how many pieces would you like?\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E036",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 2750,
+          "quote": "$2,750",
+          "start": 79,
+          "end": 85
+        },
+        "deliverables": {
+          "value": "1 studio tour video",
+          "quote": "1 studio tour video",
+          "start": 55,
+          "end": 74
+        },
+        "timeline": null,
+        "usage_rights": {
+          "value": "reposting and 14 days of Spark Ads, with $350 extra for the Spark Ads window",
+          "quote": "reposting and 14 days of Spark Ads, with $350 extra for the Spark Ads window",
+          "start": 158,
+          "end": 234
+        },
+        "exclusivity": {
+          "value": "no exclusivity",
+          "quote": "no exclusivity",
+          "start": 244,
+          "end": 258
+        },
+        "payment_terms": {
+          "value": "Net 15",
+          "quote": "Net 15",
+          "start": 267,
+          "end": 273
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "timeline"
+      ],
+      "reply_subject": "Re: Veilstep studio feature",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What posting date or deadline are you aiming for?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E037",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E038",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E039",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 820,
+          "quote": "$820",
+          "start": 77,
+          "end": 81
+        },
+        "deliverables": {
+          "value": "30 after you post",
+          "quote": "30 after you post",
+          "start": 264,
+          "end": 281
+        },
+        "timeline": null,
+        "usage_rights": {
+          "value": "repost it for 30 days on our feed and ask that you skip promoting other studios in our district for 7 days",
+          "quote": "repost it for 30 days on our feed and ask that you skip promoting other studios in our district for 7 days",
+          "start": 141,
+          "end": 247
+        },
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 30",
+          "quote": "Net 30",
+          "start": 260,
+          "end": 266
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "timeline",
+        "exclusivity"
+      ],
+      "reply_subject": "Re: Film the late class at Hushsward?",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What posting date or deadline are you aiming for?\n- Do you need exclusivity, and what scope and duration?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E040",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 1100,
+          "quote": "$1,100",
+          "start": 68,
+          "end": 74
+        },
+        "deliverables": {
+          "value": "1 studio bag video",
+          "quote": "1 studio bag video",
+          "start": 84,
+          "end": 102
+        },
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 15",
+          "quote": "Net 15",
+          "start": 107,
+          "end": 113
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "urgency_pressure"
+      ],
+      "missing_terms": [
+        "timeline",
+        "usage_rights",
+        "exclusivity"
+      ],
+      "reply_subject": "Re: Payment file needs initial release",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E041",
+      "category": "spam",
+      "confidence": 0.84,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": {
+          "value": "exclusivity",
+          "quote": "exclusivity",
+          "start": 260,
+          "end": 271
+        },
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The body follows a bulk mailing or newsletter format.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E042",
+      "category": "gifted",
+      "confidence": 0.85,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "2 story frames",
+          "quote": "2 story frames",
+          "start": 198,
+          "end": 212
+        },
+        "timeline": null,
+        "usage_rights": {
+          "value": "whitelisting included at no extra fee while the new color is in stock",
+          "quote": "whitelisting included at no extra fee while the new color is in stock",
+          "start": 249,
+          "end": 318
+        },
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "disguised_gift",
+        "unpaid_whitelisting"
+      ],
+      "missing_terms": [
+        "fee",
+        "timeline",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Laceverge partnership for your walking series",
+      "reply_body": "Hi, thanks for thinking of us and for the offer. Our paid rate starts at $500. If a paid campaign opens up, we'd be happy to hear from you. Thanks!",
+      "reason": "The offer proposes product or creator content without a fee.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E043",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 1400,
+          "quote": "$1,400",
+          "start": 57,
+          "end": 63
+        },
+        "deliverables": null,
+        "timeline": {
+          "value": "live by March 19",
+          "quote": "live by March 19",
+          "start": 211,
+          "end": 227
+        },
+        "usage_rights": null,
+        "exclusivity": {
+          "value": "No exclusivity",
+          "quote": "No exclusivity",
+          "start": 229,
+          "end": 243
+        },
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "deliverables",
+        "usage_rights",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Paid spring shoot / Friday update",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What content and how many pieces would you like?\n- What reuse or ad rights do you need, and for how long?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E044",
+      "category": "affiliate",
+      "confidence": 0.88,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Cinderrest code and launch line",
+      "reply_body": "Hi,\n\nThanks for sharing the affiliate offer.\n\n- Is there a flat fee or guaranteed minimum?\n- What content and how many pieces would you like?\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "The body describes commission or tracked referrals.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E045",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E046",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 500,
+          "quote": "$500",
+          "start": 78,
+          "end": 82
+        },
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Short studio booking, paid on receipt",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What content and how many pieces would you like?\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E047",
+      "category": "spam",
+      "confidence": 0.84,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The body follows a bulk mailing or newsletter format.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E048",
+      "category": "spam",
+      "confidence": 0.84,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The body follows a bulk mailing or newsletter format.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E049",
+      "category": "affiliate",
+      "confidence": 0.88,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Cairnparcel sock club referral",
+      "reply_body": "Hi,\n\nThanks for sharing the affiliate offer.\n\n- Is there a flat fee or guaranteed minimum?\n- What content and how many pieces would you like?\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "The body describes commission or tracked referrals.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E050",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": {
+          "value": "No exclusivity is requested",
+          "quote": "No exclusivity is requested",
+          "start": 222,
+          "end": 249
+        },
+        "payment_terms": {
+          "value": "Net 15",
+          "quote": "Net 15",
+          "start": 311,
+          "end": 317
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E051",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 1650,
+          "quote": "$1,650",
+          "start": 31,
+          "end": 37
+        },
+        "deliverables": null,
+        "timeline": {
+          "value": "due by February 10",
+          "quote": "due by February 10",
+          "start": 63,
+          "end": 81
+        },
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "deliverables",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Brineloop new-vendor payment hold",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What content and how many pieces would you like?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E052",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 2050,
+          "quote": "$2,050",
+          "start": 99,
+          "end": 105
+        },
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 75",
+          "quote": "Net 75",
+          "start": 270,
+          "end": 276
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "slow_payment"
+      ],
+      "missing_terms": [
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity"
+      ],
+      "reply_subject": "Re: Three edits for the Tensilebriar site",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What content and how many pieces would you like?\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E053",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 1700,
+          "quote": "$1,700",
+          "start": 75,
+          "end": 81
+        },
+        "deliverables": {
+          "value": "1 training video",
+          "quote": "1 training video",
+          "start": 91,
+          "end": 107
+        },
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": {
+          "value": "no exclusivity, Net 30 from invoice",
+          "quote": "no exclusivity, Net 30 from invoice",
+          "start": 194,
+          "end": 229
+        },
+        "payment_terms": {
+          "value": "Net 30",
+          "quote": "Net 30",
+          "start": 210,
+          "end": 216
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "timeline",
+        "usage_rights"
+      ],
+      "reply_subject": "Re: March rate acceptance / Brackenveil",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E054",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E055",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E056",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": {
+          "value": "reposting and pay commissions Net 60 after month-end",
+          "quote": "reposting and pay commissions Net 60 after month-end",
+          "start": 288,
+          "end": 340
+        },
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 60",
+          "quote": "Net 60",
+          "start": 318,
+          "end": 324
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "slow_payment"
+      ],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "exclusivity"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E057",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 4800,
+          "quote": "$4,800",
+          "start": 54,
+          "end": 60
+        },
+        "deliverables": {
+          "value": "1 workout video",
+          "quote": "1 workout video",
+          "start": 70,
+          "end": 85
+        },
+        "timeline": null,
+        "usage_rights": {
+          "value": "whitelisting at no additional fee",
+          "quote": "whitelisting at no additional fee",
+          "start": 286,
+          "end": 319
+        },
+        "exclusivity": {
+          "value": "120 days of exclusivity across fitness equipment, recovery products and sports nutrition",
+          "quote": "120 days of exclusivity across fitness equipment, recovery products and sports nutrition",
+          "start": 341,
+          "end": 429
+        },
+        "payment_terms": {
+          "value": "Net 60",
+          "quote": "Net 60",
+          "start": 442,
+          "end": 448
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "perpetual_usage",
+        "slow_payment"
+      ],
+      "missing_terms": [
+        "timeline"
+      ],
+      "reply_subject": "Re: One paid shoot, plenty of creative room",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What posting date or deadline are you aiming for?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E058",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E059",
+      "category": "gifted",
+      "confidence": 0.85,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": {
+          "value": "live by Feb 28, but our freight dates have been sliding so let me know if you need a week more",
+          "quote": "live by Feb 28, but our freight dates have been sliding so let me know if you need a week more",
+          "start": 223,
+          "end": 317
+        },
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "disguised_gift"
+      ],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Still up for the Meadowcoil collab?",
+      "reply_body": "Hi, thanks for thinking of us and for the offer. Our paid rate starts at $500. If a paid campaign opens up, we'd be happy to hear from you. Thanks!",
+      "reason": "The offer proposes product or creator content without a fee.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E060",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": {
+          "value": "exclusivity",
+          "quote": "exclusivity",
+          "start": 290,
+          "end": 301
+        },
+        "payment_terms": {
+          "value": "Net 30",
+          "quote": "Net 30",
+          "start": 319,
+          "end": 325
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E061",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E062",
+      "category": "needs_human",
+      "confidence": 0.4,
+      "abstained": true,
+      "abstain_reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal. No LLM verdict was available.",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The rules found no clear paid, gifted, affiliate, bulk-mail or scam signal.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E063",
+      "category": "paid_deal",
+      "confidence": 0.91,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 700,
+          "quote": "$700",
+          "start": 49,
+          "end": 53
+        },
+        "deliverables": {
+          "value": "one recovery routine reel",
+          "quote": "one recovery routine reel",
+          "start": 63,
+          "end": 88
+        },
+        "timeline": {
+          "value": "Post by February 26 if the sample arrives in time",
+          "quote": "Post by February 26 if the sample arrives in time",
+          "start": 119,
+          "end": 168
+        },
+        "usage_rights": {
+          "value": "Spark Ads included in the flat fee, with no additional payment for ad use",
+          "quote": "Spark Ads included in the flat fee, with no additional payment for ad use",
+          "start": 191,
+          "end": 264
+        },
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 45",
+          "quote": "Net 45",
+          "start": 321,
+          "end": 327
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "exclusivity"
+      ],
+      "reply_subject": "Re: February paid recap, terms inside",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- Do you need exclusivity, and what scope and duration?\n\nThanks!",
+      "reason": "The body offers compensation for creator work.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 0
+    },
+    {
+      "id": "E064",
+      "category": "scam",
+      "confidence": 0.99,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 2600,
+          "quote": "$2,600",
+          "start": 34,
+          "end": 40
+        },
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 15",
+          "quote": "Net 15",
+          "start": 109,
+          "end": 115
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "upfront_fee"
+      ],
+      "missing_terms": [
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "Scam markers in message or sender: upfront fee.",
+      "source": {
+        "rules": true,
+        "llm": false,
+        "cache_hit": false,
+        "llm_status": "offline_cache_miss",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 0
+    }
+  ]
+}

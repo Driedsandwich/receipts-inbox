@@ -1,0 +1,32 @@
+{
+  "category": "gifted",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": {
+      "value": "shelf photo",
+      "quote": "shelf photo",
+      "start": 169,
+      "end": 180
+    },
+    "timeline": {
+      "value": "by February 22",
+      "quote": "by February 22",
+      "start": 184,
+      "end": 198
+    },
+    "usage_rights": {
+      "value": "60 days in our email newsletter",
+      "quote": "60 days in our email newsletter",
+      "start": 257,
+      "end": 288
+    },
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email offers free product only ('training bin to keep') in exchange for content with no cash compensation.",
+  "brand_name": "Stonepetal",
+  "contact_name": "Tila Sorren"
+}

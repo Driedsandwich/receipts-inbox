@@ -1,0 +1,28 @@
+{
+  "category": "scam",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 3000,
+      "quote": "$3,000 per month",
+      "start": 62,
+      "end": 78
+    },
+    "deliverables": null,
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [
+    "upfront_fee",
+    "urgency_pressure",
+    "lookalike_domain"
+  ],
+  "check_first": [
+    "sender address deals@northpeak-partners.example differs from brand site northpeak.example"
+  ],
+  "reason": "The email asks for an upfront refundable deposit before releasing payment, which is a classic fee scam.",
+  "brand_name": "Northpeak Outdoor",
+  "contact_name": "Mara Vale"
+}

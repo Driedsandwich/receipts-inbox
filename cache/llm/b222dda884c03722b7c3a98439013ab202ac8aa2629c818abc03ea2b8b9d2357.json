@@ -1,0 +1,51 @@
+{
+  "category": "paid_deal",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 4800,
+      "quote": "$4,800",
+      "start": 53,
+      "end": 59
+    },
+    "deliverables": {
+      "value": "1 workout video, 3 stills and 2 edited cutdowns",
+      "quote": "1 workout video, 3 stills and 2 edited cutdowns",
+      "start": 65,
+      "end": 113
+    },
+    "timeline": {
+      "value": "Draft by March 8, final assets by March 15",
+      "quote": "draft by March 8 and the final assets by March 15",
+      "start": 133,
+      "end": 180
+    },
+    "usage_rights": {
+      "value": "Perpetual worldwide license for paid and organic channels including perpetual whitelisting",
+      "quote": "perpetual worldwide license for paid and organic channels. That includes perpetual whitelisting",
+      "start": 204,
+      "end": 293
+    },
+    "exclusivity": {
+      "value": "120 days across fitness equipment, recovery products and sports nutrition",
+      "quote": "120 days of exclusivity across fitness equipment, recovery products and sports nutrition",
+      "start": 329,
+      "end": 412
+    },
+    "payment_terms": {
+      "value": "Net 60 from final acceptance",
+      "quote": "Net 60 from final acceptance",
+      "start": 427,
+      "end": 455
+    }
+  },
+  "flags": [
+    "perpetual_usage",
+    "unpaid_whitelisting",
+    "broad_exclusivity"
+  ],
+  "check_first": [],
+  "reason": "The email clearly outlines a paid partnership with specific cash compensation, deliverables, and terms.",
+  "brand_name": "Copperlilt",
+  "contact_name": "Tavi Quillwick"
+}

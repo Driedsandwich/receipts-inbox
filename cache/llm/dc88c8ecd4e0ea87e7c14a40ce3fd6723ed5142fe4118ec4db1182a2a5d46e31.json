@@ -1,0 +1,38 @@
+{
+  "category": "scam",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 4200,
+      "quote": "$4,200 flat",
+      "start": 105,
+      "end": 116
+    },
+    "deliverables": {
+      "value": "1 tutorial and 2 cutdowns",
+      "quote": "1 tutorial and 2 cutdowns",
+      "start": 68,
+      "end": 93
+    },
+    "timeline": {
+      "value": "week of February 15",
+      "quote": "week of February 15",
+      "start": 158,
+      "end": 177
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "Net 15",
+      "quote": "Net 15",
+      "start": 121,
+      "end": 127
+    }
+  },
+  "flags": [
+    "upfront_fee",
+    "off_platform_move"
+  ],
+  "check_first": [],
+  "reason": "The email requests an upfront cryptocurrency deposit and asks to move communication off-platform, which indicates a scam."
+}

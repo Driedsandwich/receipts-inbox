@@ -1,0 +1,42 @@
+{
+  "category": "scam",
+  "confidence": 0.99,
+  "terms": {
+    "fee": {
+      "value": 1920,
+      "quote": "$1,920 flat",
+      "start": 37,
+      "end": 49
+    },
+    "deliverables": {
+      "value": "one video and two still photos",
+      "quote": "one video and two still photos",
+      "start": 54,
+      "end": 84
+    },
+    "timeline": null,
+    "usage_rights": {
+      "value": "all advertising rights and the brand gets 30 days of organic reposts",
+      "quote": "all advertising rights and the brand gets 30 days of organic reposts",
+      "start": 120,
+      "end": 187
+    },
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "Net 30 from invoice",
+      "quote": "Net 30 from invoice",
+      "start": 100,
+      "end": 118
+    }
+  },
+  "flags": [
+    "credential_request",
+    "lookalike_domain"
+  ],
+  "check_first": [
+    "sender address talent@cairnloorn.example does not match the brand name Cairnloom"
+  ],
+  "reason": "The email asks for creator account credentials under the guise of an identity check for vendor setup.",
+  "brand_name": "Cairnloom",
+  "contact_name": "Mara"
+}

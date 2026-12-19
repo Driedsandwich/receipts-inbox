@@ -1,0 +1,35 @@
+{
+  "category": "paid_deal",
+  "confidence": 0.95,
+  "terms": {
+    "fee": {
+      "value": 150,
+      "quote": "$150 per usable clip",
+      "start": 172,
+      "end": 192
+    },
+    "deliverables": {
+      "value": "3 raw clips",
+      "quote": "3 raw clips",
+      "start": 139,
+      "end": 150
+    },
+    "timeline": {
+      "value": "February 11",
+      "quote": "February 11",
+      "start": 154,
+      "end": 165
+    },
+    "usage_rights": {
+      "value": "45 days on product page",
+      "quote": "45 days on our product page",
+      "start": 222,
+      "end": 249
+    },
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email offers a clear cash fee per clip for content without requiring a post."
+}

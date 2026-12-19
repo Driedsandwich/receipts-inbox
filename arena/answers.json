@@ -1,0 +1,3264 @@
+{
+  "schema_version": "1.0",
+  "track": "reply-in-5-minutes",
+  "generated_at": "2026-12-19T21:11:41+00:00",
+  "model": "gemini-flash-lite-latest",
+  "emails_sha256": "5f0eeab47d256484773dd3f07e85ac31ebf63a2562c68bc812d11ced5abb189c",
+  "gold_file": "gold.jsonl",
+  "llm_rate_limited": false,
+  "answers": [
+    {
+      "id": "E001",
+      "category": "paid_deal",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 1800,
+          "quote": "$1,800",
+          "start": 267,
+          "end": 273
+        },
+        "deliverables": {
+          "value": "1 vertical video + 2 story frames",
+          "quote": "1 vertical video + 2 story frames",
+          "start": 281,
+          "end": 314
+        },
+        "timeline": {
+          "value": "Go live January 19",
+          "quote": "Go live January 19",
+          "start": 317,
+          "end": 335
+        },
+        "usage_rights": {
+          "value": "30 days of organic reposting on our brand channels",
+          "quote": "30 days of organic reposting on our brand channels",
+          "start": 338,
+          "end": 388
+        },
+        "exclusivity": {
+          "value": "No category exclusivity",
+          "quote": "No category exclusivity",
+          "start": 391,
+          "end": 414
+        },
+        "payment_terms": {
+          "value": "Net 30 from invoice",
+          "quote": "Net 30 from invoice",
+          "start": 417,
+          "end": 436
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [],
+      "reply_subject": "Re: Mara x Loamstride for January?",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\nThe details you shared are enough for us to review the offer.\n\nThanks!",
+      "reason": "Clear paid deal offering a specific cash fee, deliverables, usage rights, and payment terms.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 1187
+    },
+    {
+      "id": "E002",
+      "category": "gifted",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "one unboxing story",
+          "quote": "one unboxing story",
+          "start": 117,
+          "end": 135
+        },
+        "timeline": {
+          "value": "sometime in January",
+          "quote": "sometime in January",
+          "start": 136,
+          "end": 155
+        },
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "disguised_gift"
+      ],
+      "missing_terms": [
+        "fee",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Sipmorrow January ambassador invite",
+      "reply_body": "Hi, thanks for thinking of us and for the offer. Our paid rate starts at $500. If a paid campaign opens up, we'd be happy to hear from you. Thanks!",
+      "reason": "The email explicitly offers free product only ('compensated in product only') in exchange for content.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6924
+    },
+    {
+      "id": "E003",
+      "category": "affiliate",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Commissions are paid on the 15th of each month for orders past the return window",
+          "quote": "Commissions are paid on the 15th of each month for orders past the return window.",
+          "start": 291,
+          "end": 372
+        },
+        "brand_name": "Brineloop",
+        "contact_name": "Tess Orrivar"
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity"
+      ],
+      "reply_subject": "Re: A Brineloop code for your meal prep readers",
+      "reply_body": "Hi,\n\nThanks for sharing the affiliate offer.\n\n- Is there a flat fee or guaranteed minimum?\n- What content and how many pieces would you like?\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n\nThanks!",
+      "reason": "The email offers an 18% commission on sales through a personal code with no flat fee.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 6802
+    },
+    {
+      "id": "E004",
+      "category": "spam",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "This is a standard brand newsletter/digest update rather than a creator collaboration offer.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 7006
+    },
+    {
+      "id": "E005",
+      "category": "scam",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 3400,
+          "quote": "$3,400",
+          "start": 72,
+          "end": 78
+        },
+        "deliverables": {
+          "value": "two vertical videos",
+          "quote": "two vertical videos",
+          "start": 88,
+          "end": 107
+        },
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "upfront_fee",
+        "off_platform_move",
+        "lookalike_domain",
+        "urgency_pressure"
+      ],
+      "missing_terms": [
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email demands an upfront clearance fee before countersignature and attempts to move the conversation off-platform, indicating a scam.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 7088
+    },
+    {
+      "id": "E006",
+      "category": "needs_human",
+      "confidence": 0.85,
+      "abstained": true,
+      "abstain_reason": "Check first: fee promised but not stated (\"competitive\", \"to be confirmed\")",
+      "terms": {
+        "fee": {
+          "value": "competitive",
+          "quote": "competitive creator fee",
+          "start": 258,
+          "end": 281
+        },
+        "deliverables": {
+          "value": "1 short video and a caption",
+          "quote": "1 short video and a caption",
+          "start": 179,
+          "end": 206
+        },
+        "timeline": {
+          "value": "post between January 20 and 25",
+          "quote": "post between January 20 and 25",
+          "start": 215,
+          "end": 245
+        },
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email offers a paid deal with an unspecified competitive fee pending producer confirmation.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 7290
+    },
+    {
+      "id": "E007",
+      "category": "paid_deal",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 975,
+          "quote": "$975 per edited video",
+          "start": 140,
+          "end": 161
+        },
+        "deliverables": {
+          "value": "2 videos with one light revision each",
+          "quote": "2 videos with one light revision each",
+          "start": 167,
+          "end": 204
+        },
+        "timeline": {
+          "value": "February 2",
+          "quote": "February 2",
+          "start": 228,
+          "end": 238
+        },
+        "usage_rights": {
+          "value": "Organic reposts for 60 days, Spark Ads for 30 days optional",
+          "quote": "Organic reposts for 60 days are included. Spark Ads for 30 days are an optional $300 add-on per video.",
+          "start": 241,
+          "end": 343
+        },
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 15 after approval",
+          "quote": "Net 15 after approval",
+          "start": 351,
+          "end": 372
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "exclusivity"
+      ],
+      "reply_subject": "Re: Spark Ads scope for February",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- Do you need exclusivity, and what scope and duration?\n\nThanks!",
+      "reason": "The email clearly offers a cash fee of $975 per edited video with specified deliverables, timelines, and payment terms.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 6882
+    },
+    {
+      "id": "E008",
+      "category": "gifted",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: An Innerlatch set for your home studio",
+      "reply_body": "Hi, thanks for thinking of us and for the offer. Our paid rate starts at $500. If a paid campaign opens up, we'd be happy to hear from you. Thanks!",
+      "reason": "The email offers a free product with no posting requirements.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6519
+    },
+    {
+      "id": "E009",
+      "category": "paid_deal",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 200,
+          "quote": "$200",
+          "start": 149,
+          "end": 153
+        },
+        "deliverables": {
+          "value": "a day-in-the-life video around your long-run kit",
+          "quote": "a day-in-the-life video around your long-run kit",
+          "start": 46,
+          "end": 94
+        },
+        "timeline": {
+          "value": "posted by February 7",
+          "quote": "posted by February 7",
+          "start": 96,
+          "end": 116
+        },
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Pacerill weekend test, with a fee",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "Clear paid deal offering a $200 flat fee plus affiliate commission for a specific video deliverable.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 7389
+    },
+    {
+      "id": "E010",
+      "category": "affiliate",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": {
+          "value": "Your content stays on your own channels.",
+          "quote": "Your content stays on your own channels.",
+          "start": 303,
+          "end": 343
+        },
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 60 after month-end",
+          "quote": "Net 60 after month-end",
+          "start": 395,
+          "end": 417
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "slow_payment"
+      ],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "exclusivity"
+      ],
+      "reply_subject": "Re: Foldvane partner links",
+      "reply_body": "Hi,\n\nThanks for sharing the affiliate offer.\n\n- Is there a flat fee or guaranteed minimum?\n- What content and how many pieces would you like?\n- What posting date or deadline are you aiming for?\n- Do you need exclusivity, and what scope and duration?\n\nThanks!",
+      "reason": "Email explicitly offers a commission-based referral link paying 10% of eligible sales with no guaranteed fee.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 6921
+    },
+    {
+      "id": "E011",
+      "category": "scam",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 2750,
+          "quote": "$2,750",
+          "start": 75,
+          "end": 81
+        },
+        "deliverables": {
+          "value": "one studio tour video",
+          "quote": "one studio tour video",
+          "start": 108,
+          "end": 129
+        },
+        "timeline": {
+          "value": "delivery by January 26",
+          "quote": "delivery by January 26",
+          "start": 134,
+          "end": 156
+        },
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "lookalike_domain",
+        "credential_request",
+        "urgency_pressure"
+      ],
+      "missing_terms": [
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email requests account credentials and a one-time sign-in code under severe time pressure, indicating a credential-harvesting scam.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 7210
+    },
+    {
+      "id": "E012",
+      "category": "needs_human",
+      "confidence": 0.8,
+      "abstained": true,
+      "abstain_reason": "Check first: two conflicting budgets or versions ($1,250 vs $2,100)",
+      "terms": {
+        "fee": {
+          "value": 1250,
+          "quote": "$1,250",
+          "start": 294,
+          "end": 300
+        },
+        "deliverables": {
+          "value": "1 carousel + 3 story frames",
+          "quote": "1 carousel + 3 story frames",
+          "start": 147,
+          "end": 174
+        },
+        "timeline": {
+          "value": "week of February 8",
+          "quote": "posting the week of February 8",
+          "start": 176,
+          "end": 206
+        },
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 30",
+          "quote": "Net 30",
+          "start": 219,
+          "end": 225
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "usage_rights",
+        "exclusivity"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email offers a paid deal but presents two conflicting budget approvals.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 7020
+    },
+    {
+      "id": "E013",
+      "category": "gifted",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": "Reedtempo",
+        "contact_name": "Jun Pelloran"
+      },
+      "dropped_terms": [],
+      "flags": [
+        "disguised_gift"
+      ],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: A little gifting idea from Reedtempo",
+      "reply_body": "Hi, thanks for thinking of us and for the offer. Our paid rate starts at $500. If a paid campaign opens up, we'd be happy to hear from you. Thanks!",
+      "reason": "The email offers a product as a gift with no strings attached and no cash fee.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6645
+    },
+    {
+      "id": "E014",
+      "category": "paid_deal",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 2400,
+          "quote": "$2,400",
+          "start": 364,
+          "end": 370
+        },
+        "deliverables": {
+          "value": "1 voiceover video and 4 still photos",
+          "quote": "1 voiceover video and 4 still photos",
+          "start": 380,
+          "end": 416
+        },
+        "timeline": {
+          "value": "First cut by March 4",
+          "quote": "First cut by March 4",
+          "start": 418,
+          "end": 438
+        },
+        "usage_rights": {
+          "value": "perpetual use across organic, paid social, and retailer pages",
+          "quote": "perpetual use across organic, paid social, and retailer pages",
+          "start": 789,
+          "end": 850
+        },
+        "exclusivity": {
+          "value": "90 days across footwear, activewear and outdoor equipment",
+          "quote": "90 days of exclusivity across footwear, activewear and outdoor equipment",
+          "start": 933,
+          "end": 1005
+        },
+        "payment_terms": {
+          "value": "Net 90 from receipt of invoice",
+          "quote": "Net 90 from receipt of invoice",
+          "start": 1036,
+          "end": 1066
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "perpetual_usage",
+        "broad_exclusivity",
+        "slow_payment"
+      ],
+      "missing_terms": [],
+      "reply_subject": "Re: Cairnloom spring trail shoot",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\nThe details you shared are enough for us to review the offer.\n\nThanks!",
+      "reason": "Clear paid deal offering a flat fee with detailed deliverables and terms.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 7527
+    },
+    {
+      "id": "E015",
+      "category": "spam",
+      "confidence": 0.95,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "Bulk trade inventory circular irrelevant to creator content.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6307
+    },
+    {
+      "id": "E016",
+      "category": "affiliate",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": "25% of the first three monthly payments",
+          "quote": "25% of the first three monthly payments from members you refer, commission only",
+          "start": 93,
+          "end": 172
+        },
+        "deliverables": {
+          "value": "one newsletter mention during February",
+          "quote": "one newsletter mention during February",
+          "start": 184,
+          "end": 222
+        },
+        "timeline": {
+          "value": "February",
+          "quote": "during February",
+          "start": 207,
+          "end": 222
+        },
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "off_platform_move"
+      ],
+      "missing_terms": [
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: A recurring share for the Porchnook club",
+      "reply_body": "Hi,\n\nThanks for sharing the affiliate offer.\n\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "The email offers a commission-only revenue share in exchange for a newsletter mention.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 7367
+    },
+    {
+      "id": "E017",
+      "category": "scam",
+      "confidence": 0.99,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 4200,
+          "quote": "$4,200",
+          "start": 112,
+          "end": 118
+        },
+        "deliverables": {
+          "value": "1 tutorial and 2 cutdowns",
+          "quote": "1 tutorial and 2 cutdowns",
+          "start": 80,
+          "end": 105
+        },
+        "timeline": {
+          "value": "week of February 15",
+          "quote": "week of February 15",
+          "start": 162,
+          "end": 181
+        },
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 15",
+          "quote": "Net 15",
+          "start": 128,
+          "end": 134
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "upfront_fee",
+        "off_platform_move"
+      ],
+      "missing_terms": [
+        "usage_rights",
+        "exclusivity"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "Scam markers in message or sender: upfront fee.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 7025
+    },
+    {
+      "id": "E018",
+      "category": "paid_deal",
+      "confidence": 0.95,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 150,
+          "quote": "$150",
+          "start": 206,
+          "end": 210
+        },
+        "deliverables": {
+          "value": "3 raw clips",
+          "quote": "3 raw clips",
+          "start": 169,
+          "end": 180
+        },
+        "timeline": {
+          "value": "February 11",
+          "quote": "February 11",
+          "start": 184,
+          "end": 195
+        },
+        "usage_rights": {
+          "value": "45 days on product page",
+          "quote": "45 days on our product page",
+          "start": 265,
+          "end": 292
+        },
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: We can pay for the test footage",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- Do you need exclusivity, and what scope and duration?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "The email offers a clear cash fee per clip for content without requiring a post.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 6961
+    },
+    {
+      "id": "E019",
+      "category": "gifted",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "1 recipe reel",
+          "quote": "1 recipe reel up by February 18",
+          "start": 139,
+          "end": 170
+        },
+        "timeline": {
+          "value": "February 18",
+          "quote": "February 18",
+          "start": 159,
+          "end": 170
+        },
+        "usage_rights": {
+          "value": "30 days of organic reposting",
+          "quote": "30 days of organic reposting",
+          "start": 265,
+          "end": 293
+        },
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "disguised_gift"
+      ],
+      "missing_terms": [
+        "fee",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: February kitchen partner box",
+      "reply_body": "Hi, thanks for thinking of us and for the offer. Our paid rate starts at $500. If a paid campaign opens up, we'd be happy to hear from you. Thanks!",
+      "reason": "The email explicitly states there is no cash budget and offers free meals in exchange for a recipe reel.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6943
+    },
+    {
+      "id": "E020",
+      "category": "paid_deal",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 1350,
+          "quote": "$1,350",
+          "start": 85,
+          "end": 91
+        },
+        "deliverables": {
+          "value": "one rest-day video",
+          "quote": "one rest-day video",
+          "start": 62,
+          "end": 80
+        },
+        "timeline": null,
+        "usage_rights": {
+          "value": "30 days of whitelisting",
+          "quote": "30 days of whitelisting",
+          "start": 144,
+          "end": 167
+        },
+        "exclusivity": {
+          "value": "no other recovery mat promotions for 14 days around posting",
+          "quote": "no other recovery mat promotions for 14 days around posting",
+          "start": 233,
+          "end": 292
+        },
+        "payment_terms": {
+          "value": "Net 45 from invoice",
+          "quote": "Net 45 from invoice",
+          "start": 322,
+          "end": 341
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "unpaid_whitelisting"
+      ],
+      "missing_terms": [
+        "timeline"
+      ],
+      "reply_subject": "Re: A rest-day story with Hearthglen",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What posting date or deadline are you aiming for?\n\nThanks!",
+      "reason": "The email clearly offers a flat cash fee for a specific video deliverable with defined whitelisting and exclusivity terms.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 7145
+    },
+    {
+      "id": "E021",
+      "category": "needs_human",
+      "confidence": 0.95,
+      "abstained": true,
+      "abstain_reason": "Check first: Sender address uses mailnest.example instead of the brand domain Talewick",
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "disguised_gift",
+        "lookalike_domain"
+      ],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email offers a free product sample with no obligation to post, classifying it as a gifted outreach.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6713
+    },
+    {
+      "id": "E022",
+      "category": "scam",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "payment within 90 minutes or the parcel will be reassigned",
+          "quote": "payment within 90 minutes or the parcel will be reassigned",
+          "start": 283,
+          "end": 341
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "upfront_fee",
+        "urgency_pressure"
+      ],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email asks the creator to pay an upfront shipping fee to receive a supposedly free parcel, which is a classic fee scam.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 7205
+    },
+    {
+      "id": "E023",
+      "category": "spam",
+      "confidence": 0.95,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email is a cold sales pitch for a B2B product rather than an influencer marketing collaboration.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6752
+    },
+    {
+      "id": "E024",
+      "category": "affiliate",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "2 story frames that show a real entry",
+          "quote": "2 story frames that show a real entry",
+          "start": 222,
+          "end": 259
+        },
+        "timeline": {
+          "value": "due by January 30",
+          "quote": "due by January 30",
+          "start": 261,
+          "end": 278
+        },
+        "usage_rights": {
+          "value": "permission to share the public post in our story for 24 hours",
+          "quote": "permission to share the public post in our story for 24 hours",
+          "start": 347,
+          "end": 408
+        },
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "15% commission on attributed orders, paid monthly once returns clear",
+          "quote": "15% commission on attributed orders. No fixed payment. We’d ask for 2 story frames that show a real entry, due by January 30. We pay commissions monthly once returns clear",
+          "start": 154,
+          "end": 325
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "exclusivity"
+      ],
+      "reply_subject": "Re: Run log for your Saturday group",
+      "reply_body": "Hi,\n\nThanks for sharing the affiliate offer.\n\n- Is there a flat fee or guaranteed minimum?\n- Do you need exclusivity, and what scope and duration?\n\nThanks!",
+      "reason": "The email clearly offers a 15% commission on attributed orders with no fixed payment in exchange for specific deliverables.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 7359
+    },
+    {
+      "id": "E025",
+      "category": "paid_deal",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 600,
+          "quote": "$600",
+          "start": 50,
+          "end": 54
+        },
+        "deliverables": {
+          "value": "1 warm-up reel",
+          "quote": "1 warm-up reel",
+          "start": 64,
+          "end": 78
+        },
+        "timeline": {
+          "value": "live Jan 27",
+          "quote": "live Jan 27",
+          "start": 80,
+          "end": 91
+        },
+        "usage_rights": {
+          "value": "30 days of organic use only",
+          "quote": "30 days of organic use only",
+          "start": 123,
+          "end": 150
+        },
+        "exclusivity": {
+          "value": "no exclusivity",
+          "quote": "no exclusivity",
+          "start": 152,
+          "end": 166
+        },
+        "payment_terms": {
+          "value": "Net 30 on delivery",
+          "quote": "Net 30 on delivery",
+          "start": 168,
+          "end": 186
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [],
+      "reply_subject": "Re: Got a slot for an indoor warm-up?",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\nThe details you shared are enough for us to review the offer.\n\nThanks!",
+      "reason": "Email clearly offers a fixed cash fee for specific deliverables with explicit terms and no suspicious flags.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 7009
+    },
+    {
+      "id": "E026",
+      "category": "gifted",
+      "confidence": 0.95,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "one shelf-reset video",
+          "quote": "one shelf-reset video",
+          "start": 166,
+          "end": 187
+        },
+        "timeline": {
+          "value": "February 16",
+          "quote": "February 16",
+          "start": 208,
+          "end": 219
+        },
+        "usage_rights": {
+          "value": "perpetual reposting on brand channels",
+          "quote": "perpetual reposting on our brand channels",
+          "start": 246,
+          "end": 287
+        },
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "disguised_gift",
+        "perpetual_usage"
+      ],
+      "missing_terms": [
+        "fee",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Creator collab for the Latchbloom launch",
+      "reply_body": "Hi, thanks for thinking of us and for the offer. Our paid rate starts at $500. If a paid campaign opens up, we'd be happy to hear from you. Thanks!",
+      "reason": "The email offers product exchange only for content with perpetual usage rights, fitting the gifted category.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6846
+    },
+    {
+      "id": "E027",
+      "category": "scam",
+      "confidence": 0.99,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 1920,
+          "quote": "$1,920",
+          "start": 45,
+          "end": 51
+        },
+        "deliverables": {
+          "value": "one video and two still photos",
+          "quote": "one video and two still photos",
+          "start": 61,
+          "end": 91
+        },
+        "timeline": null,
+        "usage_rights": {
+          "value": "all advertising rights and the brand gets 30 days of organic reposts",
+          "quote": "all advertising rights and the brand gets 30 days of organic reposts",
+          "start": 139,
+          "end": 207
+        },
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 30 from invoice",
+          "quote": "Net 30 from invoice",
+          "start": 106,
+          "end": 125
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "lookalike_domain",
+        "credential_request"
+      ],
+      "missing_terms": [
+        "timeline",
+        "exclusivity"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email asks for creator account credentials under the guise of an identity check for vendor setup.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 7799
+    },
+    {
+      "id": "E028",
+      "category": "paid_deal",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 3200,
+          "quote": "$3,200",
+          "start": 131,
+          "end": 137
+        },
+        "deliverables": {
+          "value": "1 vertical video and 2 alternate hooks",
+          "quote": "1 vertical video and 2 alternate hooks",
+          "start": 147,
+          "end": 185
+        },
+        "timeline": {
+          "value": "Final files by March 12",
+          "quote": "final files by March 12",
+          "start": 199,
+          "end": 222
+        },
+        "usage_rights": {
+          "value": "120 days of brand-site and paid social use",
+          "quote": "120 days of brand-site and paid social use",
+          "start": 243,
+          "end": 285
+        },
+        "exclusivity": {
+          "value": "six months across all footwear and fitness apparel",
+          "quote": "six months of exclusivity across all footwear and fitness apparel",
+          "start": 306,
+          "end": 371
+        },
+        "payment_terms": {
+          "value": "Net 60 after final acceptance",
+          "quote": "Net 60 after final acceptance",
+          "start": 401,
+          "end": 430
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "perpetual_usage",
+        "broad_exclusivity",
+        "slow_payment"
+      ],
+      "missing_terms": [],
+      "reply_subject": "Re: Spring shoe closet video",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\nThe details you shared are enough for us to review the offer.\n\nThanks!",
+      "reason": "Email offers a clear cash fee of $3200 for specified deliverables with defined usage, exclusivity, and payment terms.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 6555
+    },
+    {
+      "id": "E029",
+      "category": "affiliate",
+      "confidence": 0.95,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "Share whenever you want, with no minimum deliverables",
+          "quote": "Share whenever you want, with no minimum deliverables",
+          "start": 171,
+          "end": 224
+        },
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": {
+          "value": "no competing brand restrictions",
+          "quote": "no competing brand restrictions",
+          "start": 229,
+          "end": 260
+        },
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "timeline",
+        "usage_rights",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Your own Sprigtempo equipment list",
+      "reply_body": "Hi,\n\nThanks for sharing the affiliate offer.\n\n- Is there a flat fee or guaranteed minimum?\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "The email offers a percentage of tracked sales (9%) in exchange for a recommendation page, making it an affiliate deal.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 6588
+    },
+    {
+      "id": "E030",
+      "category": "spam",
+      "confidence": 0.95,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email is an internal operational notice regarding stockroom schedules and bulletins, irrelevant to creator outreach.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6879
+    },
+    {
+      "id": "E031",
+      "category": "paid_deal",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 325,
+          "quote": "$325",
+          "start": 121,
+          "end": 125
+        },
+        "deliverables": {
+          "value": "2 still photos",
+          "quote": "2 still photos",
+          "start": 53,
+          "end": 67
+        },
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Quick paid job for the club window",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "The email offers a clear cash fee of $325 per approved still for 2 photos with no social post required.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 7178
+    },
+    {
+      "id": "E032",
+      "category": "gifted",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "1 story set",
+          "quote": "1 story set",
+          "start": 171,
+          "end": 182
+        },
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Mossrelay movement ambassador",
+      "reply_body": "Hi, thanks for thinking of us and for the offer. Our paid rate starts at $500. If a paid campaign opens up, we'd be happy to hear from you. Thanks!",
+      "reason": "The email offers product only in exchange for a story set with no cash fee.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6820
+    },
+    {
+      "id": "E033",
+      "category": "scam",
+      "confidence": 0.95,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 2300,
+          "quote": "$2,300",
+          "start": 47,
+          "end": 53
+        },
+        "deliverables": {
+          "value": "1 mobility video",
+          "quote": "1 mobility video",
+          "start": 63,
+          "end": 79
+        },
+        "timeline": {
+          "value": "delivery by February 19",
+          "quote": "delivery by February 19",
+          "start": 81,
+          "end": 104
+        },
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 30 from invoice",
+          "quote": "Net 30 from invoice",
+          "start": 106,
+          "end": 125
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "upfront_fee"
+      ],
+      "missing_terms": [
+        "usage_rights",
+        "exclusivity"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email asks for a refundable onboarding fee before issuing the contract, which is a scam indicator.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 7323
+    },
+    {
+      "id": "E034",
+      "category": "affiliate",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": "$8 per completed referral",
+          "quote": "$8 per completed referral",
+          "start": 102,
+          "end": 127
+        },
+        "deliverables": {
+          "value": "1 story frame",
+          "quote": "1 story frame",
+          "start": 193,
+          "end": 206
+        },
+        "timeline": {
+          "value": "no deadline",
+          "quote": "no deadline",
+          "start": 220,
+          "end": 231
+        },
+        "usage_rights": {
+          "value": "No usage rights requested",
+          "quote": "No usage rights requested",
+          "start": 277,
+          "end": 302
+        },
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Veilmint sleep journal referral",
+      "reply_body": "Hi,\n\nThanks for sharing the affiliate offer.\n\n- Do you need exclusivity, and what scope and duration?\n- What payment schedule do you use?\n\nThanks!",
+      "reason": "The email offers an affiliate commission of $8 per completed referral without a retainer.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 7003
+    },
+    {
+      "id": "E035",
+      "category": "scam",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 1500,
+          "quote": "$1,500",
+          "start": 134,
+          "end": 140
+        },
+        "deliverables": {
+          "value": "a single vertical video",
+          "quote": "a single vertical video",
+          "start": 105,
+          "end": 128
+        },
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "off_platform_move",
+        "lookalike_domain",
+        "credential_request",
+        "urgency_pressure"
+      ],
+      "missing_terms": [
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email demands account credentials and off-platform communication under urgent pressure, which indicates a scam.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 7109
+    },
+    {
+      "id": "E036",
+      "category": "paid_deal",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 2750,
+          "quote": "$2,750",
+          "start": 79,
+          "end": 85
+        },
+        "deliverables": {
+          "value": "1 studio tour video",
+          "quote": "1 studio tour video",
+          "start": 55,
+          "end": 74
+        },
+        "timeline": {
+          "value": "First cut by January 26",
+          "quote": "first cut by January 26",
+          "start": 104,
+          "end": 127
+        },
+        "usage_rights": {
+          "value": "60 days of organic reposting and 14 days of Spark Ads",
+          "quote": "60 days of organic reposting and 14 days of Spark Ads",
+          "start": 139,
+          "end": 192
+        },
+        "exclusivity": {
+          "value": "None",
+          "quote": "no exclusivity",
+          "start": 244,
+          "end": 258
+        },
+        "payment_terms": {
+          "value": "Net 15 from invoice",
+          "quote": "Net 15 from invoice",
+          "start": 267,
+          "end": 286
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [],
+      "reply_subject": "Re: Veilstep studio feature",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\nThe details you shared are enough for us to review the offer.\n\nThanks!",
+      "reason": "Clear paid deal offering a cash fee for a studio tour video with specified terms.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 7096
+    },
+    {
+      "id": "E037",
+      "category": "gifted",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Sample from Havenbriar",
+      "reply_body": "Hi, thanks for thinking of us and for the offer. Our paid rate starts at $500. If a paid campaign opens up, we'd be happy to hear from you. Thanks!",
+      "reason": "The email offers a free product sample with no post expected and no compensation.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6540
+    },
+    {
+      "id": "E038",
+      "category": "spam",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "Bulk newsletter update regarding community resources with no creator collaboration offer.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6931
+    },
+    {
+      "id": "E039",
+      "category": "paid_deal",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 820,
+          "quote": "$820",
+          "start": 77,
+          "end": 81
+        },
+        "deliverables": {
+          "value": "one evening class recap",
+          "quote": "one evening class recap",
+          "start": 49,
+          "end": 72
+        },
+        "timeline": {
+          "value": "February 20-24",
+          "quote": "February 20–24",
+          "start": 112,
+          "end": 126
+        },
+        "usage_rights": {
+          "value": "repost it for 30 days on our feed",
+          "quote": "repost it for 30 days on our feed",
+          "start": 141,
+          "end": 174
+        },
+        "exclusivity": {
+          "value": "skip promoting other studios in our district for 7 days",
+          "quote": "skip promoting other studios in our district for 7 days",
+          "start": 192,
+          "end": 247
+        },
+        "payment_terms": {
+          "value": "Net 30 after you post",
+          "quote": "Net 30 after you post",
+          "start": 260,
+          "end": 281
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [],
+      "reply_subject": "Re: Film the late class at Hushsward?",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\nThe details you shared are enough for us to review the offer.\n\nThanks!",
+      "reason": "Clear paid deal offer with specified fee, deliverables, usage, and exclusivity terms.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 7505
+    },
+    {
+      "id": "E040",
+      "category": "scam",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 1100,
+          "quote": "$1,100",
+          "start": 68,
+          "end": 74
+        },
+        "deliverables": {
+          "value": "1 studio bag video",
+          "quote": "1 studio bag video",
+          "start": 84,
+          "end": 102
+        },
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 15",
+          "quote": "Net 15",
+          "start": 107,
+          "end": 113
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "upfront_fee",
+        "lookalike_domain",
+        "urgency_pressure"
+      ],
+      "missing_terms": [
+        "timeline",
+        "usage_rights",
+        "exclusivity"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email demands an upfront transfer fee to release an existing payment, which is a classic payment scam.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6985
+    },
+    {
+      "id": "E041",
+      "category": "affiliate",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "short newsletter mention",
+          "quote": "short newsletter mention",
+          "start": 53,
+          "end": 77
+        },
+        "timeline": {
+          "value": "between February 1 and 5",
+          "quote": "between February 1 and 5",
+          "start": 78,
+          "end": 102
+        },
+        "usage_rights": null,
+        "exclusivity": {
+          "value": "exclusivity",
+          "quote": "exclusivity",
+          "start": 260,
+          "end": 271
+        },
+        "payment_terms": {
+          "value": "quarterly, 15 days after quarter close",
+          "quote": "quarterly, 15 days after quarter close",
+          "start": 280,
+          "end": 318
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [
+        {
+          "term": "usage_rights",
+          "why": "llm: quote is absent from the original body"
+        },
+        {
+          "term": "exclusivity",
+          "why": "llm: quote is absent from the original body"
+        }
+      ],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "usage_rights"
+      ],
+      "reply_subject": "Re: Code for the Glintrest stretch guide",
+      "reply_body": "Hi,\n\nThanks for sharing the affiliate offer.\n\n- Is there a flat fee or guaranteed minimum?\n- What reuse or ad rights do you need, and for how long?\n\nThanks!",
+      "reason": "The email offers a 20% commission on sales through a code without any base fee.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 6989
+    },
+    {
+      "id": "E042",
+      "category": "gifted",
+      "confidence": 0.95,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "2 story frames",
+          "quote": "2 story frames",
+          "start": 198,
+          "end": 212
+        },
+        "timeline": {
+          "value": "March",
+          "quote": "March",
+          "start": 216,
+          "end": 221
+        },
+        "usage_rights": {
+          "value": "30 days of whitelisting",
+          "quote": "30 days of whitelisting",
+          "start": 238,
+          "end": 261
+        },
+        "exclusivity": {
+          "value": "No category lockout",
+          "quote": "No category lockout",
+          "start": 320,
+          "end": 339
+        },
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "disguised_gift",
+        "unpaid_whitelisting"
+      ],
+      "missing_terms": [
+        "fee",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Laceverge partnership for your walking series",
+      "reply_body": "Hi, thanks for thinking of us and for the offer. Our paid rate starts at $500. If a paid campaign opens up, we'd be happy to hear from you. Thanks!",
+      "reason": "The email offers product and content collaboration in exchange for product without a cash fee.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6797
+    },
+    {
+      "id": "E043",
+      "category": "needs_human",
+      "confidence": 0.85,
+      "abstained": true,
+      "abstain_reason": "Check first: deliverables format or count not yet picked; rights discussion still open",
+      "terms": {
+        "fee": {
+          "value": 1400,
+          "quote": "$1,400",
+          "start": 57,
+          "end": 63
+        },
+        "deliverables": null,
+        "timeline": {
+          "value": "March 19",
+          "quote": "March 19",
+          "start": 219,
+          "end": 227
+        },
+        "usage_rights": null,
+        "exclusivity": {
+          "value": "none",
+          "quote": "No exclusivity.",
+          "start": 229,
+          "end": 244
+        },
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "deliverables",
+        "usage_rights",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email offers a clear flat fee of $1,400 for content, though deliverables and rights are still being finalized.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 7169
+    },
+    {
+      "id": "E044",
+      "category": "needs_human",
+      "confidence": 0.8,
+      "abstained": true,
+      "abstain_reason": "Check first: Unclear whether the $350 launch line is a flat fee or a media credit; Conflicting columns mark the $350 line as creative versus media credit",
+      "terms": {
+        "fee": {
+          "value": "16% commission",
+          "quote": "16% commission on tracked purchases",
+          "start": 108,
+          "end": 143
+        },
+        "deliverables": {
+          "value": "1 launch story",
+          "quote": "1 launch story during the first week of March",
+          "start": 48,
+          "end": 93
+        },
+        "timeline": {
+          "value": "first week of March",
+          "quote": "during the first week of March",
+          "start": 63,
+          "end": 93
+        },
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "on the 15th after each month closes",
+          "quote": "We pay commissions on the 15th after each month closes.",
+          "start": 145,
+          "end": 200
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "usage_rights",
+        "exclusivity"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email primarily offers an affiliate commission structure with a launch story deliverable, but notes an unclear $350 budget line.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 7102
+    },
+    {
+      "id": "E045",
+      "category": "scam",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "off_platform_move",
+        "credential_request"
+      ],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email asks the creator to move off-platform and requests an account recovery code for verification, indicating a credential harvesting scam.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6743
+    },
+    {
+      "id": "E046",
+      "category": "paid_deal",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 500,
+          "quote": "$500",
+          "start": 78,
+          "end": 82
+        },
+        "deliverables": {
+          "value": "one 20-second demo",
+          "quote": "one 20-second demo",
+          "start": 55,
+          "end": 73
+        },
+        "timeline": null,
+        "usage_rights": {
+          "value": "product page only, for 60 days",
+          "quote": "product page only, for 60 days",
+          "start": 102,
+          "end": 132
+        },
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "on receipt of invoice",
+          "quote": "on receipt of invoice",
+          "start": 141,
+          "end": 162
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "timeline",
+        "exclusivity"
+      ],
+      "reply_subject": "Re: Short studio booking, paid on receipt",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- What posting date or deadline are you aiming for?\n- Do you need exclusivity, and what scope and duration?\n\nThanks!",
+      "reason": "Clear paid deal offering a flat fee for specific deliverables with defined usage and payment terms.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 7167
+    },
+    {
+      "id": "E047",
+      "category": "spam",
+      "confidence": 0.95,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email is an unsolicited readership survey request with no compensation or creator deal offered.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6644
+    },
+    {
+      "id": "E048",
+      "category": "gifted",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "shelf photo",
+          "quote": "shelf photo",
+          "start": 187,
+          "end": 198
+        },
+        "timeline": {
+          "value": "by February 22",
+          "quote": "by February 22",
+          "start": 199,
+          "end": 213
+        },
+        "usage_rights": {
+          "value": "60 days in our email newsletter",
+          "quote": "60 days in our email newsletter",
+          "start": 274,
+          "end": 305
+        },
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Stonepetal collab / studio shelf",
+      "reply_body": "Hi, thanks for thinking of us and for the offer. Our paid rate starts at $500. If a paid campaign opens up, we'd be happy to hear from you. Thanks!",
+      "reason": "The email offers free product only ('training bin to keep') in exchange for content with no cash compensation.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 7284
+    },
+    {
+      "id": "E049",
+      "category": "affiliate",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": "$12 per new member",
+          "quote": "$12 for each new member who signs up through your link and keeps the first delivery",
+          "start": 87,
+          "end": 170
+        },
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "monthly payouts after the 30-day retention check",
+          "quote": "monthly payouts after the 30-day retention check",
+          "start": 207,
+          "end": 255
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity"
+      ],
+      "reply_subject": "Re: Cairnparcel sock club referral",
+      "reply_body": "Hi,\n\nThanks for sharing the affiliate offer.\n\n- What content and how many pieces would you like?\n- What posting date or deadline are you aiming for?\n- What reuse or ad rights do you need, and for how long?\n- Do you need exclusivity, and what scope and duration?\n\nThanks!",
+      "reason": "The email explicitly offers a commission-only payment of $12 per signup.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 6936
+    },
+    {
+      "id": "E050",
+      "category": "paid_deal",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 275,
+          "quote": "$275 for each of 4 unedited clips",
+          "start": 60,
+          "end": 93
+        },
+        "deliverables": {
+          "value": "4 unedited clips",
+          "quote": "4 unedited clips",
+          "start": 77,
+          "end": 93
+        },
+        "timeline": {
+          "value": "Files due March 2",
+          "quote": "Files due March 2.",
+          "start": 142,
+          "end": 160
+        },
+        "usage_rights": {
+          "value": "90 days of paid ads from brand accounts only",
+          "quote": "90 days of paid ads from brand accounts only",
+          "start": 176,
+          "end": 220
+        },
+        "exclusivity": {
+          "value": "No exclusivity is requested",
+          "quote": "No exclusivity is requested.",
+          "start": 222,
+          "end": 250
+        },
+        "payment_terms": {
+          "value": "50% on booking and 50% Net 15 after delivery",
+          "quote": "50% on booking and 50% Net 15 after delivery.",
+          "start": 288,
+          "end": 333
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [],
+      "reply_subject": "Re: Mirestride UGC estimate",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\nThe details you shared are enough for us to review the offer.\n\nThanks!",
+      "reason": "The email clearly outlines a cash fee, specific deliverables, usage rights, and payment terms for a content creation deal.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 7689
+    },
+    {
+      "id": "E051",
+      "category": "scam",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 1650,
+          "quote": "$1,650",
+          "start": 31,
+          "end": 37
+        },
+        "deliverables": {
+          "value": "1 kitchen demo",
+          "quote": "1 kitchen demo",
+          "start": 47,
+          "end": 61
+        },
+        "timeline": {
+          "value": "due by February 10",
+          "quote": "due by February 10",
+          "start": 63,
+          "end": 81
+        },
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "upfront_fee",
+        "lookalike_domain",
+        "urgency_pressure"
+      ],
+      "missing_terms": [
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email requests an upfront vendor activation fee to receive payment, which is a classic scam indicator.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6583
+    },
+    {
+      "id": "E052",
+      "category": "paid_deal",
+      "confidence": 0.95,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 2050,
+          "quote": "$2,050",
+          "start": 99,
+          "end": 105
+        },
+        "deliverables": {
+          "value": "one 45-second walkthrough plus two 10-second cutdowns",
+          "quote": "one 45-second walkthrough plus two 10-second cutdowns",
+          "start": 115,
+          "end": 168
+        },
+        "timeline": {
+          "value": "final files by February 25",
+          "quote": "final files by February 25",
+          "start": 180,
+          "end": 206
+        },
+        "usage_rights": {
+          "value": "180 days across our website and product emails",
+          "quote": "180 days across our website and product emails",
+          "start": 215,
+          "end": 261
+        },
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 75 after approval",
+          "quote": "Net 75 after approval",
+          "start": 270,
+          "end": 291
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "slow_payment"
+      ],
+      "missing_terms": [
+        "exclusivity"
+      ],
+      "reply_subject": "Re: Three edits for the Tensilebriar site",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\n- Do you need exclusivity, and what scope and duration?\n\nThanks!",
+      "reason": "The email offers a clear cash fee of $2,050 for specific video deliverables and usage rights.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 6908
+    },
+    {
+      "id": "E053",
+      "category": "needs_human",
+      "confidence": 0.6,
+      "abstained": true,
+      "abstain_reason": "Check first: vendor record lists Brackenveil Projects as the agent while paperwork names a different shop as the client",
+      "terms": {
+        "fee": {
+          "value": 1700,
+          "quote": "$1,700",
+          "start": 75,
+          "end": 81
+        },
+        "deliverables": {
+          "value": "1 training video and 1 thumbnail",
+          "quote": "1 training video and 1 thumbnail",
+          "start": 91,
+          "end": 123
+        },
+        "timeline": {
+          "value": "due March 11",
+          "quote": "due March 11",
+          "start": 125,
+          "end": 137
+        },
+        "usage_rights": {
+          "value": "30 days of use on Brackenveil's product page",
+          "quote": "30 days of use on Brackenveil's product page",
+          "start": 144,
+          "end": 188
+        },
+        "exclusivity": {
+          "value": "no exclusivity",
+          "quote": "no exclusivity",
+          "start": 194,
+          "end": 208
+        },
+        "payment_terms": {
+          "value": "Net 30 from invoice",
+          "quote": "Net 30 from invoice",
+          "start": 210,
+          "end": 229
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "Offers a paid cash fee for content with conflicting entity information to clarify.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 7072
+    },
+    {
+      "id": "E054",
+      "category": "gifted",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Gift sample for the breakfast corner",
+      "reply_body": "Hi, thanks for thinking of us and for the offer. Our paid rate starts at $500. If a paid campaign opens up, we'd be happy to hear from you. Thanks!",
+      "reason": "The email offers a free product sample with no post expected, making it a pure gifted collaboration.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6563
+    },
+    {
+      "id": "E055",
+      "category": "spam",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email is an irrelevant B2B sales pitch sent to a fitness business directory.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 7151
+    },
+    {
+      "id": "E056",
+      "category": "affiliate",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "1 short tutorial showing how you set an interval",
+          "quote": "1 short tutorial showing how you set an interval",
+          "start": 209,
+          "end": 257
+        },
+        "timeline": {
+          "value": "30 days of organic reposting",
+          "quote": "30 days of organic reposting",
+          "start": 269,
+          "end": 297
+        },
+        "usage_rights": {
+          "value": "reposting and pay commissions Net 60 after month-end",
+          "quote": "reposting and pay commissions Net 60 after month-end",
+          "start": 288,
+          "end": 340
+        },
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 60 after month-end",
+          "quote": "Net 60 after month-end",
+          "start": 318,
+          "end": 340
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "slow_payment"
+      ],
+      "missing_terms": [
+        "fee",
+        "exclusivity"
+      ],
+      "reply_subject": "Re: Pebbleform calculator referrals",
+      "reply_body": "Hi,\n\nThanks for sharing the affiliate offer.\n\n- Is there a flat fee or guaranteed minimum?\n- Do you need exclusivity, and what scope and duration?\n\nThanks!",
+      "reason": "The email offers a revenue share commission of 30% on sales through a referral page with no guaranteed fee, making it an affiliate deal.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 7292
+    },
+    {
+      "id": "E057",
+      "category": "paid_deal",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 4800,
+          "quote": "$4,800",
+          "start": 54,
+          "end": 60
+        },
+        "deliverables": {
+          "value": "1 workout video, 3 stills and 2 edited cutdowns",
+          "quote": "1 workout video, 3 stills and 2 edited cutdowns",
+          "start": 70,
+          "end": 117
+        },
+        "timeline": {
+          "value": "Draft by March 8, final assets by March 15",
+          "quote": "draft by March 8 and the final assets by March 15",
+          "start": 133,
+          "end": 182
+        },
+        "usage_rights": {
+          "value": "Perpetual worldwide license for paid and organic channels including perpetual whitelisting",
+          "quote": "perpetual worldwide license for paid and organic channels. That includes perpetual whitelisting",
+          "start": 203,
+          "end": 298
+        },
+        "exclusivity": {
+          "value": "120 days across fitness equipment, recovery products and sports nutrition",
+          "quote": "120 days of exclusivity across fitness equipment, recovery products and sports nutrition",
+          "start": 341,
+          "end": 429
+        },
+        "payment_terms": {
+          "value": "Net 60 from final acceptance",
+          "quote": "Net 60 from final acceptance",
+          "start": 442,
+          "end": 470
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "perpetual_usage",
+        "unpaid_whitelisting",
+        "broad_exclusivity",
+        "slow_payment"
+      ],
+      "missing_terms": [],
+      "reply_subject": "Re: One paid shoot, plenty of creative room",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\nThe details you shared are enough for us to review the offer.\n\nThanks!",
+      "reason": "The email clearly outlines a paid partnership with specific cash compensation, deliverables, and terms.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 7134
+    },
+    {
+      "id": "E058",
+      "category": "scam",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "upfront_fee",
+        "lookalike_domain",
+        "credential_request",
+        "urgency_pressure"
+      ],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email requests a shipping deposit and account password, which are classic scam indicators.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6667
+    },
+    {
+      "id": "E059",
+      "category": "gifted",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "1 clip of the packing cubes in use",
+          "quote": "1 clip of the packing cubes in use",
+          "start": 110,
+          "end": 144
+        },
+        "timeline": {
+          "value": "live by Feb 28",
+          "quote": "live by Feb 28",
+          "start": 223,
+          "end": 237
+        },
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "disguised_gift"
+      ],
+      "missing_terms": [
+        "fee",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "Re: Still up for the Meadowcoil collab?",
+      "reply_body": "Hi, thanks for thinking of us and for the offer. Our paid rate starts at $500. If a paid campaign opens up, we'd be happy to hear from you. Thanks!",
+      "reason": "The email offers product only (two sets of packing cubes) with explicitly no cash fee.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6934
+    },
+    {
+      "id": "E060",
+      "category": "paid_deal",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 950,
+          "quote": "$950",
+          "start": 54,
+          "end": 58
+        },
+        "deliverables": {
+          "value": "one coached warm-up and a short voiceover recorded on the day",
+          "quote": "one coached warm-up and a short voiceover recorded on the day",
+          "start": 121,
+          "end": 182
+        },
+        "timeline": {
+          "value": "March 5",
+          "quote": "March 5",
+          "start": 208,
+          "end": 215
+        },
+        "usage_rights": {
+          "value": "45 days of organic use on our channels",
+          "quote": "45 days of organic use on our channels",
+          "start": 236,
+          "end": 274
+        },
+        "exclusivity": {
+          "value": "None",
+          "quote": "We don’t need exclusivity.",
+          "start": 276,
+          "end": 302
+        },
+        "payment_terms": {
+          "value": "Net 30 after the shoot",
+          "quote": "Net 30 after the shoot",
+          "start": 319,
+          "end": 341
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [],
+      "reply_subject": "Re: Day rate for the warm-up class",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\nThe details you shared are enough for us to review the offer.\n\nThanks!",
+      "reason": "The email clearly offers a paid day rate of $950 for specific deliverables with explicit usage, timeline, and payment terms.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 7327
+    },
+    {
+      "id": "E061",
+      "category": "spam",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": "Coska Mirev"
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [
+        "fee",
+        "deliverables",
+        "timeline",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email is a bulk outreach pitching prospect lists rather than a creator collaboration.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6620
+    },
+    {
+      "id": "E062",
+      "category": "needs_human",
+      "confidence": 0.85,
+      "abstained": true,
+      "abstain_reason": "Check first: The scheduler lists a $250 creator credit, but it is unclear if this is store credit or a cash payment.",
+      "terms": {
+        "fee": null,
+        "deliverables": {
+          "value": "1 outfit story",
+          "quote": "1 outfit story",
+          "start": 58,
+          "end": 72
+        },
+        "timeline": {
+          "value": "sometime in March",
+          "quote": "sometime in March",
+          "start": 73,
+          "end": 90
+        },
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "disguised_gift"
+      ],
+      "missing_terms": [
+        "fee",
+        "usage_rights",
+        "exclusivity",
+        "payment_terms"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "The email offers product ('restore set either way') and mentions a creator credit that is ambiguous between store credit and cash, making it a gifted or unclear deal.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 7257
+    },
+    {
+      "id": "E063",
+      "category": "paid_deal",
+      "confidence": 1.0,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 700,
+          "quote": "$700",
+          "start": 49,
+          "end": 53
+        },
+        "deliverables": {
+          "value": "one recovery routine reel and an unedited caption file",
+          "quote": "one recovery routine reel and an unedited caption file",
+          "start": 63,
+          "end": 117
+        },
+        "timeline": {
+          "value": "Post by February 26 if the sample arrives in time",
+          "quote": "Post by February 26 if the sample arrives in time",
+          "start": 119,
+          "end": 168
+        },
+        "usage_rights": {
+          "value": "30 days of Spark Ads included in the flat fee",
+          "quote": "30 days of Spark Ads included in the flat fee",
+          "start": 180,
+          "end": 225
+        },
+        "exclusivity": {
+          "value": "You can work with any other brand",
+          "quote": "You can work with any other brand",
+          "start": 266,
+          "end": 299
+        },
+        "payment_terms": {
+          "value": "Net 45 after posting",
+          "quote": "Net 45 after posting",
+          "start": 321,
+          "end": 341
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [],
+      "missing_terms": [],
+      "reply_subject": "Re: February paid recap, terms inside",
+      "reply_body": "Hi,\n\nThanks for reaching out about the campaign.\n\nThe details you shared are enough for us to review the offer.\n\nThanks!",
+      "reason": "The email clearly outlines a paid sponsorship of $700 for a reel, deliverables, timeline, and usage rights without suspicious flags.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "disabled"
+      },
+      "latency_ms": 7228
+    },
+    {
+      "id": "E064",
+      "category": "scam",
+      "confidence": 0.99,
+      "abstained": false,
+      "abstain_reason": null,
+      "terms": {
+        "fee": {
+          "value": 2600,
+          "quote": "$2,600",
+          "start": 34,
+          "end": 40
+        },
+        "deliverables": {
+          "value": "2 wellness clips",
+          "quote": "2 wellness clips",
+          "start": 50,
+          "end": 66
+        },
+        "timeline": {
+          "value": "February 12",
+          "quote": "February 12",
+          "start": 85,
+          "end": 96
+        },
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": {
+          "value": "Net 15 after approval",
+          "quote": "Net 15 after approval",
+          "start": 109,
+          "end": 130
+        },
+        "brand_name": null,
+        "contact_name": null
+      },
+      "dropped_terms": [],
+      "flags": [
+        "upfront_fee",
+        "off_platform_move",
+        "urgency_pressure"
+      ],
+      "missing_terms": [
+        "usage_rights",
+        "exclusivity"
+      ],
+      "reply_subject": "",
+      "reply_body": "",
+      "reason": "Scam markers in message or sender: upfront fee.",
+      "source": {
+        "rules": true,
+        "llm": true,
+        "cache_hit": false,
+        "llm_status": "live",
+        "polish_status": "not_applicable"
+      },
+      "latency_ms": 6808
+    }
+  ]
+}

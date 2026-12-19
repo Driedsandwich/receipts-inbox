@@ -1,0 +1,47 @@
+{
+  "category": "paid_deal",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 820.0,
+      "quote": "$820 flat",
+      "start": 57,
+      "end": 66
+    },
+    "deliverables": {
+      "value": "one evening class recap",
+      "quote": "one evening class recap",
+      "start": 30,
+      "end": 53
+    },
+    "timeline": {
+      "value": "February 20-24",
+      "quote": "February 20–24",
+      "start": 95,
+      "end": 108
+    },
+    "usage_rights": {
+      "value": "repost it for 30 days on our feed",
+      "quote": "repost it for 30 days on our feed",
+      "start": 121,
+      "end": 154
+    },
+    "exclusivity": {
+      "value": "skip promoting other studios in our district for 7 days",
+      "quote": "skip promoting other studios in our district for 7 days",
+      "start": 169,
+      "end": 223
+    },
+    "payment_terms": {
+      "value": "Net 30 after you post",
+      "quote": "Net 30 after you post",
+      "start": 236,
+      "end": 257
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "Clear paid deal offer with specified fee, deliverables, usage, and exclusivity terms.",
+  "brand_name": "Hushsward",
+  "contact_name": "Yara Driftell"
+}

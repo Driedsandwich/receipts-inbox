@@ -1,0 +1,37 @@
+{
+  "category": "affiliate",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": "up to $40 per referral",
+      "quote": "earn up to $40 per referral",
+      "start": 62,
+      "end": 88
+    },
+    "deliverables": {
+      "value": "one dedicated Reel in the first month",
+      "quote": "one dedicated Reel in the first month",
+      "start": 218,
+      "end": 255
+    },
+    "timeline": {
+      "value": "first month",
+      "quote": "first month",
+      "start": 244,
+      "end": 255
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "weekly",
+      "quote": "weekly",
+      "start": 277,
+      "end": 283
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email offers commission-based earnings per referral with no flat fee and requires one Reel, fitting the affiliate category.",
+  "brand_name": "Pulsebox",
+  "contact_name": "Vikram Rao"
+}

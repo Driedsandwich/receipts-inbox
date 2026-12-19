@@ -1,0 +1,24 @@
+{
+  "category": "scam",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": null,
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [
+    "upfront_fee",
+    "credential_request",
+    "urgency_pressure",
+    "lookalike_domain"
+  ],
+  "check_first": [
+    "sender address ship@plumstrlde.example uses a lookalike domain for Plumstride"
+  ],
+  "reason": "The email requests a shipping deposit and account password, which are classic scam indicators.",
+  "brand_name": "Plumstride",
+  "contact_name": "Mara"
+}

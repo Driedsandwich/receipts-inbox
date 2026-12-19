@@ -1,0 +1,24 @@
+{
+  "category": "paid_deal",
+  "confidence": 0.95,
+  "terms": {
+    "fee": {
+      "value": 500,
+      "quote": "$500",
+      "start": 128,
+      "end": 132
+    },
+    "deliverables": null,
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [
+    "Recoupable advance terms: clarify how the $500 balance is handled if commissions do not reach $500 within 6 months"
+  ],
+  "reason": "The email offers a revenue share combined with a $500 upfront cash advance, making it a paid deal.",
+  "brand_name": "Forge Kitchen",
+  "contact_name": "Hannah Cole"
+}

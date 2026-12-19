@@ -1,0 +1,45 @@
+{
+  "category": "paid_deal",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 1500,
+      "quote": "$1,500 flat",
+      "start": 128,
+      "end": 139
+    },
+    "deliverables": {
+      "value": "1 TikTok + 2 IG stories",
+      "quote": "1 TikTok + 2 IG stories",
+      "start": 160,
+      "end": 183
+    },
+    "timeline": {
+      "value": "live by January 12",
+      "quote": "live by January 12",
+      "start": 201,
+      "end": 219
+    },
+    "usage_rights": {
+      "value": "reshare the posts organically for 30 days",
+      "quote": "we may reshare the posts organically for 30 days",
+      "start": 236,
+      "end": 283
+    },
+    "exclusivity": {
+      "value": "No exclusivity",
+      "quote": "No exclusivity",
+      "start": 329,
+      "end": 343
+    },
+    "payment_terms": {
+      "value": "Net 30 after the posts are live",
+      "quote": "Net 30 after the posts are live",
+      "start": 296,
+      "end": 327
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "Clear paid deal offering a fixed cash fee for specific deliverables and terms."
+}

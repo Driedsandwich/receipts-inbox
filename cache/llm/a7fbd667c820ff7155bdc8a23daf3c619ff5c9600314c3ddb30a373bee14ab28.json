@@ -1,0 +1,17 @@
+{
+  "category": "spam",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": null,
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "This is a standard brand newsletter/digest update rather than a creator collaboration offer.",
+  "brand_name": "Rillkind",
+  "contact_name": null
+}

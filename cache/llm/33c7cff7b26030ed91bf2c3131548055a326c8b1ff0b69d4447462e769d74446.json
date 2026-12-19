@@ -1,0 +1,27 @@
+{
+  "category": "paid_deal",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 325,
+      "quote": "$325 per approved still",
+      "start": 104,
+      "end": 128
+    },
+    "deliverables": {
+      "value": "2 still photos",
+      "quote": "2 still photos",
+      "start": 33,
+      "end": 47
+    },
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email offers a clear cash fee of $325 per approved still for 2 photos with no social post required.",
+  "brand_name": "Reedmantle",
+  "contact_name": "Mika Crelvern"
+}

@@ -1,0 +1,41 @@
+{
+  "category": "scam",
+  "confidence": 0.95,
+  "terms": {
+    "fee": {
+      "value": 2300.0,
+      "quote": "$2,300 flat",
+      "start": 36,
+      "end": 47
+    },
+    "deliverables": {
+      "value": "1 mobility video",
+      "quote": "1 mobility video",
+      "start": 52,
+      "end": 68
+    },
+    "timeline": {
+      "value": "delivery by February 19",
+      "quote": "delivery by February 19",
+      "start": 70,
+      "end": 94
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "Net 30 from invoice",
+      "quote": "Net 30 from invoice",
+      "start": 96,
+      "end": 115
+    }
+  },
+  "flags": [
+    "upfront_fee"
+  ],
+  "check_first": [
+    "Conflicting instructions regarding the refundable $75 onboarding fee"
+  ],
+  "reason": "The email asks for a refundable onboarding fee before issuing the contract, which is a scam indicator.",
+  "brand_name": "Tarnwick",
+  "contact_name": "Orla Roven"
+}

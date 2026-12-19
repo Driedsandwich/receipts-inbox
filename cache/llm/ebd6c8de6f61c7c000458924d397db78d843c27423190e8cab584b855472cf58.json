@@ -1,0 +1,45 @@
+{
+  "category": "paid_deal",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 5000,
+      "quote": "$5,000 for the full partnership",
+      "start": 44,
+      "end": 74
+    },
+    "deliverables": {
+      "value": "4 IG Reels over 2 months",
+      "quote": "4 IG Reels over 2 months",
+      "start": 91,
+      "end": 115
+    },
+    "timeline": {
+      "value": "first Reel due January 20",
+      "quote": "first Reel due January 20",
+      "start": 117,
+      "end": 142
+    },
+    "usage_rights": null,
+    "exclusivity": {
+      "value": "exclusive in the entire activewear and supplements categories for 12 months from signing",
+      "quote": "exclusive in the entire activewear and supplements categories for 12 months from signing",
+      "start": 170,
+      "end": 260
+    },
+    "payment_terms": {
+      "value": "invoice after each Reel; we pay within 15 days of receiving it",
+      "quote": "invoice after each Reel; we pay within 15 days of receiving it",
+      "start": 279,
+      "end": 341
+    }
+  },
+  "flags": [
+    "broad_exclusivity",
+    "urgency_pressure"
+  ],
+  "check_first": [],
+  "reason": "Clear paid deal offering a cash fee for specific content deliverables.",
+  "brand_name": "Apex Roots",
+  "contact_name": "Elena Marchetti"
+}

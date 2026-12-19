@@ -1,0 +1,39 @@
+{
+  "category": "scam",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 2600,
+      "quote": "$2,600",
+      "start": 29,
+      "end": 35
+    },
+    "deliverables": {
+      "value": "2 wellness clips",
+      "quote": "2 wellness clips",
+      "start": 41,
+      "end": 57
+    },
+    "timeline": {
+      "value": "February 12",
+      "quote": "February 12",
+      "start": 76,
+      "end": 87
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "Net 15 after approval",
+      "quote": "Net 15 after approval",
+      "start": 101,
+      "end": 122
+    }
+  },
+  "flags": [
+    "upfront_fee",
+    "off_platform_move",
+    "urgency_pressure"
+  ],
+  "check_first": [],
+  "reason": "The email is a scam because it demands an upfront cryptocurrency deposit and requests moving off-platform."
+}

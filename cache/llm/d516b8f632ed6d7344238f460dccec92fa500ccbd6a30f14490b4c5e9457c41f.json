@@ -1,0 +1,35 @@
+{
+  "category": "paid_deal",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 500,
+      "quote": "$500 flat",
+      "start": 57,
+      "end": 66
+    },
+    "deliverables": {
+      "value": "one 20-second demo",
+      "quote": "one 20-second demo",
+      "start": 34,
+      "end": 53
+    },
+    "timeline": null,
+    "usage_rights": {
+      "value": "product page only, for 60 days",
+      "quote": "product page only, for 60 days",
+      "start": 91,
+      "end": 121
+    },
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "on receipt of invoice",
+      "quote": "on receipt of invoice",
+      "start": 133,
+      "end": 154
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "Clear paid deal offering a flat fee for specific deliverables with defined usage and payment terms."
+}

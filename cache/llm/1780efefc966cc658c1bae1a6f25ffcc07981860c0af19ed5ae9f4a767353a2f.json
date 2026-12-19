@@ -1,0 +1,17 @@
+{
+  "category": "spam",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": null,
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email is an irrelevant B2B sales pitch sent to a fitness business directory.",
+  "brand_name": "Tileburrow",
+  "contact_name": "Hollis Quenrick"
+}

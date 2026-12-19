@@ -1,0 +1,15 @@
+{
+  "category": "spam",
+  "confidence": 0.95,
+  "terms": {
+    "fee": null,
+    "deliverables": null,
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email is an internal operational notice regarding stockroom schedules and bulletins, irrelevant to creator outreach."
+}

@@ -1,0 +1,48 @@
+{
+  "category": "paid_deal",
+  "confidence": 0.95,
+  "terms": {
+    "fee": {
+      "value": 3500.0,
+      "quote": "Fee: $3,500",
+      "start": 169,
+      "end": 181
+    },
+    "deliverables": {
+      "value": "1 YouTube integration (60-90 sec) in the next long video",
+      "quote": "Deliverable: 1 YouTube integration (60-90 sec) in the next long video",
+      "start": 182,
+      "end": 249
+    },
+    "timeline": {
+      "value": "next long video",
+      "quote": "in the next long video",
+      "start": 227,
+      "end": 249
+    },
+    "usage_rights": {
+      "value": "Vantage Trail may use the video and cuts of it on all of its channels and in paid ads in perpetuity.",
+      "quote": "Rights: Vantage Trail may use the video and cuts of it on all of its channels and in paid ads in perpetuity.",
+      "start": 250,
+      "end": 354
+    },
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "Net 60 from invoice date",
+      "quote": "Payment: Net 60 from invoice date",
+      "start": 363,
+      "end": 396
+    }
+  },
+  "flags": [
+    "perpetual_usage",
+    "unpaid_whitelisting",
+    "urgency_pressure"
+  ],
+  "check_first": [
+    "Sender name Rafael Ibsen in 'from_email' conflicts with forwarded sender Sunny Park"
+  ],
+  "reason": "Clear paid deal offering a cash fee for a YouTube integration with perpetual usage rights and paid ads.",
+  "brand_name": "Vantage Trail",
+  "contact_name": "Sunny Park"
+}

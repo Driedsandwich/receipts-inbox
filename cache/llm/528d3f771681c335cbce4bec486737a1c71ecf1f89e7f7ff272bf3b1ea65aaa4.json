@@ -1,0 +1,42 @@
+{
+  "category": "paid_deal",
+  "confidence": 0.95,
+  "terms": {
+    "fee": {
+      "value": 2050,
+      "quote": "$2,050",
+      "start": 85,
+      "end": 91
+    },
+    "deliverables": {
+      "value": "one 45-second walkthrough plus two 10-second cutdowns",
+      "quote": "one 45-second walkthrough plus two 10-second cutdowns",
+      "start": 98,
+      "end": 149
+    },
+    "timeline": {
+      "value": "final files by February 25",
+      "quote": "final files by February 25",
+      "start": 165,
+      "end": 191
+    },
+    "usage_rights": {
+      "value": "180 days across our website and product emails",
+      "quote": "180 days across our website and product emails",
+      "start": 201,
+      "end": 247
+    },
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "Net 75 after approval",
+      "quote": "Net 75 after approval",
+      "start": 256,
+      "end": 277
+    }
+  },
+  "flags": [
+    "slow_payment"
+  ],
+  "check_first": [],
+  "reason": "The email offers a clear cash fee of $2,050 for specific video deliverables and usage rights."
+}

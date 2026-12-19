@@ -1,0 +1,17 @@
+{
+  "category": "spam",
+  "confidence": 0.95,
+  "terms": {
+    "fee": null,
+    "deliverables": null,
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "Bulk trade inventory circular irrelevant to creator content.",
+  "brand_name": "Pellwick Trade Circular",
+  "contact_name": null
+}

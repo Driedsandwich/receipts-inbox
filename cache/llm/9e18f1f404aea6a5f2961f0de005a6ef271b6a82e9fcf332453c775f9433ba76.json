@@ -1,0 +1,19 @@
+{
+  "category": "gifted",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": null,
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null,
+    "brand_name": "Reedtempo",
+    "contact_name": "Jun Pelloran"
+  },
+  "flags": [
+    "disguised_gift"
+  ],
+  "check_first": [],
+  "reason": "The email offers a product as a gift with no strings attached and no cash fee."
+}

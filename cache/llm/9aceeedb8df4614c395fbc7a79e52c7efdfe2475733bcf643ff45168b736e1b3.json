@@ -1,0 +1,47 @@
+{
+  "category": "paid_deal",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 950,
+      "quote": "$950",
+      "start": 51,
+      "end": 55
+    },
+    "deliverables": {
+      "value": "one coached warm-up and a short voiceover recorded on the day",
+      "quote": "one coached warm-up and a short voiceover recorded on the day",
+      "start": 105,
+      "end": 166
+    },
+    "timeline": {
+      "value": "March 5",
+      "quote": "March 5",
+      "start": 185,
+      "end": 192
+    },
+    "usage_rights": {
+      "value": "45 days of organic use on our channels",
+      "quote": "45 days of organic use on our channels",
+      "start": 211,
+      "end": 249
+    },
+    "exclusivity": {
+      "value": "None",
+      "quote": "We don’t need exclusivity.",
+      "start": 251,
+      "end": 277
+    },
+    "payment_terms": {
+      "value": "Net 30 after the shoot",
+      "quote": "Net 30 after the shoot",
+      "start": 294,
+      "end": 316
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email clearly offers a paid day rate of $950 for specific deliverables with explicit usage, timeline, and payment terms.",
+  "brand_name": "Dockfern",
+  "contact_name": "Deren Blywick"
+}

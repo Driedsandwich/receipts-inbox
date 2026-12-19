@@ -1,0 +1,21 @@
+{
+  "category": "paid_deal",
+  "confidence": 0.6,
+  "terms": {
+    "fee": null,
+    "deliverables": null,
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [
+    "urgency_pressure"
+  ],
+  "check_first": [
+    "Fee promised but not stated ('the rate we discussed')"
+  ],
+  "reason": "The email references a previously discussed rate for a paid collaboration but does not explicitly state the fee or deliverables in the current message.",
+  "brand_name": "Orbit Strength",
+  "contact_name": "Gabe Lindqvist"
+}

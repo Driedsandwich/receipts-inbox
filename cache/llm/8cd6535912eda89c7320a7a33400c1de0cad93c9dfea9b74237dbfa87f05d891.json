@@ -1,0 +1,24 @@
+{
+  "category": "gifted",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": {
+      "value": "one Reel and 3 stories showing how you use it in your routine",
+      "quote": "one Reel and 3 stories showing how you use it in your routine",
+      "start": 139,
+      "end": 199
+    },
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [
+    "disguised_gift"
+  ],
+  "check_first": [],
+  "reason": "The email offers free products in exchange for content without mentioning any cash compensation.",
+  "brand_name": "Sage & Stone",
+  "contact_name": "Mara"
+}

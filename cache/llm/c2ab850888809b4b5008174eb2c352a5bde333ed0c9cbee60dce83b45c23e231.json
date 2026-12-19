@@ -1,0 +1,37 @@
+{
+  "category": "affiliate",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": "$8 per completed referral",
+      "quote": "$8 per completed referral",
+      "start": 62,
+      "end": 88
+    },
+    "deliverables": {
+      "value": "1 story frame",
+      "quote": "1 story frame",
+      "start": 128,
+      "end": 141
+    },
+    "timeline": {
+      "value": "no deadline",
+      "quote": "no deadline",
+      "start": 150,
+      "end": 161
+    },
+    "usage_rights": {
+      "value": "No usage rights requested",
+      "quote": "No usage rights requested",
+      "start": 196,
+      "end": 221
+    },
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email offers an affiliate commission of $8 per completed referral without a retainer.",
+  "brand_name": "Veilmint",
+  "contact_name": "Renn Avick"
+}

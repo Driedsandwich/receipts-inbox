@@ -1,0 +1,40 @@
+{
+  "category": "affiliate",
+  "confidence": 0.8,
+  "terms": {
+    "fee": {
+      "value": "16% commission",
+      "quote": "16% commission on tracked purchases",
+      "start": 59,
+      "end": 93
+    },
+    "deliverables": {
+      "value": "1 launch story",
+      "quote": "1 launch story during the first week of March",
+      "start": 27,
+      "end": 71
+    },
+    "timeline": {
+      "value": "first week of March",
+      "quote": "during the first week of March",
+      "start": 43,
+      "end": 71
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "on the 15th after each month closes",
+      "quote": "We pay commissions on the 15th after each month closes.",
+      "start": 95,
+      "end": 151
+    }
+  },
+  "flags": [],
+  "check_first": [
+    "Unclear whether the $350 launch line is a flat fee or a media credit",
+    "Conflicting columns mark the $350 line as creative versus media credit"
+  ],
+  "reason": "The email primarily offers an affiliate commission structure with a launch story deliverable, but notes an unclear $350 budget line.",
+  "brand_name": "Cinderrest",
+  "contact_name": "Aven Rindle"
+}

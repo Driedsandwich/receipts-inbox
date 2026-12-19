@@ -1,0 +1,42 @@
+{
+  "category": "paid_deal",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 1350.0,
+      "quote": "$1,350 flat",
+      "start": 57,
+      "end": 68
+    },
+    "deliverables": {
+      "value": "one rest-day video",
+      "quote": "one rest-day video",
+      "start": 36,
+      "end": 54
+    },
+    "timeline": null,
+    "usage_rights": {
+      "value": "30 days of whitelisting",
+      "quote": "30 days of whitelisting",
+      "start": 105,
+      "end": 128
+    },
+    "exclusivity": {
+      "value": "no other recovery mat promotions for 14 days around posting",
+      "quote": "no other recovery mat promotions for 14 days around posting",
+      "start": 166,
+      "end": 224
+    },
+    "payment_terms": {
+      "value": "Net 45 from invoice",
+      "quote": "Net 45 from invoice",
+      "start": 244,
+      "end": 263
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email clearly offers a flat cash fee for a specific video deliverable with defined whitelisting and exclusivity terms.",
+  "brand_name": "Hearthglen",
+  "contact_name": "Tarna Vellin"
+}

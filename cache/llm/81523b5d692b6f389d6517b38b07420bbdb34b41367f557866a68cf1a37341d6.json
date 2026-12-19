@@ -1,0 +1,29 @@
+{
+  "category": "gifted",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": {
+      "value": "1 clip of the packing cubes in use",
+      "quote": "1 clip of the packing cubes in use",
+      "start": 69,
+      "end": 102
+    },
+    "timeline": {
+      "value": "live by Feb 28",
+      "quote": "live by Feb 28",
+      "start": 169,
+      "end": 183
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [
+    "disguised_gift"
+  ],
+  "check_first": [],
+  "reason": "The email offers product only (two sets of packing cubes) with explicitly no cash fee.",
+  "brand_name": "Meadowcoil",
+  "contact_name": "Lumi Orrivell"
+}

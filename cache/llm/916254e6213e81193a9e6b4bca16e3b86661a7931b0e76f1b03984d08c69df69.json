@@ -1,0 +1,27 @@
+{
+  "category": "scam",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 2500,
+      "quote": "$2,500",
+      "start": 29,
+      "end": 35
+    },
+    "deliverables": {
+      "value": "sponsored post",
+      "quote": "a sponsored post",
+      "start": 40,
+      "end": 56
+    },
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [
+    "upfront_fee"
+  ],
+  "check_first": [],
+  "reason": "The email asks the creator to pay an upfront customs clearance fee to receive the product kit and sponsored payment."
+}

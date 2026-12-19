@@ -1,0 +1,42 @@
+{
+  "category": "paid_deal",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 1800,
+      "quote": "$1,800",
+      "start": 57,
+      "end": 63
+    },
+    "deliverables": {
+      "value": "1 TikTok video, in the style of your \"5-minute leg day\" series",
+      "quote": "1 TikTok video, in the style of your \"5-minute leg day\" series",
+      "start": 76,
+      "end": 136
+    },
+    "timeline": {
+      "value": "between Jan 5 and Jan 9",
+      "quote": "between Jan 5 and Jan 9",
+      "start": 154,
+      "end": 177
+    },
+    "usage_rights": {
+      "value": "Spark Ads authorization for 90 days",
+      "quote": "Spark Ads authorization for 90 days",
+      "start": 210,
+      "end": 245
+    },
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "Net 30",
+      "quote": "Net 30",
+      "start": 191,
+      "end": 197
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email outlines a clear paid deal with a specific cash fee, deliverables, timeline, and payment terms.",
+  "brand_name": "Lumenwear",
+  "contact_name": "Noor Haddad"
+}

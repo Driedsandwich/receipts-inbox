@@ -1,0 +1,35 @@
+{
+  "category": "paid_deal",
+  "confidence": 0.85,
+  "terms": {
+    "fee": {
+      "value": 1400,
+      "quote": "$1,400 flat",
+      "start": 57,
+      "end": 69
+    },
+    "deliverables": null,
+    "timeline": {
+      "value": "March 19",
+      "quote": "March 19",
+      "start": 169,
+      "end": 177
+    },
+    "usage_rights": null,
+    "exclusivity": {
+      "value": "none",
+      "quote": "No exclusivity.",
+      "start": 179,
+      "end": 195
+    },
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [
+    "deliverables format or count not yet picked",
+    "rights discussion still open"
+  ],
+  "reason": "The email offers a clear flat fee of $1,400 for content, though deliverables and rights are still being finalized.",
+  "brand_name": "Brackenveil",
+  "contact_name": "Tovin Shellar"
+}

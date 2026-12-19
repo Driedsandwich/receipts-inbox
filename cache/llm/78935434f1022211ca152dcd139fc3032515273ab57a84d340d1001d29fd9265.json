@@ -1,0 +1,31 @@
+{
+  "category": "gifted",
+  "confidence": 0.85,
+  "terms": {
+    "fee": null,
+    "deliverables": {
+      "value": "1 outfit story",
+      "quote": "1 outfit story",
+      "start": 57,
+      "end": 71
+    },
+    "timeline": {
+      "value": "sometime in March",
+      "quote": "sometime in March",
+      "start": 79,
+      "end": 96
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [
+    "disguised_gift"
+  ],
+  "check_first": [
+    "The scheduler lists a $250 creator credit, but it is unclear if this is store credit or a cash payment."
+  ],
+  "reason": "The email offers product ('restore set either way') and mentions a creator credit that is ambiguous between store credit and cash, making it a gifted or unclear deal.",
+  "brand_name": "Shoremantle",
+  "contact_name": "Rima Farnell"
+}

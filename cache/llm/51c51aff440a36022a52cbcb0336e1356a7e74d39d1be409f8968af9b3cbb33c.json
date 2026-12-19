@@ -1,0 +1,47 @@
+{
+  "category": "paid_deal",
+  "confidence": 0.6,
+  "terms": {
+    "fee": {
+      "value": 1700,
+      "quote": "$1,700",
+      "start": 59,
+      "end": 66
+    },
+    "deliverables": {
+      "value": "1 training video and 1 thumbnail",
+      "quote": "1 training video and 1 thumbnail",
+      "start": 71,
+      "end": 103
+    },
+    "timeline": {
+      "value": "due March 11",
+      "quote": "due March 11",
+      "start": 109,
+      "end": 121
+    },
+    "usage_rights": {
+      "value": "30 days of use on Brackenveil's product page",
+      "quote": "30 days of use on Brackenveil's product page",
+      "start": 127,
+      "end": 170
+    },
+    "exclusivity": {
+      "value": "no exclusivity",
+      "quote": "no exclusivity",
+      "start": 175,
+      "end": 189
+    },
+    "payment_terms": {
+      "value": "Net 30 from invoice",
+      "quote": "Net 30 from invoice",
+      "start": 191,
+      "end": 210
+    }
+  },
+  "flags": [],
+  "check_first": [
+    "vendor record lists Brackenveil Projects as the agent while paperwork names a different shop as the client"
+  ],
+  "reason": "Offers a paid cash fee for content with conflicting entity information to clarify."
+}

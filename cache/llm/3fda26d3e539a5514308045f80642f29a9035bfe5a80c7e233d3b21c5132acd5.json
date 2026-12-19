@@ -1,0 +1,22 @@
+{
+  "category": "affiliate",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": null,
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "Commissions are paid on the 15th of each month for orders past the return window",
+      "quote": "Commissions are paid on the 15th of each month for orders past the return window.",
+      "start": 298,
+      "end": 379
+    },
+    "brand_name": "Brineloop",
+    "contact_name": "Tess Orrivar"
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email offers an 18% commission on sales through a personal code with no flat fee."
+}

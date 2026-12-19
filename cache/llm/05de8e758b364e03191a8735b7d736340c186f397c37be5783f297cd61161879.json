@@ -1,0 +1,22 @@
+{
+  "category": "scam",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": null,
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [
+    "upfront_fee",
+    "urgency_pressure"
+  ],
+  "check_first": [
+    "sender address uses a lookalike domain (tidekindIe with a capital i instead of an l)"
+  ],
+  "reason": "The email asks the creator to pay an upfront shipping fee to receive a supposedly free parcel, which is a classic fee scam.",
+  "brand_name": "Tidekindle",
+  "contact_name": "Mara"
+}

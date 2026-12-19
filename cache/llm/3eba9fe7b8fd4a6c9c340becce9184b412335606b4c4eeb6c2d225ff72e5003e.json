@@ -1,0 +1,40 @@
+{
+  "category": "paid_deal",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 975,
+      "quote": "$975 per edited video",
+      "start": 169,
+      "end": 189
+    },
+    "deliverables": {
+      "value": "2 videos with one light revision each",
+      "quote": "2 videos with one light revision each",
+      "start": 200,
+      "end": 236
+    },
+    "timeline": {
+      "value": "February 2",
+      "quote": "February 2",
+      "start": 257,
+      "end": 267
+    },
+    "usage_rights": {
+      "value": "Organic reposts for 60 days, Spark Ads for 30 days optional",
+      "quote": "Organic reposts for 60 days are included. Spark Ads for 30 days are an optional $300 add-on per video.",
+      "start": 270,
+      "end": 372
+    },
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "Net 15 after approval",
+      "quote": "Net 15 after approval",
+      "start": 379,
+      "end": 400
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email clearly offers a cash fee of $975 per edited video with specified deliverables, timelines, and payment terms."
+}

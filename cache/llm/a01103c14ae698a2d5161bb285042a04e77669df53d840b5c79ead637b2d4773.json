@@ -1,0 +1,42 @@
+{
+  "category": "affiliate",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": {
+      "value": "short newsletter mention",
+      "quote": "short newsletter mention",
+      "start": 35,
+      "end": 59
+    },
+    "timeline": {
+      "value": "between February 1 and 5",
+      "quote": "between February 1 and 5",
+      "start": 63,
+      "end": 88
+    },
+    "usage_rights": {
+      "value": "no reuse rights",
+      "quote": "no reuse rights",
+      "start": 204,
+      "end": 219
+    },
+    "exclusivity": {
+      "value": "no exclusivity",
+      "quote": "no exclusivity",
+      "start": 223,
+      "end": 237
+    },
+    "payment_terms": {
+      "value": "quarterly, 15 days after quarter close",
+      "quote": "quarterly, 15 days after quarter close",
+      "start": 246,
+      "end": 284
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email offers a 20% commission on sales through a code without any base fee.",
+  "brand_name": "Glintrest",
+  "contact_name": "Piri Ashwick"
+}

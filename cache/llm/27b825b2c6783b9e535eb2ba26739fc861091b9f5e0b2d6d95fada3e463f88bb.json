@@ -1,0 +1,25 @@
+{
+  "category": "affiliate",
+  "confidence": 0.95,
+  "terms": {
+    "fee": null,
+    "deliverables": {
+      "value": "Share whenever you want, with no minimum deliverables",
+      "quote": "Share whenever you want, with no minimum deliverables",
+      "start": 169,
+      "end": 222
+    },
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": {
+      "value": "no competing brand restrictions",
+      "quote": "no competing brand restrictions",
+      "start": 227,
+      "end": 258
+    },
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email offers a percentage of tracked sales (9%) in exchange for a recommendation page, making it an affiliate deal."
+}

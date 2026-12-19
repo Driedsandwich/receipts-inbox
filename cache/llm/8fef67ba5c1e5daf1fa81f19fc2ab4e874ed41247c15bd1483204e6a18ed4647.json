@@ -1,0 +1,50 @@
+{
+  "category": "paid_deal",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 3200,
+      "quote": "$3,200 flat",
+      "start": 105,
+      "end": 116
+    },
+    "deliverables": {
+      "value": "1 vertical video and 2 alternate hooks",
+      "quote": "1 vertical video and 2 alternate hooks",
+      "start": 121,
+      "end": 158
+    },
+    "timeline": {
+      "value": "Final files by March 12",
+      "quote": "final files by March 12",
+      "start": 172,
+      "end": 195
+    },
+    "usage_rights": {
+      "value": "120 days of brand-site and paid social use",
+      "quote": "120 days of brand-site and paid social use",
+      "start": 216,
+      "end": 258
+    },
+    "exclusivity": {
+      "value": "six months across all footwear and fitness apparel",
+      "quote": "six months of exclusivity across all footwear and fitness apparel",
+      "start": 277,
+      "end": 340
+    },
+    "payment_terms": {
+      "value": "Net 60 after final acceptance",
+      "quote": "Net 60 after final acceptance",
+      "start": 369,
+      "end": 398
+    }
+  },
+  "flags": [
+    "broad_exclusivity",
+    "perpetual_usage"
+  ],
+  "check_first": [],
+  "reason": "Email offers a clear cash fee of $3200 for specified deliverables with defined usage, exclusivity, and payment terms.",
+  "brand_name": "Plumstride",
+  "contact_name": "Lio Ternick"
+}

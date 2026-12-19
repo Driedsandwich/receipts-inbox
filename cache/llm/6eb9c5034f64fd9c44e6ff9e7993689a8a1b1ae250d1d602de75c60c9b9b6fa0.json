@@ -1,0 +1,30 @@
+{
+  "category": "paid_deal",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 200.0,
+      "quote": "$200 flat",
+      "start": 139,
+      "end": 148
+    },
+    "deliverables": {
+      "value": "a day-in-the-life video around your long-run kit",
+      "quote": "a day-in-the-life video around your long-run kit",
+      "start": 44,
+      "end": 90
+    },
+    "timeline": {
+      "value": "posted by February 7",
+      "quote": "posted by February 7",
+      "start": 92,
+      "end": 112
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "Clear paid deal offering a $200 flat fee plus affiliate commission for a specific video deliverable."
+}

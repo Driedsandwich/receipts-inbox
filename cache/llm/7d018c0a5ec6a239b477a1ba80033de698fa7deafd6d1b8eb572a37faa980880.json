@@ -1,0 +1,45 @@
+{
+  "category": "paid_deal",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 700,
+      "quote": "$700",
+      "start": 40,
+      "end": 44
+    },
+    "deliverables": {
+      "value": "one recovery routine reel and an unedited caption file",
+      "quote": "one recovery routine reel and an unedited caption file",
+      "start": 51,
+      "end": 104
+    },
+    "timeline": {
+      "value": "Post by February 26 if the sample arrives in time",
+      "quote": "Post by February 26 if the sample arrives in time",
+      "start": 106,
+      "end": 155
+    },
+    "usage_rights": {
+      "value": "30 days of Spark Ads included in the flat fee",
+      "quote": "30 days of Spark Ads included in the flat fee",
+      "start": 164,
+      "end": 208
+    },
+    "exclusivity": {
+      "value": "You can work with any other brand",
+      "quote": "You can work with any other brand",
+      "start": 239,
+      "end": 272
+    },
+    "payment_terms": {
+      "value": "Net 45 after posting",
+      "quote": "Net 45 after posting",
+      "start": 293,
+      "end": 313
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email clearly outlines a paid sponsorship of $700 for a reel, deliverables, timeline, and usage rights without suspicious flags."
+}

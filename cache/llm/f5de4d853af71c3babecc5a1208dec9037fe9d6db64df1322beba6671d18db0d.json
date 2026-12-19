@@ -1,0 +1,47 @@
+{
+  "category": "paid_deal",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 600,
+      "quote": "$600 flat",
+      "start": 25,
+      "end": 34
+    },
+    "deliverables": {
+      "value": "1 warm-up reel",
+      "quote": "1 warm-up reel",
+      "start": 39,
+      "end": 53
+    },
+    "timeline": {
+      "value": "live Jan 27",
+      "quote": "live Jan 27",
+      "start": 55,
+      "end": 66
+    },
+    "usage_rights": {
+      "value": "30 days of organic use only",
+      "quote": "30 days of organic use only",
+      "start": 98,
+      "end": 124
+    },
+    "exclusivity": {
+      "value": "no exclusivity",
+      "quote": "no exclusivity",
+      "start": 126,
+      "end": 140
+    },
+    "payment_terms": {
+      "value": "Net 30 on delivery",
+      "quote": "Net 30 on delivery",
+      "start": 142,
+      "end": 160
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "Email clearly offers a fixed cash fee for specific deliverables with explicit terms and no suspicious flags.",
+  "brand_name": "Sumacloom",
+  "contact_name": "Enna Dravik"
+}

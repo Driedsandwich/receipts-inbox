@@ -1,0 +1,26 @@
+{
+  "category": "affiliate",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": null,
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "commissions are paid out on the 5th of each month",
+      "quote": "commissions are paid out on the 5th of each month.",
+      "start": 218,
+      "end": 268
+    }
+  },
+  "flags": [
+    "lookalike_domain"
+  ],
+  "check_first": [
+    "sender address priya@loomfit-affiliates.example uses a lookalike domain instead of the main brand domain"
+  ],
+  "reason": "The email offers a commission-only affiliate program with a 15% revenue share.",
+  "brand_name": "Loomfit",
+  "contact_name": "Priya Nand"
+}

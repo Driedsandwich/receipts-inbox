@@ -1,0 +1,39 @@
+{
+  "category": "paid_deal",
+  "confidence": 0.8,
+  "terms": {
+    "fee": {
+      "value": "1250 / 2100",
+      "quote": "Approved at $1,250 flat.",
+      "start": 169,
+      "end": 194
+    },
+    "deliverables": {
+      "value": "1 carousel + 3 story frames",
+      "quote": "1 carousel + 3 story frames",
+      "start": 105,
+      "end": 132
+    },
+    "timeline": {
+      "value": "week of February 8",
+      "quote": "posting the week of February 8",
+      "start": 134,
+      "end": 161
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "Net 30",
+      "quote": "Net 30",
+      "start": 170,
+      "end": 176
+    }
+  },
+  "flags": [],
+  "check_first": [
+    "two conflicting budgets or versions ($1,250 vs $2,100)"
+  ],
+  "reason": "The email offers a paid deal but presents two conflicting budget approvals.",
+  "brand_name": "Ridgepetal",
+  "contact_name": "Sella Marven"
+}

@@ -1,0 +1,15 @@
+{
+  "category": "gifted",
+  "confidence": 0.95,
+  "terms": {
+    "fee": null,
+    "deliverables": null,
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email offers a trial product only with no guaranteed paid partnership or fee for now."
+}

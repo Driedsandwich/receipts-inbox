@@ -1,0 +1,51 @@
+{
+  "category": "paid_deal",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 2400,
+      "quote": "$2,400 flat",
+      "start": 286,
+      "end": 297
+    },
+    "deliverables": {
+      "value": "1 voiceover video and 4 still photos",
+      "quote": "1 voiceover video and 4 still photos",
+      "start": 302,
+      "end": 336
+    },
+    "timeline": {
+      "value": "First cut by March 4",
+      "quote": "First cut by March 4",
+      "start": 338,
+      "end": 358
+    },
+    "usage_rights": {
+      "value": "perpetual use across organic, paid social, and retailer pages",
+      "quote": "perpetual use across organic, paid social, and retailer pages",
+      "start": 743,
+      "end": 802
+    },
+    "exclusivity": {
+      "value": "90 days across footwear, activewear and outdoor equipment",
+      "quote": "90 days of exclusivity across footwear, activewear and outdoor equipment",
+      "start": 844,
+      "end": 913
+    },
+    "payment_terms": {
+      "value": "Net 90 from receipt of invoice",
+      "quote": "Net 90 from receipt of invoice",
+      "start": 947,
+      "end": 977
+    }
+  },
+  "flags": [
+    "perpetual_usage",
+    "broad_exclusivity",
+    "slow_payment"
+  ],
+  "check_first": [],
+  "reason": "Clear paid deal offering a flat fee with detailed deliverables and terms.",
+  "brand_name": "Cairnloom",
+  "contact_name": "Iva Sorrelle"
+}

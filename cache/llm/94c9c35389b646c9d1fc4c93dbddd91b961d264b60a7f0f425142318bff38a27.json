@@ -1,0 +1,25 @@
+{
+  "category": "gifted",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": {
+      "value": "one unboxing story",
+      "quote": "one unboxing story",
+      "start": 109,
+      "end": 127
+    },
+    "timeline": {
+      "value": "sometime in January",
+      "quote": "sometime in January",
+      "start": 128,
+      "end": 147
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email explicitly offers free product only ('compensated in product only') in exchange for content."
+}

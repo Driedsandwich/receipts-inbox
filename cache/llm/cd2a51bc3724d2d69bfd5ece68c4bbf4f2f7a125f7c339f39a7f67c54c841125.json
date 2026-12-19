@@ -1,0 +1,40 @@
+{
+  "category": "scam",
+  "confidence": 0.99,
+  "terms": {
+    "fee": {
+      "value": 6000,
+      "quote": "$6,000",
+      "start": 57,
+      "end": 63
+    },
+    "deliverables": {
+      "value": "1 post",
+      "quote": "1 post",
+      "start": 70,
+      "end": 76
+    },
+    "timeline": {
+      "value": "today",
+      "quote": "finish today",
+      "start": 182,
+      "end": 194
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "USDT to your wallet",
+      "quote": "payment will be in USDT to your wallet",
+      "start": 222,
+      "end": 260
+    }
+  },
+  "flags": [
+    "off_platform_move",
+    "urgency_pressure"
+  ],
+  "check_first": [],
+  "reason": "The email pushes to move communication to Telegram, requests crypto payment, and creates extreme urgency.",
+  "brand_name": "Gleamrise Media",
+  "contact_name": "Marcus Hale"
+}

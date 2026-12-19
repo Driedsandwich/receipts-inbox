@@ -1,0 +1,33 @@
+{
+  "category": "scam",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 3400.0,
+      "quote": "$3,400",
+      "start": 59,
+      "end": 65
+    },
+    "deliverables": {
+      "value": "two vertical videos",
+      "quote": "two vertical videos",
+      "start": 72,
+      "end": 91
+    },
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [
+    "upfront_fee",
+    "urgency_pressure",
+    "off_platform_move",
+    "lookalike_domain"
+  ],
+  "check_first": [
+    "Sender address desk@loarnstride.example does not match the brand Loamstride",
+    "Upfront creator clearance charge is required"
+  ],
+  "reason": "The email demands an upfront clearance fee before countersignature and attempts to move the conversation off-platform, indicating a scam."
+}

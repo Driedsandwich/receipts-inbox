@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Receipts Inbox</title>
+<style>
+:root {
+  color-scheme: light;
+  --ink: #212820; --muted: #546055; --line: #dce3d7; --white: #fff;
+  --paper: #f7f9f3; --green: #274631; --lime: #ddf3a3; --quiet: #edf2e8;
+  --fee: #f9e389; --deliverables: #bfead3; --timeline: #d4defb;
+  --usage_rights: #ecd5f8; --exclusivity: #ffd8bc; --payment_terms: #f7d1df;
+  font-family: "Trebuchet MS", system-ui, sans-serif;
+  font-size: 14px;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); }
+button, input, textarea { font: inherit; }
+button { cursor: pointer; color: inherit; }
+button:disabled { cursor: wait; opacity: .55; }
+button:focus-visible, textarea:focus-visible, input:focus-visible {
+  outline: 2px solid #356343; outline-offset: 2px;
+}
+.primary, .secondary { border: 1px solid var(--green); border-radius: 7px; padding: 9px 13px; font-weight: 700; }
+.primary { background: var(--green); color: white; }
+.primary:hover { background: #355c41; }
+.secondary { background: white; }
+.secondary:hover { background: var(--quiet); }
+.app { display: grid; grid-template-rows: auto auto minmax(0, 1fr); height: 100dvh; }
+.mast {
+  display: flex; align-items: center; gap: 14px; padding: 14px 26px;
+  border-bottom: 1px solid var(--line); background: var(--white);
+}
+.brand-icon {
+  display: grid; place-content: center; gap: 4px; width: 36px; height: 36px;
+  border-radius: 9px; background: var(--lime);
+}
+.brand-icon i { height: 2px; width: 16px; background: var(--green); border-radius: 2px; }
+.brand-icon i:last-child { width: 10px; }
+.brand { font-size: 20px; font-weight: 800; letter-spacing: -.6px; }
+.mast .primary { margin-left: auto; }
+.counts {
+  padding: 9px 26px; display: flex; flex-wrap: wrap; gap: 6px;
+  align-items: center; background: #edf1e9; border-bottom: 1px solid var(--line);
+}
+.filter { border: 1px solid transparent; border-radius: 6px; background: transparent; padding: 5px 8px; white-space: nowrap; }
+.filter:hover { background: white; }
+.filter[aria-pressed="true"] { background: white; border-color: #abb9a7; }
+.filter strong { margin-left: 4px; font-variant-numeric: tabular-nums; }
+.stopwatch { margin-left: auto; white-space: nowrap; color: var(--muted); }
+.stopwatch output { margin-left: 5px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
+.workspace { display: grid; grid-template-columns: minmax(235px, 23%) minmax(310px, 1fr) minmax(305px, 32%); min-height: 0; }
+.inbox, .message, .review { min-width: 0; overflow: auto; scrollbar-width: thin; }
+.inbox { background: var(--paper); border-right: 1px solid var(--line); }
+.message { background: white; border-right: 1px solid var(--line); padding: 25px 28px; }
+.review { padding: 24px 23px; background: var(--paper); }
+.column-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.inbox .column-heading { padding: 20px 16px 10px; }
+h1, h2, p { margin: 0; }
+h1 { font-size: clamp(23px, 2.4vw, 34px); letter-spacing: -.8px; line-height: 1.13; overflow-wrap: anywhere; }
+h2 { font-size: 17px; letter-spacing: -.2px; }
+.small, time, .sender-address { font-size: 12px; color: var(--muted); }
+#email-list { display: grid; gap: 4px; padding: 0 10px 12px; }
+.inbox-item { text-align: left; width: 100%; border: 1px solid transparent; border-radius: 8px; padding: 9px 10px; background: transparent; }
+.inbox-item:not(:last-child) { box-shadow: 0 1px 0 #eaf0e5; }
+.inbox-item:hover { background: white; border-color: var(--line); }
+.inbox-item[aria-current="true"] { background: #ecf6db; border-color: #bacda8; box-shadow: inset 3px 0 #5c8453; }
+.inbox-head, .inbox-meta { display: flex; align-items: center; justify-content: space-between; gap: 7px; }
+.inbox-head { margin-bottom: 3px; }
+.inbox-head strong, .inbox-subject { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.inbox-head strong { font-size: 13px; }
+.inbox-subject { margin-bottom: 5px; font-size: 13px; }
+.inbox-fee { font-weight: 800; font-size: 12px; white-space: nowrap; }
+.chip { display: inline-block; border-radius: 4px; padding: 3px 6px; font-size: 11px; font-weight: 800; line-height: 1.2; white-space: nowrap; }
+.paid_deal { background: #dcefc5; color: #284329; }
+.gifted { background: #f8e6b8; color: #60452a; }
+.affiliate { background: #dce7fb; color: #2c4770; }
+.spam { background: #e9ece8; color: #46504b; }
+.scam { background: #f8dcd6; color: #7f322a; }
+.needs_human { background: #eddef6; color: #5f3c75; }
+.flags { display: flex; flex-wrap: wrap; gap: 4px; margin: 5px 0 0; }
+.flag { font-size: 10px; color: #4d584e; padding: 1px 5px; border: 1px solid #cfd9cc; border-radius: 4px; background: #fff; }
+.email-overline { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+.sender { margin-top: 13px; line-height: 1.45; overflow-wrap: anywhere; }
+.sender strong { margin-right: 7px; }
+.receipt-key { margin: 19px 0 0; padding: 12px 0; border-block: 1px solid var(--line); }
+.legend { display: flex; flex-wrap: wrap; gap: 5px 12px; margin: 7px 0 0; }
+.legend span { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; font-size: 12px; }
+.swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; border: 1px solid #0002; flex: 0 0 auto; }
+.email-body { margin: 18px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.72; font-size: 15px; }
+mark { color: inherit; border-radius: 2px; padding-block: 1px; }
+mark.flash { outline: 2px solid #385a42; outline-offset: 2px; }
+.notice { border: 1px solid #d7dcd2; background: white; padding: 10px 12px; border-radius: 7px; margin: 9px 0 12px; }
+.notice p { margin-top: 5px; font-size: 12px; line-height: 1.45; }
+.notice p:first-child { margin: 0; }
+.notice.hold { background: #f4eafa; border-color: #dcc9e8; }
+.notice.block { background: #faece8; border-color: #efd0ca; }
+.term-list { border: 1px solid var(--line); border-radius: 8px; background: white; margin: 9px 0 14px; overflow: hidden; }
+.term-row { display: grid; grid-template-columns: minmax(93px, 33%) minmax(0, 1fr); gap: 8px; align-items: baseline; padding: 7px 10px; }
+.term-row + .term-row { border-top: 1px solid #edf1ea; }
+.term-row dt { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: 12px; }
+.term-row dd { overflow-wrap: anywhere; font-size: 12px; margin: 0; line-height: 1.35; }
+.term-link { border: 0; background: transparent; text-align: left; padding: 0; text-decoration: underline; text-decoration-color: #a3b4a4; text-underline-offset: 3px; font-weight: 700; font-size: inherit; }
+.blank { color: var(--muted); }
+.ask { display: inline-block; border-radius: 4px; background: #e8f0e1; padding: 1px 5px; }
+.review-heading { align-items: center; margin: 0 0 8px; }
+.reply-editor { display: grid; gap: 6px; }
+.reply-editor label { font-size: 12px; color: var(--muted); }
+input, textarea { width: 100%; min-width: 0; border: 1px solid #c5d1c3; border-radius: 6px; padding: 8px 9px; background: white; color: var(--ink); }
+textarea { min-height: 115px; resize: vertical; line-height: 1.45; }
+#reply-body { min-height: 128px; font-size: 13px; }
+#copy-status { min-height: 17px; margin-top: 6px; }
+.empty { color: var(--muted); padding: 12px 10px; }
+dialog { border: 1px solid #bac7b6; border-radius: 12px; width: min(570px, 94vw); padding: 22px; color: var(--ink); }
+dialog::backdrop { background: #1e2c2280; }
+.paste-form { display: grid; gap: 10px; }
+.paste-form label { display: grid; gap: 4px; font-size: 13px; }
+.paste-form textarea { min-height: 150px; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.form-actions { display: flex; gap: 8px; justify-content: end; }
+[hidden] { display: none !important; }
+@media (max-width: 1050px) {
+  .workspace { grid-template-columns: minmax(170px, 22%) minmax(255px, 1fr) minmax(265px, 33%); }
+  .message, .review { padding-inline: 16px; }
+  .mast, .counts { padding-inline: 16px; }
+}
+@media (max-width: 740px) {
+  .app { height: auto; }
+  .workspace { grid-template-columns: 1fr; }
+  .inbox { max-height: 285px; }
+  .inbox, .message { border-right: 0; border-bottom: 1px solid var(--line); }
+  .stopwatch { margin-left: 0; }
+  .form-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="mast">
+    <span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="brand">Receipts Inbox</div>
+    <button id="open-paste" class="primary" type="button">+ Paste an email</button>
+  </header>
+  <nav class="counts" aria-label="Filter by category">
+    <div id="filter-buttons"></div>
+    <div class="stopwatch">Time to reply <output id="timer" aria-live="off">—</output></div>
+  </nav>
+  <main class="workspace">
+    <aside class="inbox" aria-labelledby="inbox-title">
+      <div class="column-heading"><h2 id="inbox-title">Inbox</h2><span id="inbox-count" class="small"></span></div>
+      <div id="email-list" aria-live="polite"></div>
+    </aside>
+    <section id="message" class="message" aria-label="Selected email">
+      <p id="message-state" class="empty">Loading inbox…</p>
+      <div id="message-content" hidden>
+        <div id="email-overline" class="email-overline"></div>
+        <h1 id="email-subject"></h1>
+        <div id="email-sender" class="sender"></div>
+        <div class="receipt-key">
+          <strong>Receipt highlights</strong>
+          <div id="legend" class="legend" aria-label="Receipt highlight legend"></div>
+        </div>
+        <p id="email-body" class="email-body"></p>
+      </div>
+    </section>
+    <aside id="review" class="review" aria-label="Deal terms and reply" hidden>
+      <div class="column-heading"><h2>Deal terms</h2><span id="decision-source" class="small"></span></div>
+      <div id="decision" class="notice"></div>
+      <dl id="terms" class="term-list"></dl>
+      <div class="column-heading review-heading">
+        <h2>Reply draft</h2><button id="copy-reply" type="button" class="primary">Copy reply</button>
+      </div>
+      <div id="reply-editor" class="reply-editor">
+        <label for="reply-subject">Subject</label><input id="reply-subject" type="text">
+        <label for="reply-body">Message</label><textarea id="reply-body" rows="6"></textarea>
+      </div>
+      <p id="reply-empty" class="notice" hidden></p>
+      <p id="copy-status" class="small" role="status"></p>
+    </aside>
+  </main>
+</div>
+
+<dialog id="paste-dialog" aria-labelledby="paste-title">
+  <form id="paste-form" class="paste-form">
+    <h2 id="paste-title">Paste an email</h2>
+    <div class="form-grid">
+      <label>Sender name <input name="from_name" placeholder="Optional"></label>
+      <label>Sender address <input name="from_email" placeholder="Optional"></label>
+    </div>
+    <label>Subject <input name="subject" placeholder="Optional"></label>
+    <label>Email body <textarea name="body" required placeholder="Paste the original message text"></textarea></label>
+    <p id="paste-status" class="small" role="status"></p>
+    <div class="form-actions">
+      <button id="cancel-paste" class="secondary" type="button">Cancel</button>
+      <button id="analyze-paste" class="primary" type="submit">Analyze email</button>
+    </div>
+  </form>
+</dialog>
+<script>
+"use strict";
+
+const labels = {
+  paid_deal: "Paid deal", gifted: "Gifted", affiliate: "Affiliate", spam: "Spam",
+  scam: "Scam", needs_human: "Needs human"
+};
+const termLabels = {
+  fee: "Fee", deliverables: "Deliverables", timeline: "Timeline", usage_rights: "Usage rights",
+  exclusivity: "Exclusivity", payment_terms: "Payment terms", brand_name: "Brand", contact_name: "Contact"
+};
+const receiptTerms = Object.keys(termLabels).slice(0, 6);
+const usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 2 });
+const $ = id => document.getElementById(id);
+const details = new Map();
+const timers = new Map();
+const drafts = new Map();
+let emails = [];
+let selected = null;
+let filter = "all";
+let selection = 0;
+
+function node(tag, className, text) {
+  const element = document.createElement(tag);
+  if (className) element.className = className;
+  if (text !== undefined) element.textContent = text;
+  return element;
+}
+
+function chip(category) {
+  return node("span", "chip " + category, labels[category] || "Pending");
+}
+
+function showValue(key, value) {
+  return key === "fee" && typeof value === "number" ? usd.format(value) : String(value);
+}
+
+function flagText(flag) {
+  return flag.replaceAll("_", " ");
+}
+
+async function api(url, options) {
+  const response = await fetch(url, options);
+  if (!response.ok) {
+    const data = await response.json().catch(() => ({}));
+    throw new Error(data.error || "Request failed (" + response.status + ").");
+  }
+  return response.json();
+}
+
+function renderFilters() {
+  const counts = Object.fromEntries(Object.keys(labels).map(key => [key, 0]));
+  for (const email of emails) if (email.category in counts) counts[email.category]++;
+  const options = [["all", "All", emails.length], ...Object.entries(labels).map(
+    ([key, label]) => [key, key === "needs_human" ? "Review queue" : label, counts[key]]
+  )];
+  const buttons = options.map(([key, label, count]) => {
+    const button = node("button", "filter", label);
+    button.type = "button";
+    button.dataset.filter = key;
+    button.setAttribute("aria-pressed", String(filter === key));
+    button.append(node("strong", "", count));
+    button.addEventListener("click", () => {
+      filter = key;
+      renderInbox();
+      $("filter-buttons").querySelector(`[data-filter="${key}"]`).focus();
+    });
+    return button;
+  });
+  $("filter-buttons").replaceChildren(...buttons);
+}
+
+function renderInbox({ keepFocus = false } = {}) {
+  const visible = emails.filter(email => filter === "all" || email.category === filter);
+  const buttons = visible.map(email => {
+    const button = node("button", "inbox-item");
+    button.type = "button";
+    button.setAttribute("aria-current", String(email.id === selected));
+    const head = node("span", "inbox-head");
+    head.append(node("strong", "", email.from_name || email.from_email || "Pasted message"));
+    if (email.received_at) {
+      const date = new Date(email.received_at);
+      if (!Number.isNaN(date.valueOf())) {
+        const time = node("time", "", date.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }));
+        time.dateTime = email.received_at;
+        head.append(time);
+      }
+    }
+    const meta = node("span", "inbox-meta");
+    meta.append(chip(email.category));
+    if (email.fee) meta.append(node("span", "inbox-fee", showValue("fee", email.fee.value)));
+    button.append(head, node("span", "inbox-subject", email.subject || "Untitled message"), meta);
+    if (email.flags.length) {
+      const flags = node("span", "flags");
+      flags.append(...email.flags.map(flag => node("span", "flag", flagText(flag))));
+      button.append(flags);
+    }
+    button.addEventListener("click", () => selectEmail(email.id, true));
+    return button;
+  });
+  $("email-list").replaceChildren(...(buttons.length ? buttons : [node("p", "empty", "No emails in this view.")]));
+  if (keepFocus && visible.some(email => email.id === selected)) {
+    buttons[visible.findIndex(email => email.id === selected)].focus({ preventScroll: true });
+  }
+  $("inbox-count").textContent = visible.length + " " + (visible.length === 1 ? "message" : "messages");
+  renderFilters();
+}
+
+function swatch(key) {
+  const item = node("i", "swatch");
+  item.style.background = "var(--" + key + ")";
+  item.setAttribute("aria-hidden", "true");
+  return item;
+}
+
+function renderLegend() {
+  $("legend").replaceChildren(...receiptTerms.map(key => {
+    const item = node("span");
+    item.append(swatch(key), document.createTextNode(termLabels[key]));
+    return item;
+  }));
+}
+
+function renderHighlights(body, terms) {
+  const text = Array.from(body);
+  const spans = receiptTerms.flatMap(key => {
+    const item = terms[key];
+    if (!item || !Number.isInteger(item.start) || !Number.isInteger(item.end)) return [];
+    const { start, end, quote } = item;
+    if (start < 0 || end <= start || end > text.length || text.slice(start, end).join("") !== quote) return [];
+    return [{ start, end, key }];
+  });
+  const boundaries = [...new Set([0, text.length, ...spans.flatMap(span => [span.start, span.end])])].sort((a, b) => a - b);
+  const fragment = document.createDocumentFragment();
+  for (let i = 1; i < boundaries.length; i++) {
+    const start = boundaries[i - 1], end = boundaries[i];
+    const piece = text.slice(start, end).join("");
+    const keys = spans.filter(span => span.start <= start && span.end >= end).map(span => span.key);
+    if (!keys.length) {
+      fragment.append(document.createTextNode(piece));
+      continue;
+    }
+    const mark = node("mark", "", piece);
+    mark.dataset.terms = keys.join(" ");
+    mark.title = keys.map(key => termLabels[key]).join(" + ");
+    const colors = keys.map((key, index) =>
+      `var(--${key}) ${index * 100 / keys.length}% ${(index + 1) * 100 / keys.length}%`);
+    mark.style.background = keys.length === 1 ? "var(--" + keys[0] + ")" : `linear-gradient(180deg, ${colors.join(", ")})`;
+    fragment.append(mark);
+  }
+  $("email-body").replaceChildren(fragment);
+}
+
+function renderTerms(answer) {
+  const asksTerms = ["paid_deal", "affiliate"].includes(answer.category);
+  const rows = Object.entries(termLabels).map(([key, label]) => {
+    const row = node("div", "term-row");
+    const title = node("dt");
+    if (receiptTerms.includes(key)) title.append(swatch(key));
+    title.append(document.createTextNode(label));
+    const entry = answer.terms[key];
+    const value = node("dd");
+    if (entry && typeof entry === "object") {
+      const link = node("button", "term-link", showValue(key, entry.value));
+      link.type = "button";
+      link.title = entry.quote;
+      link.addEventListener("click", () => {
+        const mark = $("email-body").querySelector(`[data-terms~="${key}"]`);
+        if (!mark) return;
+        mark.scrollIntoView({ block: "nearest", behavior: "smooth" });
+        mark.classList.add("flash");
+        setTimeout(() => mark.classList.remove("flash"), 1200);
+      });
+      value.append(link);
+    } else if (entry) {
+      value.textContent = entry;
+    } else {
+      const asked = asksTerms && answer.missing_terms.includes(key);
+      value.append(node("span", asked ? "blank ask" : "blank", asked ? "Asked in reply" : "—"));
+    }
+    row.append(title, value);
+    return row;
+  });
+  $("terms").replaceChildren(...rows);
+}
+
+function renderReply(answer) {
+  const available = Boolean(answer.reply_body);
+  $("reply-editor").hidden = !available;
+  $("copy-reply").hidden = !available;
+  $("reply-empty").hidden = available;
+  $("copy-status").textContent = "";
+  if (!available) {
+    $("reply-empty").textContent = {
+      needs_human: "A manager needs to review this email before drafting a reply.",
+      scam: "No reply drafted for this scam.",
+      spam: "No reply drafted for this bulk or irrelevant email."
+    }[answer.category] || "No reply draft.";
+    return;
+  }
+  if (!drafts.has(answer.id)) drafts.set(answer.id, { subject: answer.reply_subject, body: answer.reply_body });
+  const draft = drafts.get(answer.id);
+  $("reply-subject").value = draft.subject;
+  $("reply-body").value = draft.body;
+}
+
+function renderDetail({ email, answer }) {
+  $("message-state").hidden = true;
+  $("message-content").hidden = false;
+  $("review").hidden = false;
+  $("message").scrollTop = 0;
+  $("review").scrollTop = 0;
+  $("email-overline").replaceChildren(
+    chip(answer.category),
+    ...answer.flags.map(flag => node("span", "flag", flagText(flag)))
+  );
+  $("email-subject").textContent = email.subject || "Untitled message";
+  $("email-sender").replaceChildren(
+    node("strong", "", email.from_name || (email.from_email ? "Sender" : "Pasted message")),
+    node("span", "sender-address", email.from_email)
+  );
+  $("decision-source").textContent = answer.source.cache_hit ? "Rules + cached LLM"
+    : answer.source.llm ? "Rules + LLM" : "Rules only";
+  const notice = $("decision");
+  notice.className = "notice" + (answer.abstained ? " hold" : answer.category === "scam" ? " block" : "");
+  notice.replaceChildren(node("p", "", answer.abstain_reason || answer.reason));
+  for (const item of answer.dropped_terms) {
+    notice.append(node("p", "", (termLabels[item.term] || item.term) + " dropped: " + item.why));
+  }
+  if (answer.source.llm_status === "rate_limited") {
+    notice.append(node("p", "", "LLM rate limit reached. Using rules for this run."));
+  }
+  renderHighlights(email.body, answer.terms);
+  renderTerms(answer);
+  renderReply(answer);
+}
+
+function tick() {
+  const timer = timers.get(selected);
+  if (!timer) { $("timer").value = "—"; return; }
+  const seconds = Math.floor(((timer.finished ?? Date.now()) - timer.started) / 1000);
+  $("timer").value = [Math.floor(seconds / 60), seconds % 60].map(n => String(n).padStart(2, "0")).join(":");
+}
+
+async function selectEmail(id, keepFocus = false) {
+  const current = ++selection;
+  selected = id;
+  if (!timers.has(id)) timers.set(id, { started: Date.now(), finished: null });
+  tick();
+  renderInbox({ keepFocus });
+  $("message-content").hidden = true;
+  $("review").hidden = true;
+  $("message-state").hidden = false;
+  $("message-state").textContent = "Loading email…";
+  try {
+    if (!details.has(id)) details.set(id, await api("/api/answer/" + encodeURIComponent(id)));
+    if (current === selection) renderDetail(details.get(id));
+  } catch (error) {
+    if (current === selection) $("message-state").textContent = error.message;
+  }
+}
+
+async function copyReply() {
+  const id = selected;
+  const draft = drafts.get(id);
+  if (!draft) return;
+  const content = "Subject: " + draft.subject + "\n\n" + draft.body;
+  try {
+    if (!navigator.clipboard) throw new Error("Clipboard unavailable");
+    await navigator.clipboard.writeText(content);
+  } catch {
+    const clip = node("textarea");
+    clip.value = content;
+    clip.style.cssText = "position:fixed;left:-10000px;top:0";
+    document.body.append(clip);
+    clip.select();
+    let copied = false;
+    try { copied = document.execCommand("copy"); } catch { /* Use the editor for manual copying. */ }
+    clip.remove();
+    $("copy-reply").focus();
+    if (!copied) {
+      $("copy-status").textContent = "Copy unavailable. Select the subject and message to copy them manually.";
+      return;
+    }
+  }
+  const timer = timers.get(id);
+  if (timer) timer.finished ??= Date.now();
+  tick();
+  if (selected === id) $("copy-status").textContent = "Reply copied.";
+}
+
+$("reply-subject").addEventListener("input", event => {
+  if (drafts.has(selected)) drafts.get(selected).subject = event.target.value;
+});
+$("reply-body").addEventListener("input", event => {
+  if (drafts.has(selected)) drafts.get(selected).body = event.target.value;
+});
+$("copy-reply").addEventListener("click", copyReply);
+$("open-paste").addEventListener("click", () => $("paste-dialog").showModal());
+$("cancel-paste").addEventListener("click", () => $("paste-dialog").close());
+$("paste-form").addEventListener("submit", async event => {
+  event.preventDefault();
+  const form = event.currentTarget;
+  const submit = $("analyze-paste");
+  const status = $("paste-status");
+  submit.disabled = true;
+  status.textContent = "Analyzing…";
+  try {
+    const result = await api("/api/analyze", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(Object.fromEntries(new FormData(form)))
+    });
+    const { email, answer } = result;
+    emails.unshift({ ...email, category: answer.category, flags: answer.flags, fee: answer.terms.fee });
+    details.set(email.id, result);
+    filter = "all";
+    form.reset();
+    status.textContent = "";
+    $("paste-dialog").close();
+    await selectEmail(email.id);
+  } catch (error) {
+    status.textContent = error.message;
+  } finally {
+    submit.disabled = false;
+  }
+});
+
+async function init() {
+  renderLegend();
+  renderFilters();
+  try {
+    const data = await api("/api/emails");
+    emails = data.emails;
+    if (emails.length) {
+      await selectEmail(emails[0].id);
+    } else {
+      renderInbox();
+      $("message-state").textContent = "Paste an email to get started.";
+    }
+  } catch (error) {
+    $("message-state").textContent = "Inbox unavailable. " + error.message;
+  }
+}
+
+setInterval(tick, 250);
+init();
+</script>
+</body>
+</html>

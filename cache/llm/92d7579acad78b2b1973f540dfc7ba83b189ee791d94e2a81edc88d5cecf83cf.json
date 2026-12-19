@@ -1,0 +1,45 @@
+{
+  "category": "paid_deal",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 275,
+      "quote": "$275 for each of 4 unedited clips",
+      "start": 44,
+      "end": 78
+    },
+    "deliverables": {
+      "value": "4 unedited clips",
+      "quote": "4 unedited clips",
+      "start": 62,
+      "end": 78
+    },
+    "timeline": {
+      "value": "Files due March 2",
+      "quote": "Files due March 2.",
+      "start": 120,
+      "end": 138
+    },
+    "usage_rights": {
+      "value": "90 days of paid ads from brand accounts only",
+      "quote": "90 days of paid ads from brand accounts only",
+      "start": 151,
+      "end": 195
+    },
+    "exclusivity": {
+      "value": "No exclusivity is requested",
+      "quote": "No exclusivity is requested.",
+      "start": 197,
+      "end": 224
+    },
+    "payment_terms": {
+      "value": "50% on booking and 50% Net 15 after delivery",
+      "quote": "50% on booking and 50% Net 15 after delivery.",
+      "start": 248,
+      "end": 293
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email clearly outlines a cash fee, specific deliverables, usage rights, and payment terms for a content creation deal."
+}

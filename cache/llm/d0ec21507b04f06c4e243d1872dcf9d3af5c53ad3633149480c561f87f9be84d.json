@@ -1,0 +1,17 @@
+{
+  "category": "spam",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": null,
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "Bulk newsletter update regarding community resources with no creator collaboration offer.",
+  "brand_name": "Cloveledger",
+  "contact_name": null
+}

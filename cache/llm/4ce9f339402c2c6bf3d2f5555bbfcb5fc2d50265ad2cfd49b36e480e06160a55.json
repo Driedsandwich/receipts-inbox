@@ -1,0 +1,30 @@
+{
+  "category": "paid_deal",
+  "confidence": 0.95,
+  "terms": {
+    "fee": {
+      "value": 2000,
+      "quote": "two thousand dollars",
+      "start": 126,
+      "end": 146
+    },
+    "deliverables": {
+      "value": "two Reels",
+      "quote": "two Reels",
+      "start": 151,
+      "end": 160
+    },
+    "timeline": {
+      "value": "posted by next Friday",
+      "quote": "posted by next Friday",
+      "start": 182,
+      "end": 204
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email clearly offers a $2,000 cash fee for two Reels with specific deliverables and timeline."
+}

@@ -1,0 +1,15 @@
+{
+  "category": "spam",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": null,
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "Mass promotional email offering digital agency services and website audits to fitness professionals."
+}

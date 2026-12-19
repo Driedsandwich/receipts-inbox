@@ -1,0 +1,39 @@
+{
+  "category": "paid_deal",
+  "confidence": 0.95,
+  "terms": {
+    "fee": {
+      "value": 900,
+      "quote": "$900 per video",
+      "start": 139,
+      "end": 153
+    },
+    "deliverables": {
+      "value": "two videos (one unboxing, one \"gym bag\" routine)",
+      "quote": "two videos (one unboxing, one \"gym bag\" routine)",
+      "start": 160,
+      "end": 207
+    },
+    "timeline": {
+      "value": "posted by the end of January",
+      "quote": "posted by the end of January",
+      "start": 216,
+      "end": 244
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "paid Net 45 after each video goes live",
+      "quote": "paid Net 45 after each video goes live",
+      "start": 253,
+      "end": 290
+    }
+  },
+  "flags": [],
+  "check_first": [
+    "Unresolved reuse rights and category exclusivity terms"
+  ],
+  "reason": "The email clearly outlines a paid sponsorship of $900 per video with specific deliverables and payment terms.",
+  "brand_name": "Hydrowave Bottles",
+  "contact_name": "Marisol Quade"
+}

@@ -1,0 +1,34 @@
+{
+  "category": "paid_deal",
+  "confidence": 0.85,
+  "terms": {
+    "fee": {
+      "value": "competitive",
+      "quote": "competitive creator fee",
+      "start": 182,
+      "end": 205
+    },
+    "deliverables": {
+      "value": "1 short video and a caption",
+      "quote": "1 short video and a caption",
+      "start": 128,
+      "end": 155
+    },
+    "timeline": {
+      "value": "post between January 20 and 25",
+      "quote": "post between January 20 and 25",
+      "start": 161,
+      "end": 191
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [],
+  "check_first": [
+    "fee promised but not stated (\"competitive\", \"to be confirmed\")"
+  ],
+  "reason": "The email offers a paid deal with an unspecified competitive fee pending producer confirmation.",
+  "brand_name": "Kestrelmote",
+  "contact_name": "Nessa Tarnick"
+}

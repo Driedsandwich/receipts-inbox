@@ -1,0 +1,37 @@
+{
+  "category": "affiliate",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": "$8 per sign up",
+      "quote": "$8 for every new user who signs up with your link and finishes onboarding",
+      "start": 98,
+      "end": 172
+    },
+    "deliverables": {
+      "value": "add link",
+      "quote": "add the link wherever you like",
+      "start": 296,
+      "end": 325
+    },
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": {
+      "value": "no exclusivity",
+      "quote": "No exclusivity either.",
+      "start": 331,
+      "end": 353
+    },
+    "payment_terms": {
+      "value": "Net 60",
+      "quote": "Payouts are Net 60 after the end of each calendar month",
+      "start": 224,
+      "end": 277
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email offers a commission-based referral program paying $8 per signup.",
+  "brand_name": "Kestrel Fit",
+  "contact_name": "Omar Nasser"
+}

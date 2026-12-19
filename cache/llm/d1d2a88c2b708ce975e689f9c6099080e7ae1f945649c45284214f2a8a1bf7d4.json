@@ -1,0 +1,27 @@
+{
+  "category": "affiliate",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": null,
+    "timeline": null,
+    "usage_rights": {
+      "value": "Your content stays on your own channels.",
+      "quote": "Your content stays on your own channels.",
+      "start": 218,
+      "end": 257
+    },
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "Net 60 after month-end",
+      "quote": "Net 60 after month-end",
+      "start": 322,
+      "end": 344
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "Email explicitly offers a commission-based referral link paying 10% of eligible sales with no guaranteed fee.",
+  "brand_name": "Foldvane",
+  "contact_name": "Merek Sollin"
+}

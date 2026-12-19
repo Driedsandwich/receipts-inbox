@@ -1,0 +1,33 @@
+{
+  "category": "gifted",
+  "confidence": 0.95,
+  "terms": {
+    "fee": null,
+    "deliverables": {
+      "value": "one shelf-reset video",
+      "quote": "one shelf-reset video",
+      "start": 139,
+      "end": 160
+    },
+    "timeline": {
+      "value": "February 16",
+      "quote": "February 16",
+      "start": 194,
+      "end": 205
+    },
+    "usage_rights": {
+      "value": "perpetual reposting on brand channels",
+      "quote": "perpetual reposting on our brand channels",
+      "start": 234,
+      "end": 273
+    },
+    "exclusivity": null,
+    "payment_terms": null
+  },
+  "flags": [
+    "disguised_gift",
+    "perpetual_usage"
+  ],
+  "check_first": [],
+  "reason": "The email offers product exchange only for content with perpetual usage rights, fitting the gifted category."
+}

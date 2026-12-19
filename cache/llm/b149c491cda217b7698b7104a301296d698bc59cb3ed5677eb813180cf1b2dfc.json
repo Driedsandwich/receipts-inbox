@@ -1,0 +1,47 @@
+{
+  "category": "paid_deal",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 1800,
+      "quote": "$1,800 flat",
+      "start": 182,
+      "end": 193
+    },
+    "deliverables": {
+      "value": "1 vertical video + 2 story frames",
+      "quote": "1 vertical video + 2 story frames",
+      "start": 198,
+      "end": 231
+    },
+    "timeline": {
+      "value": "Go live January 19",
+      "quote": "Go live January 19",
+      "start": 236,
+      "end": 254
+    },
+    "usage_rights": {
+      "value": "30 days of organic reposting on our brand channels",
+      "quote": "30 days of organic reposting on our brand channels",
+      "start": 259,
+      "end": 309
+    },
+    "exclusivity": {
+      "value": "No category exclusivity",
+      "quote": "No category exclusivity",
+      "start": 314,
+      "end": 338
+    },
+    "payment_terms": {
+      "value": "Net 30 from invoice",
+      "quote": "Net 30 from invoice",
+      "start": 343,
+      "end": 361
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "Clear paid deal offering a specific cash fee, deliverables, usage rights, and payment terms.",
+  "brand_name": "Loamstride",
+  "contact_name": "Lina Vennor"
+}

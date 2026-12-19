@@ -1,0 +1,30 @@
+{
+  "category": "affiliate",
+  "confidence": 1.0,
+  "terms": {
+    "fee": null,
+    "deliverables": {
+      "value": "1 short tutorial showing how you set an interval",
+      "quote": "1 short tutorial showing how you set an interval",
+      "start": 182,
+      "end": 228
+    },
+    "timeline": {
+      "value": "30 days of organic reposting",
+      "quote": "30 days of organic reposting",
+      "start": 239,
+      "end": 266
+    },
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "Net 60 after month-end",
+      "quote": "Net 60 after month-end",
+      "start": 293,
+      "end": 315
+    }
+  },
+  "flags": [],
+  "check_first": [],
+  "reason": "The email offers a revenue share commission of 30% on sales through a referral page with no guaranteed fee, making it an affiliate deal."
+}

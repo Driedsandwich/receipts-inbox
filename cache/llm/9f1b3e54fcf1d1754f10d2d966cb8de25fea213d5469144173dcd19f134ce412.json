@@ -1,0 +1,36 @@
+{
+  "category": "scam",
+  "confidence": 1.0,
+  "terms": {
+    "fee": {
+      "value": 1100,
+      "quote": "$1,100 flat",
+      "start": 56,
+      "end": 67
+    },
+    "deliverables": {
+      "value": "1 studio bag video",
+      "quote": "1 studio bag video",
+      "start": 72,
+      "end": 90
+    },
+    "timeline": null,
+    "usage_rights": null,
+    "exclusivity": null,
+    "payment_terms": {
+      "value": "Net 15",
+      "quote": "Net 15",
+      "start": 95,
+      "end": 101
+    }
+  },
+  "flags": [
+    "upfront_fee",
+    "urgency_pressure",
+    "lookalike_domain"
+  ],
+  "check_first": [
+    "Sender address billing@dunef0ld.example uses a lookalike domain and demands an upfront transfer release fee"
+  ],
+  "reason": "The email demands an upfront transfer fee to release an existing payment, which is a classic payment scam."
+}
