@@ -2,7 +2,7 @@
 
 **Track 1 · Reply in 5 minutes** · [Demo video (2:28)](https://youtu.be/RHkmmStGWbk)
 
-Receipts Inbox helps a talent manager triage creator outreach and copy a short reply. Each deal term links to a verbatim quote in the original email. The inbox routes uncertain or conflicting offers to a human. For paid and affiliate offers, the draft asks only about blank deal terms. Gifts get a polite reply that states the creator's paid starting rate (a demo default of $500). Scams, spam, and messages awaiting review show no draft.
+Receipts Inbox helps a talent manager triage creator outreach and copy a short reply. Each deal term links to a verbatim quote in the original email. The inbox routes uncertain or conflicting offers to a human. For paid and affiliate offers, the draft asks only about blank deal terms. Gifts get a polite reply that states the creator's paid starting rate (a demo default of $500). Emails classified as scam or spam, and messages awaiting review, show no draft. Without a model (including emails pasted in offline mode), the rules alone caught only 2 of the 12 scams in the dev set and labelled 7 as paid deals, which do get a draft (the evaluation report counts 11 and 6, because it expects one of them to go to a human), so check the sender yourself before replying.
 
 ## Run it in 3 commands (no API key needed)
 
@@ -14,7 +14,7 @@ python -m receipts eval --offline
 python -m receipts serve --offline --answers arena/answers.json
 ```
 
-Open [the local inbox](http://127.0.0.1:8000). Select an email to start its stopwatch. Hover over a highlight to see the term, or select a term to jump to its quote. Edit the reply before copying it. Copying stops that email's stopwatch. Use **Paste an email** to add a message to the running inbox (offline, a pasted email falls back to the rules; set `RECEIPTS_LLM_BASE_URL`, `RECEIPTS_LLM_MODEL` and `RECEIPTS_LLM_API_KEY` below to use the model).
+Open [the local inbox](http://127.0.0.1:8000). Select an email to start its stopwatch. Hover over a highlight to see the term, or select a term to jump to its quote. Edit the reply before copying it. Copying stops that email's stopwatch. Use **Paste an email** to add a message to the running inbox (offline, a pasted email falls back to the rules; to use the model, set `RECEIPTS_LLM_BASE_URL`, `RECEIPTS_LLM_MODEL` and `RECEIPTS_LLM_API_KEY` below and run the same `serve` command without `--offline`).
 
 ## Results
 
