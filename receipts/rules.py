@@ -6,6 +6,7 @@ import re
 from .models import Email, FLAGS, Receipt, RuleResult, Signal
 
 MONEY = r"(?<![\w])(?:US\$|\$|USD\s+)\s*(?:\d{1,3}(?:,\d{3}){1,4}|\d{1,15})(?:\.\d{1,2})?(?!\d|,\d|\.\d)(?:\s*[kK]\b)?(?:\s+USD\b)?"
+DATE_TEXT = r"(?:\b(?:Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\.(?=[ \t]*\d)|[^\n.;!?])+"
 TERM_PATTERNS = {
     "deliverables": (
         r"\b(?:deliverables?|content required)\s*:\s*(?P<value>[^\n.;!?]+)"
@@ -15,15 +16,15 @@ TERM_PATTERNS = {
         r"(?:videos?|posts?|stories|reels?|story frames?|photos?|streams?|mentions?|articles?)\b)*)"
     ),
     "timeline": (
-        r"\b(?:timeline|deadline|post date)\s*:\s*(?P<value>[^\n.;!?]+)"
-        r"|\b(?:post|publish|deliver|submit|go live|live|due)\s+(?:by|on|before|within)\s+[^\n.;!?]+"
-        r"|\b(?:post|publication|delivery) (?:deadline|date) (?:is |of )?[^\n.;!?]+"
+        rf"\b(?:timeline|deadline|post date)\s*:\s*(?P<value>{DATE_TEXT})"
+        rf"|\b(?:post|publish|deliver|submit|go live|live|due)\s+(?:by|on|before|within)\s+{DATE_TEXT}"
+        rf"|\b(?:post|publication|delivery) (?:deadline|date) (?:is |of )?{DATE_TEXT}"
     ),
     "usage_rights": (
         r"\b(?:usage(?: rights)?|whitelisting)\s*:\s*(?P<value>[^\n.;!?]+)"
-        r"|\b(?:\d+\s+(?:days?|weeks?|months?|years?)\s+of\s+)?(?:perpetual\s+)?(?:worldwide\s+)?usage rights\b[^\n.;!?]*"
-        r"|\b(?:paid|unpaid)\s+whitelisting\b[^\n.;!?]*"
-        r"|\b(?:whitelisting|spark ads|brand reuse|repost(?:ing)?)\b[^\n.;!?]*"
+        r"|\b(?:no\s+)?(?:(?:\d+\s+(?:days?|weeks?|months?|years?)\s+of\s+)?"
+        r"(?:perpetual\s+)?(?:worldwide\s+)?usage rights"
+        r"|(?:(?:paid|unpaid)\s+)?whitelisting|spark ads|brand reuse|repost(?:ing)?)\b[^\n.;!?]*"
     ),
     "exclusivity": (
         r"\b(?:exclusivity|non-compete)\s*:\s*(?P<value>[^\n.;!?]+)"
@@ -101,6 +102,21 @@ def _negative_prefix(text: str, start: int) -> bool:
     ))
 
 
+def non_cash_or_commission(body: str, start: int, end: int) -> bool:
+    quote = body[start:end]
+    amount = re.search(MONEY, quote, re.I)
+    if amount:
+        after = body[start + amount.end():]
+        return bool(re.match(
+            r"[ \t]+(?:(?:in[ \t]+)?store credit\b|commission\b|"
+            r"(?:per|for (?:each|every))[ \t]+(?:(?:new|completed|successful|qualified)[ \t]+)?"
+            r"(?:sales?|orders?|referrals?|sign[ -]?ups?|conversions?|members?|subscribers?|purchases?|"
+            r"user[ \t]+who[ \t]+signs?[ \t]+up)\b)",
+            after, re.I,
+        ))
+    return bool(re.search(r"\d\s*%", quote) and re.search(r"\b(?:commission|sales|revenue share)\b", quote, re.I))
+
+
 def _fee(body: str) -> tuple[Receipt, Signal] | None:
     for match in re.finditer(MONEY, body, re.I):
         prior = re.split(r"[;!\n?]|(?<!\d)\.(?!\d)", body[max(0, match.start() - 75):match.start()])[-1]
@@ -117,6 +133,8 @@ def _fee(body: str) -> tuple[Receipt, Signal] | None:
         ):
             continue
         quote = match[0]
+        if non_cash_or_commission(body, *match.span()):
+            continue
         number = re.search(r"\d[\d,]*(?:\.\d+)?", quote)[0].replace(",", "")
         value = float(number) if "." in number else int(number)
         if re.search(r"\d\s*k\b", quote, re.I):
@@ -164,13 +182,21 @@ def classify(email: Email) -> RuleResult:
         terms["fee"], fee_signal = fee
         signals.append(fee_signal)
     for term, pattern in TERM_PATTERNS.items():
-        match = re.search(pattern, body, re.I)
-        if match:
+        regex = re.compile(pattern, re.I)
+        offset = 0
+        while match := regex.search(body, offset):
+            offset = match.end()
             group = next((name for name, value in match.groupdict().items() if value), 0)
             quote = match[group].strip()
+            if term == "deliverables" and group == "count" and re.search(
+                r"\bUSD[ \t]+$", body[:match.start(group)], re.I,
+            ):
+                offset = match.start(group) + 1
+                continue
             start = match.start(group) + len(match[group]) - len(match[group].lstrip())
             terms[term] = {"value": quote, "quote": quote, "start": start, "end": start + len(quote)}
             signals.append(Signal(term, quote, start, start + len(quote)))
+            break
     for match in re.finditer(NAME_PATTERN, body, re.I | re.M):
         key = "brand_name" if match["label"].lower() == "brand" else "contact_name"
         terms.setdefault(key, match["name"].strip())

@@ -502,19 +502,27 @@ $("paste-form").addEventListener("submit", async event => {
   const form = event.currentTarget;
   const submit = $("analyze-paste");
   const status = $("paste-status");
+  const pasteBody = () => JSON.stringify(Object.fromEntries(new FormData(form)));
+  const body = pasteBody();
   submit.disabled = true;
   status.textContent = "Analyzing…";
   try {
     const result = await api("/api/analyze", {
       method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(Object.fromEntries(new FormData(form)))
+      body
     });
     const { email, answer } = result;
-    emails.unshift({ ...email, category: answer.category, flags: answer.flags, fee: answer.terms.fee });
+    if (!emails.some(item => item.id === email.id)) {
+      emails.unshift({ ...email, category: answer.category, flags: answer.flags, fee: answer.terms.fee });
+    }
     details.set(email.id, result);
+    status.textContent = "";
+    if (!$("paste-dialog").open || pasteBody() !== body) {
+      renderInbox();
+      return;
+    }
     filter = "all";
     form.reset();
-    status.textContent = "";
     $("paste-dialog").close();
     await selectEmail(email.id);
   } catch (error) {
@@ -529,8 +537,11 @@ async function init() {
   renderFilters();
   try {
     const data = await api("/api/emails");
-    emails = data.emails;
-    if (emails.length) {
+    const listed = new Set(data.emails.map(email => email.id));
+    emails = emails.filter(email => !listed.has(email.id)).concat(data.emails);
+    if (selected !== null) {
+      renderInbox();
+    } else if (emails.length) {
       await selectEmail(emails[0].id);
     } else {
       renderInbox();

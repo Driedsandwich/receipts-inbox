@@ -8,7 +8,7 @@ from decimal import Decimal
 from pathlib import Path
 from typing import Any
 
-from .arena import dataset_digest
+from .arena import check_output_path, dataset_digest
 from .models import ALL_CATEGORIES, NAME_KEYS, TERM_KEYS, load_emails, read_jsonl
 
 
@@ -86,6 +86,7 @@ def _indexed(rows: list[dict], label: str) -> dict[str, dict]:
 
 
 def run(emails_path: Path, gold_path: Path, answers_path: Path, report_path: Path) -> Metrics:
+    check_output_path(report_path, emails_path, gold_path, answers_path)
     emails = {email.id: email for email in load_emails(emails_path)}
     gold = _indexed(read_jsonl(gold_path), "gold")
     artifact = json.loads(answers_path.read_text(encoding="utf-8"))

@@ -1,9 +1,41 @@
 """Enforce verbatim evidence and repair offsets using the original body."""
 
 import math
+import re
+from decimal import Decimal
 from typing import Any
 
 from .models import DroppedTerm, NAME_KEYS, Receipt, TERM_KEYS
+from .rules import MONEY
+
+PER_ASSET = re.compile(
+    r"[ \t]+(?:per|for each)[ \t]+(?:(?:edited|unedited|short|vertical|user[ -]generated)[ \t]+)*"
+    r"(?:video|post|reel|story|photo|clip|asset|article|user[ -]interview)\b"
+    r"(?![ \t]+(?:views?|impressions?|clicks?|sales?)\b)", re.I,
+)
+
+
+def fee_with_unit(body: str, fee: Receipt) -> Receipt:
+    start, end, quote = fee["start"], fee["end"], fee["quote"]
+    amount = re.match(MONEY, quote, re.I)
+    if amount and body[start:end] == quote:
+        unit = PER_ASSET.match(body, start + amount.end())
+        if unit and end <= unit.end():
+            quote = body[start:unit.end()]
+            return {"value": quote, "quote": quote, "start": start, "end": unit.end()}
+    return fee
+
+
+def _numeric_fee_matches_quote(fee: Receipt) -> bool:
+    value, quote = fee["value"], fee["quote"]
+    if isinstance(value, str) or not re.fullmatch(MONEY, quote, re.I):
+        return True
+    amount = re.search(r"\d[\d,]*(?:\.\d+)?", quote)
+    assert amount is not None
+    expected = Decimal(amount[0].replace(",", ""))
+    if re.search(r"\d\s*k\b", quote, re.I):
+        expected *= 1000
+    return Decimal(str(value)) == expected
 
 
 def verify_terms(
@@ -25,6 +57,11 @@ def verify_terms(
                     verified[term] = value.strip()
                     continue
             receipt, why = verify_receipt(body, candidate, allow_number=term == "fee")
+            if term == "fee" and receipt is not None:
+                if source == "llm" and not _numeric_fee_matches_quote(receipt):
+                    receipt, why = None, "fee does not match the quoted amount"
+                else:
+                    receipt = fee_with_unit(body, receipt)
             if receipt is not None:
                 verified[term] = receipt["value"].strip() if term in NAME_KEYS else receipt
                 continue

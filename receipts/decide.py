@@ -5,7 +5,7 @@ import time
 from .llm import LLMClient
 from .models import Answer, Category, Email, FLAGS, NAME_KEYS, TERM_KEYS, RuleResult
 from .reply import draft
-from .rules import classify
+from .rules import classify, non_cash_or_commission
 from .verify import verify_terms
 
 CONFLICT_CATEGORIES = {"paid_deal", "gifted", "scam"}
@@ -45,6 +45,10 @@ def analyze(email: Email, client: LLMClient, *, polish: bool = False) -> Answer:
     llm = result.data
     rule_terms, dropped_rules = verify_terms(email.body, rules.terms, "rules")
     model_terms, dropped_model = verify_terms(email.body, llm["terms"] if llm else {}, "llm")
+    model_fee = model_terms.get("fee")
+    if isinstance(model_fee, dict) and non_cash_or_commission(email.body, model_fee["start"], model_fee["end"]):
+        del model_terms["fee"]
+        dropped_model.append({"term": "fee", "why": "llm: store credit or commission is not a fixed cash fee"})
     category, confidence, reason, abstain_reason = _decision(rules, llm)
 
     # Prefer the model's interpretation of supported, descriptive terms.
@@ -53,6 +57,10 @@ def analyze(email: Email, client: LLMClient, *, polish: bool = False) -> Answer:
     for key in ("fee", *NAME_KEYS):
         if key in rule_terms:
             merged[key] = rule_terms[key]
+    rule, model = rule_terms.get("usage_rights"), model_terms.get("usage_rights")
+    if isinstance(rule, dict) and isinstance(model, dict) and rule["quote"].lower().startswith("no "):
+        if rule["start"] < model["start"] < model["end"] <= rule["end"]:
+            merged["usage_rights"] = rule
     terms = {key: merged.get(key) for key in (*TERM_KEYS, *NAME_KEYS)}
     missing = [term for term in TERM_KEYS if terms[term] is None]
     llm_flags = llm["flags"] if llm else []
