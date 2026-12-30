@@ -2,6 +2,9 @@
 
 import io
 import json
+import os
+
+import pytest
 
 from receipts.__main__ import main
 from receipts.llm import LLMClient
@@ -110,3 +113,44 @@ def test_mcp_handshake_and_all_tools(tmp_path):
     assert tool_output(4)["terms"]["fee"]["quote"] == "$400"
     assert "What posting date" in tool_output(5)["reply_body"]
     assert output[6]["result"]["isError"]
+
+
+def test_fee_keeps_per_video_unit_in_new_and_saved_answers(tmp_path, sample_emails):
+    root = sample_emails.parent.parent
+    inbox = Inbox(
+        root / "data/emails.jsonl", root / "arena/answers.json",
+        LLMClient(offline=True, cache_dir=tmp_path),
+    )
+    saved = inbox.detail("E007")
+    quote = "$975 per edited video"
+    fee = saved["answer"]["terms"]["fee"]
+    assert fee["value"] == fee["quote"] == quote
+    assert saved["email"]["body"][fee["start"]:fee["end"]] == quote
+    assert next(row for row in inbox.summaries() if row["id"] == "E007")["fee"] == fee
+    pasted = inbox.paste({"body": "We pay $450 per video for 3 videos."})
+    fee = pasted["answer"]["terms"]["fee"]
+    assert fee["value"] == fee["quote"] == "$450 per video"
+
+
+@pytest.mark.parametrize(("command", "target"), [
+    ("arena", "emails"), ("arena", "gold"),
+    ("eval", "emails"), ("eval", "gold"), ("eval", "answers"),
+])
+def test_cli_output_cannot_overwrite_an_input(tmp_path, sample_emails, sample_gold, command, target):
+    files = {name: tmp_path / name for name in ("emails", "gold", "answers")}
+    files["emails"].write_bytes(sample_emails.read_bytes())
+    files["gold"].write_bytes(sample_gold.read_bytes())
+    args = ["--offline", "--emails", str(files["emails"]), "--gold", str(files["gold"])]
+    arena = ["arena", *args, "--cache-dir", str(tmp_path)]
+    assert main([*arena, "--answers", str(files["answers"])]) == 0
+    before = files[target].read_bytes()
+    output = tmp_path / "alias"
+    os.link(files[target], output)
+    if command == "arena":
+        call = [*arena, "--answers", str(output)]
+    else:
+        call = ["eval", *args, "--answers", str(files["answers"]), "--report", str(output)]
+    with pytest.raises(SystemExit) as stopped:
+        main(call)
+    assert stopped.value.code == 1
+    assert files[target].read_bytes() == before

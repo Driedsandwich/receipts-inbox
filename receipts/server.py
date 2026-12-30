@@ -14,6 +14,7 @@ from .arena import dataset_digest
 from .decide import analyze
 from .llm import LLMClient
 from .models import Answer, Email, load_emails
+from .verify import fee_with_unit
 
 MAX_REQUEST_BYTES = 128_000
 SOURCE_ROOT = Path(__file__).resolve().parent.parent
@@ -40,6 +41,10 @@ class Inbox:
             if digest and digest != dataset_digest(emails_path):
                 raise ValueError("The answers file belongs to a different email dataset.")
             self.answers = {answer["id"]: answer for answer in artifact["answers"] if answer["id"] in self.emails}
+            for answer in self.answers.values():
+                fee = answer["terms"]["fee"]
+                if isinstance(fee, dict):
+                    answer["terms"]["fee"] = fee_with_unit(self.emails[answer["id"]].body, fee)
 
     def _answer(self, email: Email) -> Answer:
         if email.id not in self.answers:

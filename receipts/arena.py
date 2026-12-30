@@ -15,9 +15,15 @@ def dataset_digest(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def check_output_path(output: Path, *inputs: Path) -> None:
+    if output.exists() and any(path.exists() and output.samefile(path) for path in inputs):
+        raise ValueError(f"Output would overwrite an input file: {output}")
+
+
 def run(
     emails_path: Path, gold_path: Path, output_path: Path, client: LLMClient, *, polish: bool = False
 ) -> dict[str, Any]:
+    check_output_path(output_path, emails_path, gold_path)
     emails = load_emails(emails_path)
     digest = dataset_digest(emails_path)
     answers = [analyze(email, client, polish=polish) for email in emails]

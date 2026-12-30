@@ -3,7 +3,7 @@
 import pytest
 
 from receipts.decide import analyze
-from receipts.llm import LLMClient
+from receipts.llm import LLMClient, LLMResult
 from receipts.models import Email, TERM_KEYS, load_emails
 from receipts.reply import QUESTIONS
 from receipts.rules import classify
@@ -110,3 +110,61 @@ def test_collab_outreach_without_a_fee_is_disguised_gift():
     assert rules.category == "gifted"
     assert rules.flags == ["disguised_gift"]
     assert "fee" not in rules.terms
+
+
+def test_usage_rights_keep_explicit_no(tmp_path, monkeypatch):
+    email = Email("offer", "Paid campaign. No worldwide usage rights.")
+    client = LLMClient(offline=True, cache_dir=tmp_path)
+    assert analyze(email, client)["terms"]["usage_rights"]["value"] == "No worldwide usage rights"
+    model = {
+        "category": "paid_deal", "confidence": 0.95, "reason": "Paid campaign", "flags": [],
+        "terms": {"usage_rights": {"value": "worldwide usage rights", "quote": "worldwide usage rights"}},
+    }
+    monkeypatch.setattr(client, "analyze", lambda _: LLMResult(model, "live"))
+    assert analyze(email, client)["terms"]["usage_rights"]["value"] == "No worldwide usage rights"
+
+
+def test_commission_is_not_a_flat_fee(tmp_path, monkeypatch):
+    email = Email("offer", "Affiliate program. We pay $14 per sale.")
+    client = LLMClient(offline=True, cache_dir=tmp_path)
+    credit_offer = analyze(Email("credit", "We offer $300 in store credit. We pay $500 flat."), client)
+    assert credit_offer["terms"]["fee"]["value"] == 500
+    answer = analyze(email, client)
+    assert answer["category"] == "affiliate"
+    assert answer["terms"]["fee"] is None
+    model = {
+        "category": "affiliate", "confidence": 0.95, "reason": "Referral offer", "flags": [],
+        "terms": {"fee": {"value": 14, "quote": "$14"}},
+    }
+    monkeypatch.setattr(client, "analyze", lambda _: LLMResult(model, "live"))
+    answer = analyze(email, client)
+    assert answer["terms"]["fee"] is None
+    assert "Is there a flat fee or guaranteed minimum?" in answer["reply_body"]
+
+
+def test_abbreviated_post_date_keeps_year_and_time_zone(tmp_path):
+    quote = "Submit by Sept. 9, 2027 at 09:15 CEST"
+    email = Email("offer", f"🌱 Paid campaign. {quote}.")
+    answer = analyze(email, LLMClient(offline=True, cache_dir=tmp_path))
+    date = answer["terms"]["timeline"]
+    assert date["value"] == date["quote"] == quote
+    assert email.body[date["start"]:date["end"]] == quote
+
+
+def test_price_before_the_deliverable_count(tmp_path):
+    email = Email("offer", "We can pay USD 975 total for 3 vertical reels.")
+    answer = analyze(email, LLMClient(offline=True, cache_dir=tmp_path))
+    assert answer["terms"]["fee"]["value"] == 975
+    assert answer["terms"]["deliverables"]["quote"] == "3 vertical reels"
+
+
+def test_numeric_model_fee_matches_the_quote():
+    body = "USD 750 is the total."
+    correct = {"fee": {"value": 750, "quote": "USD 750"}}
+    wrong = {"fee": {"value": 570, "quote": "USD 750"}}
+    verified, dropped = verify_terms(body, wrong, "llm")
+    assert "fee" not in verified
+    assert dropped[0]["term"] == "fee"
+    verified, dropped = verify_terms(body, correct, "llm")
+    assert verified["fee"]["value"] == 750
+    assert dropped == []
